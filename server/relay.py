@@ -24,7 +24,7 @@ class Relay:
     def __init__(self,root):
         self.root=Path(root);self.config=json.loads((self.root/'config.json').read_text())
         self.condition=threading.Condition();self.commands=OrderedDict();self.queue=deque()
-        self.last_poll=0.;self.status=None;self.pair_attempts={};self.pair_global=deque();self.last_command={}
+        self.last_poll=None;self.status=None;self.pair_attempts={};self.pair_global=deque();self.last_command={}
     def authorize(self,token,role):
         if not token or len(token)>256:return False
         value=digest(token)
@@ -54,8 +54,11 @@ class Relay:
             if len(phones)>=8:raise ValueError('已达到设备数量限制')
             phones.append({'hash':digest(token),'created':int(time.time())});write_json(self.root/'phones.json',phones)
             file.unlink();return {'Token':token,'DeviceId':self.config['device_id']}
+    def online(self):
+        # The monotonic clock may start near zero; no heartbeat is not a timestamp.
+        return self.last_poll is not None and 0<=time.monotonic()-self.last_poll<35
     def snapshot(self):
-        return {'Online':time.monotonic()-self.last_poll<35,'Status':self.status,'DeviceId':self.config['device_id']}
+        return {'Online':self.online(),'Status':self.status,'DeviceId':self.config['device_id']}
     def command(self,data,token):
         command=data.get('Action');profile=data.get('Profile');rid=data.get('RequestId','')
         width=data.get('MobileWidth');height=data.get('MobileHeight')
@@ -103,12 +106,12 @@ class Relay:
                 if existing['owner']!=digest(token) or existing['Action']!=command or existing.get('Profile')!=profile or existing.get('MobileWidth')!=width or existing.get('MobileHeight')!=height or existing.get('extra',{})!=extra:raise ValueError('请求标识重复')
                 return rid
             if data.get('Action') in ['activate_mobile','activate_adaptive'] and self.status and self.status.get('State')=='connected':raise ValueError('另一台设备正在远控，请先退出')
-            if time.monotonic()-self.last_poll>=35:raise ValueError('电脑离线；命令未保存，请在电脑联网后重新操作')
-            owner=digest(token);previous=self.last_command.get(owner,0)
+            if not self.online():raise ValueError('电脑离线；命令未保存，请在电脑联网后重新操作')
+            owner=digest(token);previous=self.last_command.get(owner)
             # A visible mixer polls read-only snapshots. Those reads must not
             # consume the cooldown for the user's next actual adjustment.
             cooldown=0.15 if command in ['set_session_switch','set_audio_mixer','desktop_control'] else 0.5
-            if command not in ['get_audio_mixer','get_display_options'] and time.monotonic()-previous<cooldown:raise ValueError('操作过于频繁')
+            if command not in ['get_audio_mixer','get_display_options'] and previous is not None and time.monotonic()-previous<cooldown:raise ValueError('操作过于频繁')
             active=[x for x in self.commands.values() if x.get('result') is None]
             if active:raise ValueError('上一个操作仍在处理，请先刷新状态')
             if command not in ['get_audio_mixer','get_display_options']:self.last_command[owner]=time.monotonic()

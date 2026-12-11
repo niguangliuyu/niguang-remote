@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "status": "unreleased maintenance candidate",
+  "date": "2026-12-11",
+  "base_commit": "c04e95c1c399158a51f8bfd18742a68e6b7ae355",
+  "trigger": "v1.1.0 tag push",
+  "failed_run": "https://github.com/niguangliuyu/niguang-remote/actions/runs/48751090566",
+  "cause": "Zero was used both as a real monotonic timestamp and as the no-heartbeat/no-previous-command sentinel. Some short-uptime runners accepted offline commands.",
+  "reproduced_before_fix": true,
+  "fix": "Use None for missing heartbeat and previous command; share the online predicate between status and command admission. Preserve 35-second heartbeat expiry and normal cooldown.",
+  "tests": {
+    "passed": 51,
+    "failed": 0,
+    "new_clock_regressions": 4,
+    "platform": "Windows Python 3.12",
+    "clock_origin_cases": [
+      0,
+      0.1,
+      10,
+      1000
+    ],
+    "expiry_boundary_seconds": 35
+  },
+  "documentation": {
+    "passed": true,
+    "links": 184
+  },
+  "github_validation": "pending operator push",
+  "live_server_modified": false,
+  "real_display_or_session_actions": false,
+  "android_windows_binaries_changed": false,
+  "published_110_assets_modified": false
+}

@@ -34,8 +34,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1192,
-      "sha256": "edd7517ac5660c700dc364db6c70ac4908e09b6e7e7316fadae176deec798d0e"
+      "bytes": 1727,
+      "sha256": "c1aa7414743425d8d04eaba079dfccc0c213def26c81c2092942c4716e19c172"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -888,6 +888,11 @@
       "sha256": "5d9a79c723f8e1e2a30cd80290ab234213d2dc15520bbae83107b64f9668a0a6"
     },
     {
+      "path": "reports/relay-heartbeat-fix.json",
+      "bytes": 1206,
+      "sha256": "019589be621057cb0974756d815997a5c9b0dd78adad3aae2525bc1b5b9f20ab"
+    },
+    {
       "path": "reports/release-1.1.0.json",
       "bytes": 2373,
       "sha256": "fabc9cdd3d54a0c8e05a42f940db4540d0d4557f6b9fa79ff3a2cffe800f2a05"
@@ -1059,8 +1064,8 @@
     },
     {
       "path": "server/relay.py",
-      "bytes": 17999,
-      "sha256": "1535f402daf5d2f18986857d27f410ff17a07f5f461b6f9332bbda8074917d61"
+      "bytes": 18178,
+      "sha256": "cef68a8281d9e2d6ed142609f8ddbb79f067d0ce2ee07affd432ff7d7b34e960"
     },
     {
       "path": "src/AdaptiveDisplay.cs",
@@ -1509,8 +1514,8 @@
     },
     {
       "path": "tests/test_relay.py",
-      "bytes": 10471,
-      "sha256": "a21f490f86627294c56dc2314f5f7deeec863162dd847799c1653261f3b0ad43"
+      "bytes": 12787,
+      "sha256": "4c24bc1d02df136c3174b34d57f25caa829fabec547e302daaa97df6d59927ff"
     },
     {
       "path": "tests/test_release_scanner.py",

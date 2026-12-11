@@ -1,5 +1,10 @@
 # Changes / 修改摘要
 
+## Unreleased / 待发布维护修正
+
+- Relay: require an actual heartbeat before reporting the PC online or queuing a new command, even when the system monotonic clock starts below 35 seconds. Preserve the exact 35-second expiry and command cooldown; do not rate-limit the first command using a synthetic timestamp of zero.
+- Four deterministic clock-boundary regressions reproduce the tag-run failure without sleeping or changing the real machine clock. Android/Windows binaries and the published v1.1.0 assets are unchanged.
+
 ## v1.1.0 · 2026-12-11
 
 - Android: approved four-tab stream drawer, docked/floating/resizable 87-key PC keyboard, editable/reorderable shortcuts and nine-language UI. Existing six actions, five policies, volume and desktop/window behaviour retained.

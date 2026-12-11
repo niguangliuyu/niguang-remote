@@ -71,6 +71,39 @@ class Tests(unittest.TestCase):
     def test_no_offline_queue(self):
         with self.assertRaises(ValueError):self.r.command({'Action':'activate','RequestId':'a'*32},self.phone)
         self.assertFalse(self.r.queue)
+    def test_never_polled_is_offline_at_any_clock_origin(self):
+        from unittest.mock import patch
+        for now in [0.,0.1,10.,1000.]:
+            with self.subTest(now=now),patch.object(relay.time,'monotonic',return_value=now):
+                self.assertFalse(self.r.snapshot()['Online'])
+                with self.assertRaisesRegex(ValueError,'电脑离线'):self.r.command({'Action':'activate','RequestId':'a'*32},self.phone)
+                self.assertFalse(self.r.queue);self.assertFalse(self.r.commands)
+    def test_heartbeat_at_zero_expires_at_exact_boundary(self):
+        from unittest.mock import patch
+        self.r.last_poll=0.
+        for now,online in [(0.,True),(34.999,True),(35.,False)]:
+            with self.subTest(now=now),patch.object(relay.time,'monotonic',return_value=now):
+                self.assertIs(self.r.snapshot()['Online'],online)
+        with patch.object(relay.time,'monotonic',return_value=35.):
+            with self.assertRaisesRegex(ValueError,'电脑离线'):self.r.command({'Action':'activate','RequestId':'a'*32},self.phone)
+        self.assertFalse(self.r.queue)
+    def test_first_command_after_zero_time_heartbeat_is_accepted(self):
+        from unittest.mock import patch
+        self.r.last_poll=0.
+        with patch.object(relay.time,'monotonic',return_value=0.):
+            rid=self.r.command({'Action':'activate','RequestId':'a'*32},self.phone)
+        self.assertEqual(rid,'a'*32);self.assertEqual(list(self.r.queue),[rid])
+    def test_zero_time_mutation_still_enforces_cooldown(self):
+        from unittest.mock import patch
+        self.r.last_poll=0.
+        with patch.object(relay.time,'monotonic',return_value=0.):
+            rid=self.r.command({'Action':'activate','RequestId':'a'*32},self.phone)
+            self.r.poll({'State':'idle'})
+            self.r.complete({'RequestId':rid,'Result':{'Ok':True,'State':'ready'}})
+        with patch.object(relay.time,'monotonic',return_value=0.1):
+            with self.assertRaisesRegex(ValueError,'操作过于频繁'):self.r.command({'Action':'deactivate','RequestId':'b'*32},self.phone)
+        with patch.object(relay.time,'monotonic',return_value=0.5):
+            self.assertEqual(self.r.command({'Action':'deactivate','RequestId':'b'*32},self.phone),'b'*32)
     def test_delivery_and_duplicate(self):
         self.r.last_poll=time.monotonic();body={'Action':'activate','RequestId':'a'*32}
         self.r.command(body,self.phone);self.r.command(body,self.phone)

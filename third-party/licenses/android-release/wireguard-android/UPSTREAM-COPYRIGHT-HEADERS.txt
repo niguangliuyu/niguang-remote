@@ -1,0 +1,52 @@
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/ui/src/main/java/com/wireguard/android/widget/ToggleSwitch.kt
+/*
+ * Copyright © 2013 The Android Open Source Project
+ * Copyright © 2017-2025 WireGuard LLC. All Rights Reserved.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/tunnel/src/main/java/com/wireguard/crypto/Curve25519.java
+/*
+ * Copyright © 2016 Southern Storm Software, Pty Ltd.
+ * Copyright © 2017-2025 WireGuard LLC. All Rights Reserved.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/ui/src/main/java/com/wireguard/android/updater/Ed25519.java
+/*
+ * Copyright © 2017-2025 WireGuard LLC. All Rights Reserved.
+ * Copyright 2017 Google Inc.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/tunnel/src/main/java/com/wireguard/android/backend/Backend.java
+/*
+ * Copyright © 2017-2025 WireGuard LLC. All Rights Reserved.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/ui/src/main/java/com/wireguard/android/widget/SlashDrawable.kt
+/*
+ * Copyright © 2018 The Android Open Source Project
+ * Copyright © 2017-2025 WireGuard LLC. All Rights Reserved.
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/tunnel/tools/libwg-go/jni.c
+/* SPDX-License-Identifier: Apache-2.0
+ *
+ * Copyright © 2017-2021 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/tunnel/tools/libwg-go/api-android.go
+/* SPDX-License-Identifier: Apache-2.0
+ *
+ * Copyright © 2017-2022 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+ */
+
+Source: wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/tunnel/tools/ndk-compat/compat.c
+/* SPDX-License-Identifier: BSD
+ *
+ * Copyright © 2017-2025 WireGuard LLC. All Rights Reserved.
+ *
+ */

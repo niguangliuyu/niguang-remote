@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img">
+<title>两种配对码 / Two pairing codes</title>
+<rect width="1200" height="480" rx="24" fill="#f5f7fb"/>
+<style>text{font-family:"Segoe UI","Noto Sans CJK SC",Arial,sans-serif;fill:#18212b}.title{font-size:26px;font-weight:700}.sub{font-size:16px;fill:#687587}.label{font-size:20px;font-weight:650}.small{font-size:15px}</style>
+<text class="title" x="36" y="48">两种配对码 / Two pairing codes</text>
+<text class="sub" x="36" y="78">先保持电脑显示桌面，再按顺序配对。 / Keep the host desktop visible for first pairing.</text>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#0f58ff" stroke-width="1.5"/></marker></defs>
+<rect x="36" y="155" width="340" height="230" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="56" y="189">1 · Control pairing</text>
+<text class="small" x="56" y="220">PC generates 8-digit code</text>
+<text class="small" x="56" y="245">Android imports own deployment</text>
+<text class="small" x="56" y="270">Enter code in Android</text>
+<text class="small" x="56" y="295">Authorizes bounded control actions</text>
+<rect x="430" y="155" width="340" height="230" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="450" y="189">2 · Sunshine pairing</text>
+<text class="small" x="450" y="220">Client displays 4-digit PIN</text>
+<text class="small" x="450" y="245">PC: Pairing &gt; Sunshine PIN</text>
+<text class="small" x="450" y="270">Select your pending client</text>
+<text class="small" x="450" y="295">Submit PIN to local host</text>
+<rect x="824" y="155" width="340" height="230" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="844" y="189">3 · Stream acceptance</text>
+<text class="small" x="844" y="220">Operator starts Desktop stream</text>
+<text class="small" x="844" y="245">Check image, input and audio</text>
+<text class="small" x="844" y="270">Operator ends and reconnects</text>
+<text class="small" x="844" y="295">Then choose screen policies</text>
+<path d="M376,275 L430,275" stroke="#0f58ff" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text class="small" x="403.0" y="263" text-anchor="middle"></text>
+<path d="M770,275 L824,275" stroke="#0f58ff" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text class="small" x="797.0" y="263" text-anchor="middle"></text>
+<text class="sub" x="36" y="445">八位控制码 ≠ 四位串流 PIN；文件、二维码、PIN 都不应出现在公开截图。</text>
+</svg>

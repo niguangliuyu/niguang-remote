@@ -1,0 +1,25 @@
+[Unit]
+Description=niguang local mobile VPN peer registrar
+After=wg-quick@wg-remote.service
+[Service]
+Environment=NIGUANG_PUBLIC_HOST=__PUBLIC_IPV4__
+User=root
+Group=niguang
+ExecStart=/usr/bin/python3 /opt/niguang/mobile_vpn.py
+Restart=on-failure
+RestartSec=3
+RuntimeDirectory=niguang-vpn
+RuntimeDirectoryMode=0750
+StateDirectory=niguang-vpn
+StateDirectoryMode=0700
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/etc/wireguard /var/lib/niguang-vpn /run/niguang-vpn
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_CHOWN
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+MemoryMax=64M
+TasksMax=16
+[Install]
+WantedBy=multi-user.target

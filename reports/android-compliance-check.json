@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "apk": "niguang-1.1.0-public.apk",
+  "apk_sha256": "3ab1255af4620cccf3c065c093baecea47e7e553edc141647f19b78d7418e9d8",
+  "passed": true,
+  "failures": [],
+  "coverage": {
+    "native-source-lock.json": 5,
+    "android-source-lock.json": 16,
+    "go-module-source-lock.json": 10,
+    "notice_components": 43
+  },
+  "native_libraries": 8,
+  "openssl_linked": false,
+  "root_helpers_included": false,
+  "checks": [
+    "exact APK/native build hashes",
+    "four ABI coverage",
+    "ELF 16 KiB load alignment",
+    "all native/Go/Java source hashes",
+    "runtime dependency identity",
+    "retained notice hashes and embedded asset",
+    "external private fingerprints"
+  ],
+  "limits": [
+    "Not a legal opinion or a functional device test.",
+    "Signing verification and APK ZIP alignment are recorded separately."
+  ]
+}

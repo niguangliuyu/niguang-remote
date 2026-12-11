@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img">
+<title>Niguang Remote · 三条路径 / Three paths</title>
+<rect width="1200" height="480" rx="24" fill="#f5f7fb"/>
+<style>text{font-family:"Segoe UI","Noto Sans CJK SC",Arial,sans-serif;fill:#18212b}.title{font-size:26px;font-weight:700}.sub{font-size:16px;fill:#687587}.label{font-size:20px;font-weight:650}.small{font-size:15px}</style>
+<text class="title" x="36" y="48">Niguang Remote · 三条路径 / Three paths</text>
+<text class="sub" x="36" y="78">控制命令经 HTTPS；画面与输入由 Sunshine / Moonlight 经 VPN 传输。</text>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#0f58ff" stroke-width="1.5"/></marker></defs>
+<rect x="36" y="155" width="300" height="235" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="56" y="189">Windows PC</text>
+<text class="small" x="56" y="220">Niguang Agent + panel</text>
+<text class="small" x="56" y="245">Sunshine / Foundation Sunshine</text>
+<text class="small" x="56" y="270">Virtual Display Driver</text>
+<text class="small" x="56" y="295">WireGuard · own identity</text>
+<rect x="450" y="155" width="300" height="235" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="470" y="189">Self-hosted Linux</text>
+<text class="small" x="470" y="220">HTTPS control relay</text>
+<text class="small" x="470" y="245">WireGuard peer forwarding</text>
+<text class="small" x="470" y="270">Local-only peer registrar</text>
+<text class="small" x="470" y="295">No video transcoding</text>
+<rect x="864" y="155" width="300" height="235" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="884" y="189">Your devices</text>
+<text class="small" x="884" y="220">Android: integrated APK</text>
+<text class="small" x="884" y="245">iPad / iPhone: VoidLink + WG</text>
+<text class="small" x="884" y="270">Own control / stream identities</text>
+<text class="small" x="884" y="295">No built-in public account</text>
+<path d="M336,250 L450,250" stroke="#0f58ff" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text class="small" x="393.0" y="238" text-anchor="middle">HTTPS + WG</text>
+<path d="M750,250 L864,250" stroke="#0f58ff" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text class="small" x="807.0" y="238" text-anchor="middle">HTTPS + WG</text>
+<text class="sub" x="36" y="445">示意图使用通用名称，无真实端点、凭据或设备标识。 / Generic names; no deployed identities.</text>
+</svg>

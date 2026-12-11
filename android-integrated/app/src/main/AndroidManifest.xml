@@ -1,0 +1,83 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" android:maxSdkVersion="33" />
+
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.hardware.wifi" android:required="false" />
+    <uses-feature android:name="android.hardware.gamepad" android:required="false" />
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <uses-feature android:name="android.software.leanback" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.gyroscope" android:required="false" />
+
+    
+    <uses-feature android:name="android.hardware.type.pc" android:required="false" />
+
+    <application android:allowBackup="false" android:fullBackupContent="false" android:networkSecurityConfig="@xml/niguang_network_security" android:isGame="false" android:appCategory="productivity" android:icon="@drawable/niguang" android:installLocation="auto" android:gwpAsanMode="always" android:localeConfig="@xml/niguang_locales" android:enableOnBackInvokedCallback="false" android:theme="@style/AppTheme" android:label="niguang的远控">
+
+        <activity android:name="cn.niguang.launcher.OpenSourceActivity" android:exported="false" />
+        <provider android:name="com.limelight.PosterContentProvider" android:authorities="poster.${applicationId}" android:enabled="true" android:exported="false">
+        </provider>
+
+        
+        <uses-library android:name="com.sec.android.app.multiwindow" android:required="false" />
+        <meta-data android:name="com.sec.android.support.multiwindow" android:value="true" />
+
+        
+        <meta-data android:name="com.android.graphics.intervention.wm.allowDownscale" android:value="false" />
+        
+        
+        <meta-data android:name="android.game_mode_config" android:resource="@xml/game_mode_config" />
+
+        
+
+        <activity android:name="com.limelight.PcView" android:exported="false" android:resizeableActivity="true" android:enableOnBackInvokedCallback="true" android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection">
+
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+
+            </activity>
+        
+        <activity android:name="com.limelight.ShortcutTrampoline" android:noHistory="true" android:exported="false" android:resizeableActivity="true" android:enableOnBackInvokedCallback="true" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection">
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+        </activity>
+        <activity android:name="com.limelight.AppView" android:resizeableActivity="true" android:enableOnBackInvokedCallback="true" android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection">
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+        </activity>
+        <activity android:name="com.limelight.preferences.StreamSettings" android:resizeableActivity="true" android:enableOnBackInvokedCallback="true" android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection" android:label="Streaming Settings">
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+        </activity>
+        <activity android:name="com.limelight.preferences.AddComputerManually" android:resizeableActivity="true" android:windowSoftInputMode="stateVisible" android:enableOnBackInvokedCallback="true" android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection" android:label="Add Computer Manually">
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+        </activity>
+        <activity android:name="com.limelight.Game" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection" android:noHistory="true" android:supportsPictureInPicture="true" android:resizeableActivity="true" android:enableOnBackInvokedCallback="false" android:launchMode="singleTask" android:excludeFromRecents="true" android:theme="@style/StreamTheme" android:preferMinimalPostProcessing="true">
+
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+
+            
+            <meta-data android:name="com.nvidia.immediateInput" android:value="true" />
+            <meta-data android:name="com.nvidia.rawCursorInput" android:value="true" />
+        </activity>
+
+        <service android:name="com.limelight.discovery.DiscoveryService" android:label="mDNS PC Auto-Discovery Service" />
+        <service android:name="com.limelight.computers.ComputerManagerService" android:label="Computer Management Service" />
+        <service android:name="com.limelight.binding.input.driver.UsbDriverService" android:label="Usb Driver Service" />
+
+        <activity android:name="com.limelight.HelpActivity" android:resizeableActivity="true" android:enableOnBackInvokedCallback="true" android:configChanges="mcc|mnc|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection">
+            <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" />
+            <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" />
+        </activity>
+    <activity android:name="cn.niguang.launcher.MainActivity" android:theme="@style/NiguangMobileTheme" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter></activity><activity android:name="cn.niguang.launcher.MobileConnectActivity" android:theme="@style/NiguangMobileTheme" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden" android:screenOrientation="sensorLandscape" /><activity android:name="cn.niguang.launcher.MobileStreamActivity" android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize|layoutDirection" android:noHistory="true" android:supportsPictureInPicture="true" android:resizeableActivity="true" android:enableOnBackInvokedCallback="false" android:launchMode="singleTask" android:excludeFromRecents="true" android:theme="@style/StreamTheme" android:preferMinimalPostProcessing="true" android:exported="false" android:screenOrientation="sensorLandscape"><meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="system-default" /><meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="landscape" /><meta-data android:name="com.nvidia.immediateInput" android:value="true" /><meta-data android:name="com.nvidia.rawCursorInput" android:value="true" /></activity></application>
+
+</manifest>

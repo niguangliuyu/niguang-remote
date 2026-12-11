@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "independent_clean_work_directory": true,
+  "abi": "arm64-v8a",
+  "libraries": [
+    {
+      "abi": "arm64-v8a",
+      "file": "libmoonlight-core.so",
+      "same_sha256": true,
+      "sha256": "9595d3de23b5df26b4d568cc1e573b760403cf8daddd2960948b2a7cd6bdb60d"
+    },
+    {
+      "abi": "arm64-v8a",
+      "file": "libwg-go.so",
+      "same_sha256": true,
+      "sha256": "7b41636779fc8ce7a0dfc9f51d56a57729e18a7dea1af3783df50337723e38e7"
+    }
+  ],
+  "all_match": true,
+  "scope": "Both ARM64 native libraries rebuilt independently after the CBC compatibility patch; other ABIs compiled and payload-checked."
+}

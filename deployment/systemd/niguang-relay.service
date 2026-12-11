@@ -1,0 +1,20 @@
+[Unit]
+Description=niguang private remote-control relay
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=niguang
+Group=niguang
+ExecStart=/usr/bin/python3 /opt/niguang/relay.py serve
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/niguang
+MemoryMax=160M
+TasksMax=48
+[Install]
+WantedBy=multi-user.target

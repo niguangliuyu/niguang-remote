@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "result": "passed",
+  "suite": "tests/native/crypto_audio_tests.c",
+  "checks": [
+    "AES-GCM NIST known answer",
+    "AES-GCM recovered plaintext",
+    "tampered GCM tag rejected",
+    "AES-CBC NIST first block",
+    "CBC PKCS7 roundtrip",
+    "Opus encode/decode",
+    "Opus packet-loss concealment"
+  ],
+  "scope": "Host execution of the same source backend; not an Android device/streaming test"
+}

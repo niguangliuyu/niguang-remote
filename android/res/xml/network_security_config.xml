@@ -1,0 +1,5 @@
+<network-security-config>
+<!-- Moonlight's legacy local HTTP discovery/pairing port requires cleartext.
+     The niguang control API separately enforces HTTPS plus an imported leaf pin. -->
+<base-config cleartextTrafficPermitted="true"><trust-anchors><certificates src="system"/></trust-anchors></base-config>
+</network-security-config>

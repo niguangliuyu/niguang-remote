@@ -1,0 +1,11 @@
+Niguang Remote / niguang的远控
+New project code: GPL-3.0-or-later; no warranty. See LICENSE.
+Third-party authors and licenses remain with their respective components.
+See THIRD-PARTY-NOTICES.md, vendor source headers and third-party/licenses/.
+This is an independent community project, not an official Sunshine, Moonlight,
+VoidLink, WireGuard or Virtual Display Driver distribution.
+No trademark endorsement or redistribution right for omitted binaries is implied.
+
+Android 1.1.0 combined application: GPL-3.0-only.
+Complete matching native/Go/Java source and legal notices are supplied with the
+corresponding-source release; independently added project files retain GPL-3.0-or-later.

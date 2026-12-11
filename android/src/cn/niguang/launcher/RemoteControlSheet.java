@@ -1,0 +1,30 @@
+package cn.niguang.launcher;
+import android.app.Activity;
+import android.graphics.Color;
+import android.view.*;
+import android.widget.*;
+import org.json.JSONObject;
+
+/** An overlay inside the stream Activity: no navigation or stream lifecycle change. */
+final class RemoteControlSheet extends FrameLayout implements RemoteControlClient.Listener,LocalText.Observer {
+    private JSONObject lastState;private boolean lastOnline;
+    private final RemoteControlClient client;private final SessionControlsView switches;private final RemoteVolumeView volume;private final ScrollView settingsScroll,soundScroll;private final TextView notice;private final Button switchTab,soundTab;private boolean sounds;
+    RemoteControlSheet(Activity activity){this(activity,MobileApi.transport(activity));}
+    RemoteControlSheet(Activity activity,MobileApi.Transport transport){super(activity);client=new RemoteControlClient(transport,this);setVisibility(GONE);setBackgroundColor(0x330A1525);setClickable(true);setOnClickListener(v->hide());
+        LinearLayout panel=new LinearLayout(activity);panel.setOrientation(LinearLayout.VERTICAL);panel.setPadding(d(14),d(8),d(14),d(8));panel.setBackground(MobileUi.surface(activity,Color.WHITE,16,true));panel.setClickable(true);panel.setOnClickListener(v->{});int width=Math.min(360,activity.getResources().getConfiguration().screenWidthDp-36);FrameLayout.LayoutParams lp=new FrameLayout.LayoutParams(d(width),-1,Gravity.END);lp.setMargins(d(8),d(6),d(8),d(6));addView(panel,lp);
+        LinearLayout heading=new LinearLayout(activity);heading.setGravity(Gravity.CENTER_VERTICAL);TextView title=MobileUi.text(activity,LocalText.t("电脑控制"),20,MobileUi.INK,true);title.setGravity(Gravity.CENTER_VERTICAL);title.setTextSize(16);title.setMaxLines(1);title.setEllipsize(android.text.TextUtils.TruncateAt.END);LinearLayout headingCopy=new LinearLayout(activity);headingCopy.setOrientation(LinearLayout.VERTICAL);headingCopy.setGravity(Gravity.CENTER_VERTICAL);heading.addView(headingCopy,new LinearLayout.LayoutParams(0,d(44),1));headingCopy.addView(title,new LinearLayout.LayoutParams(-1,-2));notice=MobileUi.text(activity,LocalText.t("连接保持"),10,MobileUi.MUTED,false);notice.setGravity(Gravity.CENTER_VERTICAL);notice.setMaxLines(2);notice.setEllipsize(android.text.TextUtils.TruncateAt.END);notice.setPadding(d(4),0,d(4),0);headingCopy.addView(notice,new LinearLayout.LayoutParams(-1,-2));notice.setMaxLines(1);notice.setVisibility(GONE);heading.addView(LocalText.button(activity),new LinearLayout.LayoutParams(d(76),d(44)));Button close=MobileUi.button(activity,"×",false);close.setContentDescription(LocalText.t("收回电脑控制面板"));close.setBackgroundColor(Color.TRANSPARENT);heading.addView(close,new LinearLayout.LayoutParams(d(44),d(44)));close.setOnClickListener(v->hide());panel.addView(heading);
+        LinearLayout tabs=new LinearLayout(activity);tabs.setPadding(d(3),d(3),d(3),d(3));tabs.setBackground(MobileUi.surface(activity,0xFFEDF2FA,12,true));switchTab=MobileUi.button(activity,LocalText.t("开关"),false);soundTab=MobileUi.button(activity,LocalText.t("音量"),false);switchTab.setMinHeight(0);soundTab.setMinHeight(0);tabs.addView(switchTab,new LinearLayout.LayoutParams(0,-1,1));tabs.addView(soundTab,new LinearLayout.LayoutParams(0,-1,1));LinearLayout.LayoutParams tabsLp=new LinearLayout.LayoutParams(-1,d(40));tabsLp.bottomMargin=d(8);panel.addView(tabs,tabsLp);switchTab.setOnClickListener(v->tab(false));soundTab.setOnClickListener(v->tab(true));
+        FrameLayout body=new FrameLayout(activity);panel.addView(body,new LinearLayout.LayoutParams(-1,0,1));settingsScroll=new ScrollView(activity);switches=new SessionControlsView(activity,client,true);settingsScroll.addView(switches);body.addView(settingsScroll,new FrameLayout.LayoutParams(-1,-1));soundScroll=new ScrollView(activity);volume=new RemoteVolumeView(activity,client);soundScroll.addView(volume);body.addView(soundScroll,new FrameLayout.LayoutParams(-1,-1));tab(false);LocalText.bind(this);
+        setOnApplyWindowInsetsListener((v,insets)->{int left=insets.getSystemWindowInsetLeft(),top=insets.getSystemWindowInsetTop(),right=insets.getSystemWindowInsetRight(),bottom=insets.getSystemWindowInsetBottom();if(android.os.Build.VERSION.SDK_INT>=28&&insets.getDisplayCutout()!=null){left=Math.max(left,insets.getDisplayCutout().getSafeInsetLeft());right=Math.max(right,insets.getDisplayCutout().getSafeInsetRight());top=Math.max(top,insets.getDisplayCutout().getSafeInsetTop());bottom=Math.max(bottom,insets.getDisplayCutout().getSafeInsetBottom());}setPadding(left,top,right,bottom);return insets;});
+    }
+    private int d(int n){return MobileUi.dp(getContext(),n);}
+    private void tab(boolean sound){sounds=sound;settingsScroll.setVisibility(sound?GONE:VISIBLE);soundScroll.setVisibility(sound?VISIBLE:GONE);MobileUi.style(switchTab,sound?0xFFEDF2FA:MobileUi.BLUE,sound?MobileUi.INK:Color.WHITE,!sound);MobileUi.style(soundTab,sound?MobileUi.BLUE:0xFFEDF2FA,sound?Color.WHITE:MobileUi.INK,sound);client.sound(sound);}
+    void show(){setVisibility(VISIBLE);bringToFront();requestApplyInsets();client.start();volume.refreshLocal();client.sound(sounds);}
+    void hide(){setVisibility(GONE);client.stop();}
+    void pause(){client.stop();}void resume(){if(getVisibility()==VISIBLE)client.start();}void destroy(){client.close();}
+    public void status(JSONObject state,boolean online){lastState=state;lastOnline=online;switches.render(state,online);volume.online(online);if(!online)notice(LocalText.t("控制通道暂时离线"));else if(LocalText.t("控制通道暂时离线").contentEquals(notice.getText()))notice(LocalText.t("连接保持"));}
+    public void languageChanged(){if(lastState!=null)status(lastState,lastOnline);volume.languageChanged();}
+    public void mixer(JSONObject value){volume.render(value);}
+    public void activity(boolean busy,boolean uncertain){switches.activity(busy,uncertain);volume.activity(busy,uncertain);}
+    public void notice(String value){value=LocalText.t(MobileMessages.clean(value));if(!value.isEmpty()){MobileUi.value(notice,value);notice.setVisibility(VISIBLE);notice.setContentDescription(value);notice.setTooltipText(value);}}
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "apk": "niguang-0.8.16-rc1-public.apk",
+  "apk_sha256": "c541ee422be88f6bb4beb8f9ef8bf8f3be2f55267d14ea8b3635b8d3827aaae5",
+  "apksigner_verified": true,
+  "zipalign_16k_verified": true,
+  "signer_certificate_sha256": "1cfb8b194eb19d5118cdb48b04764f9c13797b539ea820b8575214ebde5aa54d",
+  "same_public_signer_as_0815": true,
+  "private_key_included": false,
+  "private_installation_replaced": false,
+  "public_package": "cn.niguang.launcher.opensource",
+  "version_code": 36
+}

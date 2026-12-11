@@ -1,0 +1,132 @@
+diff --git a/app/src/main/java/com/limelight/Game.java b/app/src/main/java/com/limelight/Game.java
+index 42bc0c7..8f68ecd 100644
+--- a/app/src/main/java/com/limelight/Game.java
++++ b/app/src/main/java/com/limelight/Game.java
+@@ -117,6 +117,14 @@ public class Game extends Activity implements SurfaceHolder.Callback,
+     private SharedPreferences tombstonePrefs;
+ 
+     private NvConnection conn;
++    // niguang: narrow protected bridge for the in-app touch controller.
++    protected final NvConnection niguangConnection(){return conn;}
++    protected final android.view.View niguangStreamView(){return streamView;}
++    protected final void niguangCancelTouchContexts(){for(TouchContext context:touchContextMap)if(context!=null)context.cancelTouch();}
++    protected final void niguangSetPerformanceStats(boolean enabled){
++        if(prefConfig!=null)prefConfig.enablePerfOverlay=enabled;
++        if(performanceOverlayView!=null)performanceOverlayView.setVisibility(enabled&&!isHidingOverlays?View.VISIBLE:View.GONE);
++    }
+     private SpinnerDialog spinner;
+     private boolean displayedFailureDialog = false;
+     private boolean connecting = false;
+diff --git a/app/src/main/java/com/limelight/preferences/PreferenceConfiguration.java b/app/src/main/java/com/limelight/preferences/PreferenceConfiguration.java
+index e0ba76e..3f6fab5 100644
+--- a/app/src/main/java/com/limelight/preferences/PreferenceConfiguration.java
++++ b/app/src/main/java/com/limelight/preferences/PreferenceConfiguration.java
+@@ -132,7 +132,7 @@ public class PreferenceConfiguration {
+     public boolean onlyL3R3;
+     public boolean enableHdr;
+     public boolean enablePip;
+-    public boolean enablePerfOverlay;
++    public volatile boolean enablePerfOverlay;
+     public boolean enableLatencyToast;
+     public boolean bindAllUsb;
+     public boolean mouseEmulation;
+diff --git a/app/src/main/java/com/limelight/utils/Dialog.java b/app/src/main/java/com/limelight/utils/Dialog.java
+index 7b3f9fd..0fc1b79 100644
+--- a/app/src/main/java/com/limelight/utils/Dialog.java
++++ b/app/src/main/java/com/limelight/utils/Dialog.java
+@@ -16,6 +16,7 @@ public class Dialog implements Runnable {
+     private final Runnable runOnDismiss;
+ 
+     private AlertDialog alert;
++    private android.app.Dialog feedback;
+ 
+     private static final ArrayList<Dialog> rundownDialogs = new ArrayList<>();
+ 
+@@ -31,9 +32,8 @@ public class Dialog implements Runnable {
+     {
+         synchronized (rundownDialogs) {
+             for (Dialog d : rundownDialogs) {
+-                if (d.alert.isShowing()) {
+-                    d.alert.dismiss();
+-                }
++                if (d.alert != null && d.alert.isShowing()) d.alert.dismiss();
++                if (d.feedback != null && d.feedback.isShowing()) d.feedback.dismiss();
+             }
+ 
+             rundownDialogs.clear();
+@@ -63,6 +63,19 @@ public class Dialog implements Runnable {
+         if (activity.isFinishing())
+             return;
+ 
++        if (activity instanceof cn.niguang.launcher.MobileStreamActivity) {
++            synchronized (rundownDialogs) {rundownDialogs.add(this);}
++            feedback=cn.niguang.launcher.MobileFeedback.message(activity,title,message,
++                activity.getResources().getString(android.R.string.ok),()->{
++                    synchronized (rundownDialogs) {rundownDialogs.remove(Dialog.this);}
++                    runOnDismiss.run();
++                },activity.getResources().getString(R.string.help),()->{
++                    synchronized (rundownDialogs) {rundownDialogs.remove(Dialog.this);}
++                    runOnDismiss.run();HelpLauncher.launchTroubleshooting(activity);
++                });
++            feedback.setCancelable(false);return;
++        }
++
+         alert = new AlertDialog.Builder(activity).create();
+ 
+         alert.setTitle(title);
+diff --git a/app/src/main/java/com/limelight/utils/SpinnerDialog.java b/app/src/main/java/com/limelight/utils/SpinnerDialog.java
+index 01fe269..da91f45 100644
+--- a/app/src/main/java/com/limelight/utils/SpinnerDialog.java
++++ b/app/src/main/java/com/limelight/utils/SpinnerDialog.java
+@@ -12,7 +12,7 @@ public class SpinnerDialog implements Runnable,OnCancelListener {
+     private final String title;
+     private final String message;
+     private final Activity activity;
+-    private ProgressDialog progress;
++    private android.app.Dialog progress;
+     private final boolean finish;
+ 
+     private static final ArrayList<SpinnerDialog> rundownDialogs = new ArrayList<>();
+@@ -41,7 +41,7 @@ public class SpinnerDialog implements Runnable,OnCancelListener {
+                 SpinnerDialog dialog = i.next();
+                 if (dialog.activity == activity) {
+                     i.remove();
+-                    if (dialog.progress.isShowing()) {
++                    if (dialog.progress != null && dialog.progress.isShowing()) {
+                         dialog.progress.dismiss();
+                     }
+                 }
+@@ -60,7 +60,11 @@ public class SpinnerDialog implements Runnable,OnCancelListener {
+         activity.runOnUiThread(new Runnable() {
+             @Override
+             public void run() {
+-                progress.setMessage(message);
++                if (progress instanceof cn.niguang.launcher.MobileFeedback.LoadingDialog) {
++                    ((cn.niguang.launcher.MobileFeedback.LoadingDialog)progress).setMessage("正在建立画面与声音连接");
++                } else if (progress instanceof ProgressDialog) {
++                    ((ProgressDialog)progress).setMessage(message);
++                }
+             }
+         });
+     }
+@@ -75,11 +79,15 @@ public class SpinnerDialog implements Runnable,OnCancelListener {
+ 
+         if (progress == null)
+         {
+-            progress = new ProgressDialog(activity);
+-
+-            progress.setTitle(title);
+-            progress.setMessage(message);
+-            progress.setProgressStyle(ProgressDialog.STYLE_SPINNER);
++            if (activity instanceof cn.niguang.launcher.MobileStreamActivity) {
++                progress = new cn.niguang.launcher.MobileFeedback.LoadingDialog(activity,"正在连接电脑","正在建立画面与声音连接",finish,null);
++            } else {
++                ProgressDialog legacy = new ProgressDialog(activity);
++                legacy.setTitle(title);
++                legacy.setMessage(message);
++                legacy.setProgressStyle(ProgressDialog.STYLE_SPINNER);
++                progress = legacy;
++            }
+             progress.setOnCancelListener(this);
+ 
+             // If we want to finish the activity when this is killed, make it cancellable

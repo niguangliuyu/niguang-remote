@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "release": "1.1.0-rc1",
+  "date": "2026-12-11",
+  "android_tests": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_tests": {
+    "passed": 39,
+    "failed": 0
+  },
+  "pure_java_regressions": "passed: touch, safe bounds, persistence, request state, messages, VPN validation, deployment and display selection",
+  "offline_release_build_and_lint_vital": "passed",
+  "locales": 9,
+  "ui_strings": 531,
+  "software_keyboard_keys": 87,
+  "new_network_endpoints": 0,
+  "manifest_unchanged": true,
+  "stable_pc_server_native_source_unchanged": true,
+  "stable_100_backup_hashes_verified": true,
+  "hardware_acceptance": "pending; operator controls all session and physical display actions",
+  "automatic_session_or_display_actions": false,
+  "github_uploaded": false,
+  "limits": [
+    "Native graphics renders and fake transports do not replace a connected hardware test.",
+    "Existing 1.0.0 dependency review remains applicable; this is not a new live penetration test."
+  ]
+}

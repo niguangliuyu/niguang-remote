@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "images": [
+    {
+      "file": "docs/media/keyboard-docked.png",
+      "width": 1702,
+      "height": 786,
+      "private_metadata_found": false
+    },
+    {
+      "file": "docs/media/keyboard-floating.png",
+      "width": 1702,
+      "height": 786,
+      "private_metadata_found": false
+    },
+    {
+      "file": "docs/media/shortcut-editor.png",
+      "width": 1702,
+      "height": 786,
+      "private_metadata_found": false
+    },
+    {
+      "file": "docs/media/sidebar-keyboard.png",
+      "width": 1702,
+      "height": 786,
+      "private_metadata_found": false
+    },
+    {
+      "file": "docs/media/sidebar-tools.png",
+      "width": 1702,
+      "height": 786,
+      "private_metadata_found": false
+    },
+    {
+      "file": "reports/ui-review/architecture.png",
+      "width": 1200,
+      "height": 480,
+      "private_metadata_found": false
+    },
+    {
+      "file": "reports/ui-review/pairing.png",
+      "width": 1200,
+      "height": 480,
+      "private_metadata_found": false
+    },
+    {
+      "file": "reports/ui-review/screen-modes.png",
+      "width": 1200,
+      "height": 480,
+      "private_metadata_found": false
+    },
+    {
+      "file": "reports/ui-review/session-flow.png",
+      "width": 1200,
+      "height": 480,
+      "private_metadata_found": false
+    }
+  ],
+  "origin": "generic native fixture renders and generated diagrams; no live desktop capture"
+}

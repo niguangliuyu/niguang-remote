@@ -1,0 +1,2406 @@
+[
+  {
+    "file": "sunshine-v2026.914.233613-source-only.tar.gz",
+    "url": "https://codeload.github.com/LizardByte/Sunshine/tar.gz/refs/tags/v2026.914.233613",
+    "upstream_sha256": "8daf9d5d77b04e501132a0a5529d40f36431a5925f4a3ba2fb30d5984f31eebd",
+    "sha256": "25428fddd17f01373d3287e4a93d15fd867c14f5cc68be2ff4060d866cd379a1",
+    "bytes": 32019640,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": []
+  },
+  {
+    "file": "virtual-display-driver-25.7.23-source-only.tar.gz",
+    "url": "https://codeload.github.com/VirtualDrivers/Virtual-Display-Driver/tar.gz/refs/tags/25.7.23",
+    "upstream_sha256": "f3124f0366413a3672acbfcb18327a8cf1fb8c505f7655e16926a0a8d0ffe228",
+    "sha256": "383fd1e23d03b7d5d260ea205ab26f56051ce6347d18028c0617adbef49416c5",
+    "bytes": 153586,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": []
+  },
+  {
+    "file": "wireguard-windows-v1.1.1-source-only.tar.gz",
+    "url": "https://git.zx2c4.com/wireguard-windows/snapshot/wireguard-windows-1.1.1.tar.xz",
+    "upstream_sha256": "2583f1f66a8da6aceccdeb686ffef971151b4d038b2e65e180efae57f4395e18",
+    "sha256": "8b3b30c18ba5b4fc252ce4c0b7644ee732c03057028bcc4df139f13eeb91dc09",
+    "bytes": 688253,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": []
+  },
+  {
+    "file": "foundation-sunshine-d1bf615-source-only.tar.gz",
+    "url": "https://codeload.github.com/AlkaidLab/foundation-sunshine/tar.gz/d1bf61510a20169f012deb1d8035ab9fe952696e",
+    "upstream_sha256": "0fee31a02d70e6398e0ce3d12626e8af8b35933805076d1719b2892e67115695",
+    "sha256": "3d8557238531c02092db9e1ba95741a100734e36a855e63d323d2f1355553d50",
+    "bytes": 30314611,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": [
+      {
+        "path": "foundation-sunshine-d1bf61510a20169f012deb1d8035ab9fe952696e/src_assets/windows/misc/helper/DevManView.exe",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "foundation-sunshine-d1bf61510a20169f012deb1d8035ab9fe952696e/src_assets/windows/misc/helper/SetDpi.exe",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "foundation-sunshine-d1bf61510a20169f012deb1d8035ab9fe952696e/src_assets/windows/misc/helper/device-toggler.exe",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "foundation-sunshine-d1bf61510a20169f012deb1d8035ab9fe952696e/src_assets/windows/misc/helper/restart64.exe",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "foundation-sunshine-d1bf61510a20169f012deb1d8035ab9fe952696e/src_assets/windows/misc/helper/setreg.exe",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      }
+    ]
+  },
+  {
+    "file": "wireguard-android-1.0.20260102-source-only.tar.gz",
+    "url": "https://codeload.github.com/WireGuard/wireguard-android/tar.gz/09b75c2bd37f749e2a8c85876394854113c74be7",
+    "upstream_sha256": "63dc6fef19010a87a56f28b1dd41227a8ef3d282c6d6ce76182a5afec1140f7a",
+    "sha256": "f6bff9b8999d62b68128674414ee8cb42c15bf6c8a784f21e2cb31281afd24c3",
+    "bytes": 377245,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": [
+      {
+        "path": "wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/gradle/wrapper/gradle-wrapper.jar",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      }
+    ]
+  },
+  {
+    "file": "voidlink-e916dac-source-only.tar.gz",
+    "url": "https://codeload.github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm/tar.gz/e916dac62b9346a7d97915846ea0c3d2b260500b",
+    "upstream_sha256": "1217fab9c4325bcf51067dc716a3d1249818b6ebb74ea83e8e98f549e709268e",
+    "sha256": "36ee3c55f22974a73d0d552f8434276a2724610f73f1d20648d01f665f9b5bf9",
+    "bytes": 29118960,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": [
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/Integrations/EasyTier/Artifacts/VoidLinkEasyTier.xcframework/ios-arm64-simulator/libvoidlink_easytier.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/Integrations/EasyTier/Artifacts/VoidLinkEasyTier.xcframework/ios-arm64/libvoidlink_easytier.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/iOS-Sim/libavcodec.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/iOS-Sim/libavformat.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/iOS-Sim/libavutil.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/iOS/libavcodec.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/iOS/libavformat.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/iOS/libavutil.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/tvOS-Sim/libavcodec.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/tvOS-Sim/libavformat.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/tvOS-Sim/libavutil.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/tvOS/libavcodec.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/tvOS/libavformat.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/FFmpeg/lib/tvOS/libavutil.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/SDL2/lib/iOS-Sim/libSDL2.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/SDL2/lib/iOS/libSDL2.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/SDL2/lib/tvOS-Sim/libSDL2.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/SDL2/lib/tvOS/libSDL2.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/opus/lib/iOS-Sim/libopus.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/opus/lib/iOS/libopus.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/opus/lib/libopus-sim.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/opus/lib/libopus.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/opus/lib/tvOS-Sim/libopus.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "VoidLink-previously-moonlight-zwm-e916dac62b9346a7d97915846ea0c3d2b260500b/libs/opus/lib/tvOS/libopus.a",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      }
+    ]
+  },
+  {
+    "file": "openssl-1.1.1q-source-only.tar.gz",
+    "url": "https://codeload.github.com/openssl/openssl/tar.gz/refs/tags/OpenSSL_1_1_1q",
+    "upstream_sha256": "0686897afd3a08223760db73d8034550401b53ffc545798d7ca476564f80315e",
+    "sha256": "8238af27c1d8f31f55204a816370db402a7a26a6f2bbd20db2fca02a4ae66d6e",
+    "bytes": 9552644,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": [
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/ca-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/ca-req.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/client.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dh1024.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dh2048.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dh4096.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dsa-ca.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dsa-pca.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dsa1024.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dsa512.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/dsap.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/pca-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/pca-req.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/privkey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/req.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/rsa8192.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/s1024key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/s1024req.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/s512-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/s512-req.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/server.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/server2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/apps/testCA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/crypto/dh/dh1024.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/crypto/dh/dh192.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/crypto/dh/dh2048.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/crypto/dh/dh4096.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/crypto/dh/dh512.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/bio/intca.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/bio/root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/bio/server-ec.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/bio/server.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/certs/apps/ckey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/certs/apps/intkey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/certs/apps/rootkey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/certs/apps/skey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/certs/apps/skey2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/cms/cacert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/cms/cakey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/cms/signer.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/cms/signer2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/smime/cacert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/smime/cakey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/smime/signer.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/demos/smime/signer2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/alt1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/alt1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/alt2-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/alt2-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/alt3-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/alt3-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad-pc3-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad-pc3-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad-pc4-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad-pc4-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad-pc6-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad-pc6-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad.key",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/bad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt10-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt10-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt2-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt2-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt3-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt3-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt4-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt4-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt5-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt5-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt6-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt6-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt7-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt7-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt8-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt8-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt9-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badalt9-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badcn1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/badcn1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert-768.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert-768i.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert-ec-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert-ec-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert-md5-any.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert-md5.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-cert2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-expired.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-key-768.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-key-ec-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-key-ec-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-key2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-name2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-nonbc.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-nonca.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-pss-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-pss-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-root2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ca-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca-anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cca-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/client-ed25519-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/client-ed25519-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/client-ed448-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/client-ed448-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot-anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/croot-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cross-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cross-root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cyrillic.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/cyrillic_crl.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/dhp2048.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert-768.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert-768i.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert-ec-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert-ec-named-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert-ec-named-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert-md5.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-cert2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-client-chain.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-client.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-ecdsa-client-chain.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-ecdsa-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-ed25519.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-expired.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-key-768.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-key-ec-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-key-ec-named-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-key-ec-named-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-name2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-pathlen.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-pss-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-pss-sha1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-pss-sha256-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-self-signed.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ee-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/embeddedSCTs1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/embeddedSCTs1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/embeddedSCTs1_issuer-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/embeddedSCTs1_issuer.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/embeddedSCTs3.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/embeddedSCTs3_issuer.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/goodcn1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/goodcn1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/interCA.key",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/interCA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/invalid-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/leaf.key",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/leaf.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/many-constraints.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/many-names1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/many-names2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/many-names3.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/nca+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/nca+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca2-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca2-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca3-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/ncca3-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/nroot+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/nroot+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/p256-server-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/p256-server-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/p384-root-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/p384-root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/p384-server-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/p384-server-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pathlen.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pc1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pc1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pc2-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pc2-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pc5-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/pc5-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-cert-768.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-cert-md5.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-cert-rsa2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-cert2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-cross-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-ed25519.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-ed448-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-ed448-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-expired.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-key-768.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-key2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-name2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-nonca.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-noserver.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root2+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root2+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/root2-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/rootCA.key",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/rootCA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/rootcert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/rootkey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/roots.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca-anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sca-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-cecdsa-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-cecdsa-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-dsa-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-dsa-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ecdsa-brainpoolP256r1-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ecdsa-brainpoolP256r1-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ecdsa-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ecdsa-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ed25519-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ed25519-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ed448-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-ed448-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-pss-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-pss-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-pss-restrict-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-pss-restrict-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/server-trusted.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/servercert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/serverkey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/some-names1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/some-names2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/some-names3.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot+anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot+clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot+serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot-anyEKU.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot-cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot-clientAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/sroot-serverAuth.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/subinterCA-ss.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/subinterCA.key",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/subinterCA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/untrusted.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/wrongcert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/wrongkey.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/certs/x509-check-key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/bad-cms.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/bad-int-pad0.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/bad-int-padminus1.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/bad_bio.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/bad_cert.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/bad_generalname.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/high_tag.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/int0.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/int1.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/d2i-tests/intminus1.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/danetest.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/D1_Cert_EE.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/D1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/D2_Cert_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/D2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/D3_Cert_EE.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/D3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ISIC_D1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ISIC_D2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ISIC_D3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ISIC_ND1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ISIC_ND2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ISIC_ND3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND1_Cert_EE.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND1_Cross_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND1_Issuer_ICA-Cross.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND2_Cert_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND3_Cert_EE.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/ND3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WKIC_D1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WKIC_D2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WKIC_D3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WKIC_ND1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WKIC_ND2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WKIC_ND3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WSNIC_D1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WSNIC_D2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WSNIC_D3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WSNIC_ND1_Issuer_ICA.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WSNIC_ND2_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/ocsp-tests/WSNIC_ND3_Issuer_Root.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/pkcs7-1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/pkcs7.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/beermug.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-1023line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-1024line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-1025line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-254-chars-at-the-end.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-254-chars-in-the-middle.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-255line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-256line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-257line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-blankline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-comment.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-earlypad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-extrapad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-infixwhitespace.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-junk.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-leadingwhitespace.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-longline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-misalignedpad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-onecolumn.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-oneline-multiple-of-254.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-oneline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-shortandlongline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-shortline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-threecolumn.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert-trailingwhitespace.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/csr.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-1023line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-1024line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-1025line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-255line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-256line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-257line.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-blankline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-comment.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-corruptedheader.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-corruptiv.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-earlypad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-extrapad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-infixwhitespace.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-junk.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-leadingwhitespace.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-longline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-misalignedpad.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-onecolumn.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-oneline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-onelineheader.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-shortandlongline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-shortline.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-threecolumn.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa-trailingwhitespace.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsa.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/dsaparam.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/04-test_pem_data/key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/invalid/c2pnb208w1-reducible.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/invalid/nistp256-nonprime.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/invalid/nistp256-offcurve.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/invalid/nistp256-wrongorder.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb163v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb163v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb163v2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb163v2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb163v3-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb163v3-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb176v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb176v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb208w1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb208w1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb272w1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb272w1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb304w1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb304w1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb368w1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2pnb368w1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb191v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb191v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb191v2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb191v2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb191v3-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb191v3-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb239v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb239v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb239v2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb239v2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb239v3-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb239v3-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb359v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb359v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb431r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/c2tnb431r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime192v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime192v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime192v2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime192v2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime192v3-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime192v3-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime239v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime239v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime239v2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime239v2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime239v3-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime239v3-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime256v1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/prime256v1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp112r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp112r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp112r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp112r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp128r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp128r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp128r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp128r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp160k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp160k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp160r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp160r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp160r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp160r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp192k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp192k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp224k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp224k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp224r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp224r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp256k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp256k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp384r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp384r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp521r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/secp521r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect113r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect113r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect113r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect113r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect131r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect131r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect131r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect131r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect163k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect163k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect163r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect163r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect163r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect163r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect193r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect193r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect193r2-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect193r2-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect233k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect233k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect233r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect233r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect239k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect239k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect283k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect283k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect283r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect283r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect409k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect409k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect409r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect409r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect571k1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect571k1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect571r1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/sect571r1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls1-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls1-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls10-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls10-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls11-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls11-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls12-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls12-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls3-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls3-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls4-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls4-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls5-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls5-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls6-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls6-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls7-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls7-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls8-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls8-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls9-explicit.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/15-test_ecparam_data/valid/wap-wsg-idm-ecid-wtls9-named.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/80-test_ocsp_data/cert.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/80-test_ocsp_data/key.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/90-test_gost_data/server-cert2001.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/90-test_gost_data/server-cert2012.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/90-test_gost_data/server-key2001.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/90-test_gost_data/server-key2012.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/recipes/ocsp-response.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/serverinfo.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/serverinfo2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/session.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/shibboleth.pfx",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smdh.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smdsa1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smdsa2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smdsa3.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smdsap.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smec1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smec2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smec3.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smroot.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smrsa1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smrsa2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/smime-certs/smrsa3.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testcrl.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testdsa.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testdsapub.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testec-p256.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testecpub-p256.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/tested25519.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/tested25519pub.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/tested448.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/tested448pub.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testp7.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testreq2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testrsa.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testrsa_withattrs.der",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testrsa_withattrs.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testrsapub.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testsid.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/testx509.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/v3-cert1.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      },
+      {
+        "path": "openssl-OpenSSL_1_1_1q/test/v3-cert2.pem",
+        "reason": "omit precompiled/nested binary or public credential fixture"
+      }
+    ]
+  },
+  {
+    "file": "opus-1.3-source-only.tar.gz",
+    "url": "https://codeload.github.com/xiph/opus/tar.gz/refs/tags/v1.3",
+    "upstream_sha256": "f5a7085b767e89d76271baf5587ae6394f2a7f2a674e6ef86dd621379198e156",
+    "sha256": "661164c546cef6198dc545defcc1edc61d6fd51b39e29d6967ac910dbfca87d6",
+    "bytes": 806400,
+    "kind": "filtered-source-snapshot",
+    "recursive_submodules_included": false,
+    "excluded_files": []
+  }
+]

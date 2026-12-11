@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "scope": "release-eligible files and top-level tar/locked ZIP member content; build/runtime directories excluded",
+  "files_and_members_checked": 35370,
+  "archives_opened": 37,
+  "findings": [],
+  "passed": true,
+  "limitations": [
+    "No scan guarantees absence of all sensitive information.",
+    "Original, hash-locked upstream source archives retain public test certificates/keys and tool fixtures; these are not deployment identities.",
+    "Upstream attribution is retained; external fingerprints are checked inside archive members.",
+    "This is not a legal opinion or a functional device test."
+  ]
+}

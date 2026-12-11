@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "built_from_source": true,
+  "crypto": "Mbed TLS 3.6.8 / Apache-2.0",
+  "opus": "1.6.1",
+  "wireguard_android": "1.0.20260102",
+  "go": "1.24.3 + upstream CLOCK_BOOTTIME patch",
+  "android_api": 26,
+  "ndk": "28.2.13676358",
+  "libraries": [
+    {
+      "abi": "arm64-v8a",
+      "file": "libmoonlight-core.so",
+      "sha256": "9595d3de23b5df26b4d568cc1e573b760403cf8daddd2960948b2a7cd6bdb60d",
+      "bytes": 450440
+    },
+    {
+      "abi": "arm64-v8a",
+      "file": "libwg-go.so",
+      "sha256": "7b41636779fc8ce7a0dfc9f51d56a57729e18a7dea1af3783df50337723e38e7",
+      "bytes": 3362320
+    },
+    {
+      "abi": "armeabi-v7a",
+      "file": "libmoonlight-core.so",
+      "sha256": "8bec7771b49fb2888fc63be6492f22bb28c12aeb1558fc7355f6fe8fcee92ad7",
+      "bytes": 326180
+    },
+    {
+      "abi": "armeabi-v7a",
+      "file": "libwg-go.so",
+      "sha256": "fe6d5d5ac8993216d0c8d7ab4a969de3d5b73e48aeb59e79d14db25016259d44",
+      "bytes": 3171508
+    },
+    {
+      "abi": "x86_64",
+      "file": "libmoonlight-core.so",
+      "sha256": "cc47d390af99b4d558d4203693bc48c317eef81073c9c3aee75e9e8f38a2a550",
+      "bytes": 483712
+    },
+    {
+      "abi": "x86_64",
+      "file": "libwg-go.so",
+      "sha256": "ef470a1e5b234eae68ffa267ff11e02ba8d5a93c8f61edc84bd3d02fc9bb4971",
+      "bytes": 3604432
+    },
+    {
+      "abi": "x86",
+      "file": "libmoonlight-core.so",
+      "sha256": "f58d5a5ab7e7f6b20011429e7841c7afb8cf2d8bd42447e86f2a63864879e633",
+      "bytes": 492268
+    },
+    {
+      "abi": "x86",
+      "file": "libwg-go.so",
+      "sha256": "267ae500a4dff1f15bde76039c42dc636a17160c6adad459abfc662bf99d149f",
+      "bytes": 3194916
+    }
+  ],
+  "build_inputs": {
+    "schema": 1,
+    "kind": "native",
+    "fingerprint": "2fcb8d69febde3c5f79c62758280cf35ae40b4eafa4d8a3290abc763f1830aa2",
+    "inputs": [
+      {
+        "path": "native/CMakeLists.txt",
+        "sha256": "267956659be6ff80cf46832f1ac36fa601389688ff63c17e2d8da4da9f45d4bc"
+      },
+      {
+        "path": "third-party/go-module-source-lock.json",
+        "sha256": "1049707a78199314749ba51330ff48aa351bf94700e1a36dc019d5ab179d71b1"
+      },
+      {
+        "path": "third-party/native-source-lock.json",
+        "sha256": "a8dab8006580adc553ac71b6f9cc8f1112266b37b2252bf7b0c51d60e193e81d"
+      },
+      {
+        "path": "tools/build-native.py",
+        "sha256": "a7785835e5b9702a938713c877c8c389ff216e07743b02e41961cc9f32cdad35"
+      },
+      {
+        "path": "tools/build_inputs.py",
+        "sha256": "079baab2406596c72cd6bf1171037272f190770f9d895a566f5f5e7d10584351"
+      },
+      {
+        "path": "vendor/android-cpufeatures/cpu-features.c",
+        "sha256": "1b8a88eb7d3a5437d17e12475539398d3e1c5eef13d85941679841254af0a8f5"
+      },
+      {
+        "path": "vendor/android-cpufeatures/cpu-features.h",
+        "sha256": "f4989fabece7ea538e3c1272dca47f8a9a4423a87c79a1344a2611e884cb7319"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/callbacks.c",
+        "sha256": "db2ceafb0e2e405c01b69dd0186b1fc254f95e1f401f6ee33eaba0871bd17a1a"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/controller_list.h",
+        "sha256": "589082474858887f72cdd6c01ce5ff6f42ae0ae76935a99c46686a4dbb3f7ce2"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/controller_type.h",
+        "sha256": "79c2d4b80e509fb112bd7f93ad6eb993e6f4647747951205efaa883c6a28cd2b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/minisdl.c",
+        "sha256": "c6b374de2128fb07329dfe86b5befc68ade56f85c901fd722741ac4179bdeead"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/minisdl.h",
+        "sha256": "8afc3ff7ba0d823bff19ab444f2dfa216f4bafa5acb65844a18fa4cdffaeca35"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/.gitignore",
+        "sha256": "f23a441f2391e756064f3c1c7b35801c9a7edacb1956e381ba4f7a0a4d254903"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/appveyor.yml",
+        "sha256": "7f195a5f4fec5743318116f4c43384cc79e82fce36a041d5ec38dacb3ec72936"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/cmake/FindMbedTLS.cmake",
+        "sha256": "ed404c54281f33c9b961f96236e0c7bb7f3ecdd71f82e42dd43ca688cbf30706"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/CMakeLists.txt",
+        "sha256": "07c71b61d1fe4cf7df92016011c9354fd9503b0ccc645e7515488feb988f3b67"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/callbacks.c",
+        "sha256": "005540118eff46ffef5aff373ef773a497902d867759bf364e79e39875919415"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/ChangeLog",
+        "sha256": "800111af296ef603065d04ef3c3cab89245b3c59a78a7307687596dd45f67ef0"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/CMakeLists.txt",
+        "sha256": "cb09750b55d42c9f8c49ce20875383edb740923853c473fdd553f9ff74e28e6e"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/compress.c",
+        "sha256": "f14e3479d059c99189bc941bfb31339b1d754b18647c0efa261fab1dbeb63835"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/configure.ac",
+        "sha256": "a3b2dd0fdd8133dc41d3cd4e4dd7eb6554707a7ade46e82bfd45ad037f5d8ba0"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/design.dox",
+        "sha256": "6af8d4d1e8c323ac490fe06a574405cda41d87cd5add9eacd2ff1f524ee71e9b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/FAQ.dox",
+        "sha256": "ce2f94728cf59740b4e1a863bd8db0cc307470b72ea020292934af2dbebc626f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/install.dox",
+        "sha256": "a3f014e79bcf77283986888d8229279d0342d588ae798cfa8ba7b54eba6b41d0"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/license.dox",
+        "sha256": "3da556a64711853179f381783da8931f3d8888e78f17ecd6dbabe8d6012cc286"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/mainpage.dox",
+        "sha256": "edf3646d050166da40375d9059dc84b90a15263fa5fb558b2d19229278a74bea"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/tutorial.dox",
+        "sha256": "dff8a7c6049301f91dfcb8c6b531761cb915fcb58b354224f54d693efbad9d05"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/Doxyfile",
+        "sha256": "0768794db684b91844fee981f2e806108fa0c6856946720484da35171292c772"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/DoxygenLayout.xml",
+        "sha256": "fb7447783f1da07446be8a2e19e733edecd806c7f701b09d41fe51c91affed2c"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/enet.dsp",
+        "sha256": "e616f4088ce8fcb38efd2372b6264d01f37241bdec4ccf461a297e3a0782a0e4"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/enet_dll.cbp",
+        "sha256": "36a09b36197b85cb0683f15ccd32a1dda6ee48197884f1c2facf2a2e86f242b9"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/host.c",
+        "sha256": "89ec09a479e41866976148255b566430b401cb2b16be96432a1de7465246d4b4"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/callbacks.h",
+        "sha256": "07503c89a70c602d0713299efb9a548e743e260b0ede204931a06ffae6ad2e1b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/enet.h",
+        "sha256": "5c07b18cffaedbe3b02fc3075acc76ee4ee06dcdf6c0de9f775c6d72ae4000d1"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/list.h",
+        "sha256": "a8b8f60c838e12b2505fe1bda66a1c31046bc0c5225d2a9731d0508a19387c2f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/protocol.h",
+        "sha256": "7ccfe356d899bd69e024acf1200dfcb306fcb70f428ca1e8aab94bdf924e104f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/time.h",
+        "sha256": "b025aee33536c608e15e7c2e3354d64c5a0e7cf81c3ed5e79fecf413133299bc"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/types.h",
+        "sha256": "5a3dd1641333f8cfcf5565e7539cd0d00da497777fe8e3c9cc9c538a2ddfba59"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/unix.h",
+        "sha256": "4fcce7170e2a0ba9df986dd14670959f673c6a8c72c78d5f5117e0fab0b845f4"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/utility.h",
+        "sha256": "7ac6c7d50c8e74caa5181add463d35e75f721324b7be1470265ec6016318d210"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/include/enet/win32.h",
+        "sha256": "ba0fcb977a7e2c69f1ac81ed23b51d12f88e1aa8139f342915de15bb6689588b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/libenet.pc.in",
+        "sha256": "2d35f6045a9cd66dc14de39b7b3703ed185dda210de7cf77273960d99f751152"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/LICENSE",
+        "sha256": "3c326d1182a09bdd48101b7eab2bf2312c76286e756b46cd24844359d7dfecf3"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/list.c",
+        "sha256": "361b6b42e2870c835a0a37b5b4e649c82436b0e2189ef285bfd75373c5a0471f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/m4/.keep",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/Makefile.am",
+        "sha256": "bc86c8076f7adaafd4070d0b2f8032c2c454bc3ee518974da330f34b8e4f3594"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/packet.c",
+        "sha256": "6efa345fca1550f9d83541f7115ca335be231431a388c97119e8890dfde48795"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/peer.c",
+        "sha256": "d7512fb5bc06680aa24c4beaf07219c74b59af4d2b2f61b49a7f6daaf3a166bf"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/premake4.lua",
+        "sha256": "c5045a1d93b5bb286f5dddb1c096fc635fc550900e51f8e9fc24d159716d1b15"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/protocol.c",
+        "sha256": "77d0354b6fdcc480427766abba14782a06d2fee720594f52f159257b00f3a8b6"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/README",
+        "sha256": "d7ce9d73f240c611ba778ede713ccb3a0998b15fb3c21089dcf2258ba98f43a4"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/unix.c",
+        "sha256": "cc957d3cd1b502112e27a0c14581041a04ed13820d4160f5edec969a85091ad3"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/win32.c",
+        "sha256": "1f4174f140f2231e03c92f70c89ec6901630ac5ad7f04bfea09c9858f8dea1fc"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/LICENSE.txt",
+        "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/.clang-format",
+        "sha256": "8ddd0b9fce4c7abc5611e6db1a0a1699c9e9b72592a8417aa4fddf7fd97b4427"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/.gitignore",
+        "sha256": "20181d12dbcac92b1c3810ae7742d9bc265c677820e1e79103bd3af3f0bf0758"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/gf2_8_affine_mat.h",
+        "sha256": "ba3c169ca53ae6f17523e4d0ca7bd96cb51f994b12d5839592bd49a7b725aa89"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/gf2_8_tables.h",
+        "sha256": "5068e10330230581fddbb6cb3864359327555964e7e73233ca3c06d9eabe2126"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas16.c",
+        "sha256": "064e56bd48bec7f810e39ff3ec76231d9bfba477dc3f85fed0f8f1464cc5b5dc"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas16.h",
+        "sha256": "663772be165f998ae6566f82ce85191142f6b1b4fd69f0bba9f8e97f2f305344"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas16_afft.c",
+        "sha256": "55a68902601d2546911d9140c3d07183d72838764f2ccfc2d840c32b6c1d8bbe"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas16_afft.h",
+        "sha256": "486a7c66f8e5f7da7c7bee7e90420c9840fe2048906d2a587bf3bbeb1d58cc8c"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas_common.c",
+        "sha256": "10533c2b9f3d30fb98b815cba13b3a01fcf1a3b1d63dee0c64b5ce751f21c7b6"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas_common.h",
+        "sha256": "ead563c1710c52381bcda8f3a448b8f5589103addb7d95a00b37851f790f095f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas_lite.c",
+        "sha256": "6af1839d11603c1a5114844ec593d40911a4c5d3c0f273f4370aca15a9d56750"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/oblas_lite.h",
+        "sha256": "d2a285071c51b3c6b90c96b33d3f32ad1e98e2b3705620462321492ed0fef760"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/graph.png",
+        "sha256": "b69b4f5219202b795ec05862f7f7f868a378fed7ac640e6c314ed79e7e67b869"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/LICENSE",
+        "sha256": "22372a6da1d4fbf640798a70c1014ff47b9669e2cd97a98bca5fc6d38fc67a82"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/Makefile",
+        "sha256": "f1514f8040c809a98755820a145b8547f0b7c3214ae914b824b4bbf59328083d"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/README.md",
+        "sha256": "b6d5cc7500aed37a3fb680773393d30d4dd4095cb4fb0bccac29a3e18afbbcff"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs.c",
+        "sha256": "35d5e10a4b3c401cf3c21bc7012ac87f2e02278558cc79673267f604aa227323"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs.h",
+        "sha256": "8befcc19e942900906332eaf9ceead15208e9a0f384a28f40e7c9d139927bb71"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs16.c",
+        "sha256": "99591d26db64fe55790d3bd643bfbe3f29b95a24670893b9592f9e084efd4858"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs16.h",
+        "sha256": "495d6def512f1df903865f00c35eb9c19d17a7b503c9b4fc7e616e53f094c053"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs16_afft.c",
+        "sha256": "28a24b33b2ff89c9cf209a0c37c30515f1b5439c16bc5c83abd115b053eaa48f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs16_afft.h",
+        "sha256": "f0a6b064415d8376acf9d972fdffdcbc322758079766d1daa6427ffaebc59d30"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/00util/bench.c",
+        "sha256": "e6d57479739154eafb9e37e21693bd186b5a3d88df70297754f0ed6814918b7b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/00util/bench16.c",
+        "sha256": "37e73869c9fe4f495c8ed39e59002c45365255b7f5d45965efb64969afa6a446"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/00util/bench16_afft.c",
+        "sha256": "0cc0ecfffbb5164657c82a18814753d5874a6ae0fb8a8c9110360c5f62a69957"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/00util/test.c",
+        "sha256": "fe6662f8df027876f498930c09ba72b75dd487fa9e8b45d59f77d6d530c5a6c2"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/00util/test16.c",
+        "sha256": "36340a2d21a0728910c0b61d24b3fe090441d28e9910435551eb56d6fcd9732b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/00util/test16_afft.c",
+        "sha256": "6eac832502ed65cc69b8c29a4145b7825b01a3a40f7473ac808357cd8f24e105"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/10random_schemes.t",
+        "sha256": "23beeb758026d7d5b98081795f980bc6ab00f9a7b497388eac0e139d87249b84"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/15random_schemes16.t",
+        "sha256": "b4ee476b71c49d8216f7421b39c2a37ba0071a0bb854bbeef5dbf270439c3543"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/16random_schemes16_afft.t",
+        "sha256": "36d90fa1a1129810f9ff9b06a8e65626027f49b11aea2be40bc88ed3329596ec"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/20sample_bench.t",
+        "sha256": "ee99e6d761717b0830f264fe937dc0d9caa9e6b479d9ab64e39c60a509a71daf"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/25sample_bench16.t",
+        "sha256": "72a89adf4161f86c14eab0af167e69514afa4dbf990ba2c4fd37f2dafa73c343"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/26sample_bench16_afft.t",
+        "sha256": "90e934753062e664e30591d2cb547bdbaaf17648d0c53ec11fc16153db2b0e42"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/Util.pm",
+        "sha256": "3117d24c52884a7f859722713ee7502df434242b73fb421de77df20d1871e596"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/README.md",
+        "sha256": "9d0482ffc3fdc3eb816ece1084d064595c6955af1b228790af7dc5a50af0d86e"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/reedsolomon/rs.c",
+        "sha256": "81a369536f6c32ace654ef82cc427cb9042f507cfb5fd5a48bf2ca4c8b1c6529"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/reedsolomon/rs.h",
+        "sha256": "d61adef64a44cddd6b7680fa53fcd31729a89904ade0996a810a7626c039faa4"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/AudioStream.c",
+        "sha256": "a8900777dde9183a83b4399cb35de3b52ec4ddb78744bf4b9bbdfe328d22e001"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/ByteBuffer.c",
+        "sha256": "e10b88814793842fa39391252577d7d1b3a6fc06fd818e7c9e29ce78365d2c52"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/ByteBuffer.h",
+        "sha256": "3c5f65fc499701fa00f00ab2652ce5fef90f8f51d1097a18c721d4f85b70c00d"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Connection.c",
+        "sha256": "71680db67d2b89e26cd394f352b851b8a272c5332330d61034c211cee148dfd5"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/ConnectionTester.c",
+        "sha256": "31be38eb5bdec3ad011dfc5a4beb5806a15c083cb7ec502f3fdb6b696b54fe63"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/ControlStream.c",
+        "sha256": "0839dd27c6828cd840a23930e892e6f964d9c4852b53b5a7f1214f425e6e8316"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/FakeCallbacks.c",
+        "sha256": "d28336fe83c10279b12c7965950c49c20637a6f9db81d221d73cf86a3f73df84"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Input.h",
+        "sha256": "9341cd3003228c37fe4c170841e5c3e47245edcfdb73fc5be0b1e2bc87a8c17a"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/InputStream.c",
+        "sha256": "463eaa4da88963f35874d31296e88c3862ac6725e9d0cf5b2d82f1bf9c1800ac"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Limelight-internal.h",
+        "sha256": "535df1c57626ad246cc081c5c212acdf362aea5c8d5efdb22e27d2011ecee19c"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Limelight.h",
+        "sha256": "9f8ea94a6f9b1beb0bf32ab0efe3ae11a351860b7c36eadacbef78aa9d2f14f6"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/LinkedBlockingQueue.c",
+        "sha256": "a6507ebdff3ff230f995a8ea69b484926b1f805941ca71f622f749c58538224e"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/LinkedBlockingQueue.h",
+        "sha256": "3e3d3f622080ba9835816079e983008b4d5cf175575ea503e044e3a80005a68f"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Misc.c",
+        "sha256": "c1dc559f3d1a97e1120c61fc92d634c35866e335bfca022fc7d3ce06d7507603"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Platform.c",
+        "sha256": "370b6d95b834e58fbcfeb7e8e7b8c2b3fbfa71fd448316083edf84fdb4377a3b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Platform.h",
+        "sha256": "e66b5dd3f3f6a7d0426bae1838ed11a969f2dfdb85fa0d7a127ccb76f2105883"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/PlatformCrypto.c",
+        "sha256": "73d0b0b8d3c791497664e432423de57e8316a7f939204075bcffc5bbfc248df3"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/PlatformCrypto.h",
+        "sha256": "177def4422bb9f3c1a8928654102fa6414d1adc102f1c8f9e647a1143f12746c"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/PlatformSockets.c",
+        "sha256": "153f27ffefaffd10d1747919c0a5b6b9f011a564103d15e410a4c5765c7ab33b"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/PlatformSockets.h",
+        "sha256": "a36b3fa07cb13336f6f6fc07e79d2d78c565d41bda5383c7ae7d62d8d4363890"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/PlatformThreads.h",
+        "sha256": "648d9395248cb657584ce9bf7627430764692acb0e27698b75c04cc1b64ff747"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RecorderCallbacks.c",
+        "sha256": "be74f586fe76ed32a0c171d7110008bd1f74b9cd097f5811223831ecab0b2a8e"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RtpAudioQueue.c",
+        "sha256": "b2d67012efaea75f5c858ac2ae82b63e0bc4fc77a5d5d151d60e031ed0391464"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RtpAudioQueue.h",
+        "sha256": "dd2d6a4706a2d860c91e666d3c494566b65cac5aa9f6fa3e507198c32e72f6a8"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RtpVideoQueue.c",
+        "sha256": "a948818929d51519641d3172a59f8c509f32cf0b611e2ce3d45227f87daf624a"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RtpVideoQueue.h",
+        "sha256": "8da79ad9a7efc0f79d02cdb0275ff443fdd451b5fc23a9acbb82bfba969adb5a"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Rtsp.h",
+        "sha256": "65aaac15ba3f568ec88781a77ad5e34b44cac9f9654ed13734a8322be94b92cc"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RtspConnection.c",
+        "sha256": "4196d88607fe9b15e7ddf1f0d0191d5d216c55682f65380805ef360a7e750413"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/RtspParser.c",
+        "sha256": "b80ddf5c020b33dd25d44401e1a9d2e081ee128b1de88a7d6f646663844c7a88"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/SdpGenerator.c",
+        "sha256": "23b5be261e51e498903139ce08152c090b8c7143210d2ef94f141989b536cff2"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/SimpleStun.c",
+        "sha256": "2e3a33faed3c26b47ea1fcbc32c1b04cd928321c67949834b7bb85b6556440f0"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/Video.h",
+        "sha256": "6a4cf1544cbac618e08b4517794c4863e0ee9805addb9878847815265089e367"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/VideoDepacketizer.c",
+        "sha256": "3a0909a8031b16d2e75c95e5d3d1ffcd1e682fb64fc10173c5d91f3f265b9b57"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/src/VideoStream.c",
+        "sha256": "8451e3704973d2e6584638d70ba95ccd03ee11b06f6bf10b981464f024ba200a"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/simplejni.c",
+        "sha256": "6689211144355caa70891c8f8115bfddd310daaa9b5771cdf03ed2329b0dad95"
+      },
+      {
+        "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/usb_ids.h",
+        "sha256": "5a477cb748b6e90d31de93a6f7e6b1cd13064327d3dc18c168b64600224b603a"
+      }
+    ]
+  }
+}

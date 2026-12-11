@@ -1,0 +1,28 @@
+Source: golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb/device/sticky_linux.go
+/* SPDX-License-Identifier: MIT
+ *
+ * Copyright (C) 2017-2025 WireGuard LLC. All Rights Reserved.
+ *
+ * This implements userspace semantics of "sticky sockets", modeled after
+ * WireGuard's kernelspace implementation. This is more or less a straight port
+ * of the sticky-sockets.c example code:
+ * https://git.zx2c4.com/WireGuard/tree/contrib/examples/sticky-sockets/sticky-sockets.c
+ *
+ * Currently there is no way to achieve this within the net package:
+ * See e.g. https://github.com/golang/go/issues/17930
+ * So this code remains platform dependent.
+ */
+
+Source: golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb/device/timers.go
+/* SPDX-License-Identifier: MIT
+ *
+ * Copyright (C) 2017-2025 WireGuard LLC. All Rights Reserved.
+ *
+ * This is based heavily on timers.c from the kernel implementation.
+ */
+
+Source: golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb/conn/bind_std.go
+/* SPDX-License-Identifier: MIT
+ *
+ * Copyright (C) 2017-2025 WireGuard LLC. All Rights Reserved.
+ */

@@ -1,0 +1,72 @@
+plugins { id 'com.android.application' }
+dependencyLocking { lockAllConfigurations() }
+android {
+    namespace 'com.limelight'
+    compileSdk 36
+    buildToolsVersion '35.0.0'
+    defaultConfig { applicationId 'cn.niguang.launcher.opensource'; minSdk 26; targetSdk 35; versionCode 43; versionName '1.1.0'; buildConfigField 'boolean','ROOT_BUILD','false'; resValue 'string','app_label','niguang的远控'; resValue 'string','app_label_root','niguang的远控' }
+    buildFeatures { buildConfig true; resValues true }
+    sourceSets { main {
+        assets.srcDirs=['src/main/assets','build/generated/ui-locales-assets']
+        java.srcDirs=['../../vendor/moonlight-android/app/src/main/java','../../android/src','src/main/java']
+        res.srcDirs=['../../vendor/moonlight-android/app/src/main/res','src/main/res']
+        jniLibs.srcDirs=['src/main/jniLibs']
+        manifest.srcFile 'src/main/AndroidManifest.xml'
+    } }
+    testOptions { unitTests { includeAndroidResources = true; all { systemProperty 'robolectric.dependency.repo.url','https://repo.maven.apache.org/maven2'; maxHeapSize='2g' } } }
+    compileOptions { encoding 'UTF-8'; sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildTypes { release { minifyEnabled false }; debug { applicationIdSuffix '.preview' } }
+    packaging {
+        // OSGi multi-release metadata is not used on Android. Legal texts are
+        // retained separately in the complete offline notices and source ZIP.
+        resources { excludes += ['/META-INF/*.md','/META-INF/DEPENDENCIES','/META-INF/versions/9/OSGI-INF/MANIFEST.MF'] }
+        jniLibs { keepDebugSymbols += ['**/*.so'] }
+    }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.16.1'
+    implementation 'org.bouncycastle:bcprov-jdk18on:1.87'
+    implementation 'org.bouncycastle:bcpkix-jdk18on:1.87'
+    implementation 'org.jcodec:jcodec:0.2.3'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.squareup.okio:okio:3.6.0'
+    implementation 'org.jmdns:jmdns:3.5.7'
+    implementation 'com.github.cgutman:ShieldControllerExtensions:1.0.1'
+    implementation project(':wireguard-tunnel')
+}
+
+// Refuse APKs that silently omit or substitute the source-built native layer.
+tasks.register('verifyNativeInputs') {
+    doLast {
+        def root=rootProject.projectDir.parentFile
+        exec { commandLine(System.getenv('PYTHON') ?: (System.getProperty('os.name').toLowerCase().contains('windows')?'python':'python3'), new File(root,'tools/build_inputs.py').absolutePath) }
+        if(!new File(projectDir,'src/main/assets/licenses/index.html').isFile()) throw new GradleException('Generate the complete offline license notices before release')
+        def report=new groovy.json.JsonSlurper().parse(new File(root,'reports/native-build.json'))
+        def expected=['arm64-v8a','armeabi-v7a','x86_64','x86'].collectMany { abi -> ['libmoonlight-core.so','libwg-go.so'].collect { lib -> abi+'/'+lib } }.toSet()
+        def actual=report.libraries.collect { it.abi+'/'+it.file }.toSet()
+        if (!report.built_from_source || actual!=expected) throw new GradleException('Build all four ABIs with tools/build-native.py first')
+        report.libraries.each { item ->
+            def file=new File(projectDir,'src/main/jniLibs/'+item.abi+'/'+item.file)
+            def digest=java.security.MessageDigest.getInstance('SHA-256').digest(file.bytes).encodeHex().toString()
+            if(digest!=item.sha256) throw new GradleException('Native input hash mismatch: '+item.abi+'/'+item.file)
+        }
+    }
+}
+tasks.named('preBuild').configure { dependsOn 'verifyNativeInputs' }
+tasks.register('writeDependencyInventory') {
+    doLast {
+        def view=configurations.releaseRuntimeClasspath.incoming.artifactView {
+            componentFilter { id -> id instanceof org.gradle.api.artifacts.component.ModuleComponentIdentifier }
+        }
+        def items=view.artifacts.artifacts.collect { a ->
+            def id=a.id.componentIdentifier
+            [group:id.group,name:id.module,version:id.version,type:a.file.name.endsWith('.aar')?'aar':'jar',file:a.file.name,sha256:java.security.MessageDigest.getInstance('SHA-256').digest(a.file.bytes).encodeHex().toString()]
+        }.sort { it.group+':'+it.name }
+        def out=new File(rootProject.projectDir.parentFile,'reports/android-runtime-dependencies.json')
+        out.text=groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson([schema:1,artifacts:items]))+'\n'
+    }
+}
+
+tasks.register('stageUiLocales', Copy) { from('../../assets/i18n/ui-locales.json'); into(layout.buildDirectory.dir('generated/ui-locales-assets')) }
+tasks.named('preBuild').configure { dependsOn('stageUiLocales') }

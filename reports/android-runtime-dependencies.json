@@ -1,0 +1,133 @@
+{
+    "schema": 1,
+    "artifacts": [
+        {
+            "group": "androidx.annotation",
+            "name": "annotation-jvm",
+            "version": "1.9.1",
+            "type": "jar",
+            "file": "annotation-jvm-1.9.1.jar",
+            "sha256": "1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0"
+        },
+        {
+            "group": "androidx.collection",
+            "name": "collection-jvm",
+            "version": "1.5.0",
+            "type": "jar",
+            "file": "collection-jvm-1.5.0.jar",
+            "sha256": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341"
+        },
+        {
+            "group": "com.github.cgutman",
+            "name": "ShieldControllerExtensions",
+            "version": "1.0.1",
+            "type": "aar",
+            "file": "ShieldControllerExtensions-1.0.1.aar",
+            "sha256": "f53ddeedfa584db60d66e11ba675d322813b60706f9b213976bf95994fcb7384"
+        },
+        {
+            "group": "com.google.code.findbugs",
+            "name": "jsr305",
+            "version": "3.0.2",
+            "type": "jar",
+            "file": "jsr305-3.0.2.jar",
+            "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        },
+        {
+            "group": "com.squareup.okhttp3",
+            "name": "okhttp",
+            "version": "4.12.0",
+            "type": "jar",
+            "file": "okhttp-4.12.0.jar",
+            "sha256": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0"
+        },
+        {
+            "group": "com.squareup.okio",
+            "name": "okio-jvm",
+            "version": "3.6.0",
+            "type": "jar",
+            "file": "okio-jvm-3.6.0.jar",
+            "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412"
+        },
+        {
+            "group": "org.bouncycastle",
+            "name": "bcpkix-jdk18on",
+            "version": "1.87",
+            "type": "jar",
+            "file": "bcpkix-jdk18on-1.87.jar",
+            "sha256": "a44be2660d72ed88673372b8cc2d53a25a5aaf27122fb803ed93f07147536aa1"
+        },
+        {
+            "group": "org.bouncycastle",
+            "name": "bcprov-jdk18on",
+            "version": "1.87",
+            "type": "jar",
+            "file": "bcprov-jdk18on-1.87.jar",
+            "sha256": "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa"
+        },
+        {
+            "group": "org.bouncycastle",
+            "name": "bcutil-jdk18on",
+            "version": "1.87",
+            "type": "jar",
+            "file": "bcutil-jdk18on-1.87.jar",
+            "sha256": "af46dd381553fdc466cd0c18f8bf2144c7dbcb7337eee3e16cab15e96613ddf0"
+        },
+        {
+            "group": "org.jcodec",
+            "name": "jcodec",
+            "version": "0.2.3",
+            "type": "jar",
+            "file": "jcodec-0.2.3.jar",
+            "sha256": "e07abdd06f4cf3356a9490e132035dbbb5bfad1a6a602126d1a4686a762ecb7e"
+        },
+        {
+            "group": "org.jetbrains.kotlin",
+            "name": "kotlin-stdlib",
+            "version": "1.9.24",
+            "type": "jar",
+            "file": "kotlin-stdlib-1.9.24.jar",
+            "sha256": "858b902696da9cf585ab9d98ffc1c2712269828354dfe9107e3711b084a36468"
+        },
+        {
+            "group": "org.jetbrains.kotlin",
+            "name": "kotlin-stdlib-jdk7",
+            "version": "1.9.10",
+            "type": "jar",
+            "file": "kotlin-stdlib-jdk7-1.9.10.jar",
+            "sha256": "ac6361bf9ad1ed382c2103d9712c47cdec166232b4903ed596e8876b0681c9b7"
+        },
+        {
+            "group": "org.jetbrains.kotlin",
+            "name": "kotlin-stdlib-jdk8",
+            "version": "1.9.10",
+            "type": "jar",
+            "file": "kotlin-stdlib-jdk8-1.9.10.jar",
+            "sha256": "a4c74d94d64ce1abe53760fe0389dd941f6fc558d0dab35e47c085a11ec80f28"
+        },
+        {
+            "group": "org.jetbrains",
+            "name": "annotations",
+            "version": "13.0",
+            "type": "jar",
+            "file": "annotations-13.0.jar",
+            "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+        },
+        {
+            "group": "org.jmdns",
+            "name": "jmdns",
+            "version": "3.5.7",
+            "type": "jar",
+            "file": "jmdns-3.5.7.jar",
+            "sha256": "4fc9fd185885bf175a6ae0eaeb6b568fdf90abbdffa81d4bbebe9df5836dccda"
+        },
+        {
+            "group": "org.slf4j",
+            "name": "slf4j-api",
+            "version": "1.7.25",
+            "type": "jar",
+            "file": "slf4j-api-1.7.25.jar",
+            "sha256": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79"
+        }
+    ]
+}

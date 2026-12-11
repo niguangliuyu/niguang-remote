@@ -1,0 +1,17 @@
+# Android PC keyboard and stream drawer (1.1.0 release)
+
+The 1.0.0 stable release is retained. This Android-only candidate works with the existing PC 1.0.0 and streaming protocol; no PC service replacement is needed. The author accepted the feature candidate; final changes are release metadata only. Isolated tests do not replace other devices’ acceptance.
+
+The right drawer has Tools, Keyboard, Switches and Volume tabs. The original six stream actions, five session policies, reversible desktop/window action, master/application/phone volume and configurable horizontal/vertical quick toolbar remain available. Headers stay fixed; long page content scrolls internally.
+
+Under Keyboard, choose the existing system IME (still the default) or PC keyboard. The PC keyboard is a QWERTY 87-key layout including function keys, navigation and arrows, without a numeric keypad. Dock it at the bottom, or drag its top-centre grip and resize its lower-right corner in floating mode. Bounds are constrained to the app viewport and stored locally. It does not request a system overlay permission or change host resolution. The gear opens keyboard settings in the drawer.
+
+UI language does not change the Windows keyboard layout or input method. Use the system keyboard or the host's current IME for composed text. Ctrl, Shift, Alt and Win are one-shot sticky modifiers: tap to arm, tap again to cancel, or release them automatically after the next ordinary key. Ordinary keys support hold-to-repeat. Closing the keyboard, opening tools, pausing the app, changing language, cancelling touch or terminating the stream releases locally held keys. A lost connection cannot guarantee delivery of the final packet; host-side behaviour still needs device testing.
+
+Default shortcuts are Copy, Paste, Select all, Undo and Switch windows. Keyboard → Manage shortcuts supports adding, editing, deleting and long-press drag reordering. Up to 64 shortcuts are stored with names up to 48 UTF-16 units. Choose modifiers plus one non-modifier key. Editing and previewing never send keystrokes. Leaving an unsaved draft asks for confirmation. Built-in titles and accessible key descriptions follow all nine UI locales; custom names remain verbatim. Conventional printed key abbreviations and arrow symbols are retained. Reserved Windows actions such as Ctrl+Alt+Delete are not guaranteed through ordinary streaming input; no secure-desktop bypass endpoint was added.
+
+The public package remains `cn.niguang.launcher.opensource`, signed with the same public-release key for an in-place 1.0.0 upgrade. The private app uses a different package and is retained. Keep the old APK and your own deployment export for rollback. Android may require uninstalling before a downgrade; export first, and never share private deployment exports.
+
+Manual acceptance: inspect all drawer pages; test keys and default/custom shortcuts in a non-sensitive editor; move/resize/hide/reopen the keyboard; check language changes and unsaved edits; then manually disconnect, reconnect within the existing 60-second window, end the session and reconnect after locking. All session and physical-display actions belong to the operator, not automated UI verification.
+
+Distribute `niguang-1.1.0-source.zip` alongside the APK. Existing third-party notices, native corresponding sources and build instructions remain applicable; see [Android release](ANDROID-RELEASE.md) and [Build](BUILD.md). This change adds no remote endpoint, listener, address or permission.

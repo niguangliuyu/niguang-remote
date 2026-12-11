@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// The attributed upstream WireGuard Java sources retain Apache-2.0.
+apply plugin: 'com.android.library'
+dependencyLocking { lockAllConfigurations() }
+android {
+    namespace 'com.wireguard.android.tunnel'
+    compileSdk 36
+    buildToolsVersion '35.0.0'
+    defaultConfig { minSdk 26 }
+    sourceSets { main {
+        java.srcDirs=['../../vendor/wireguard-android/tunnel/src/main/java']
+        java.exclude '**/WgQuickBackend.java', '**/RootShell.java', '**/ToolsInstaller.java'
+        manifest.srcFile '../../vendor/wireguard-android/tunnel/src/main/AndroidManifest.xml'
+    } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    implementation 'androidx.annotation:annotation:1.9.1'
+    implementation 'androidx.collection:collection:1.5.0'
+    compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
+}

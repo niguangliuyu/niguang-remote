@@ -1,0 +1,5 @@
+Source: golang.zx2c4.com/wintun@v0.0.0-20230126152724-0fa3db229ce2/dll.go
+/* SPDX-License-Identifier: MIT
+ *
+ * Copyright (C) 2017-2021 WireGuard LLC. All Rights Reserved.
+ */

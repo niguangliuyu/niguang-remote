@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "scope": "source inventory; not complete binary SBOM",
+  "components": [
+    {
+      "name": "Moonlight Android",
+      "version": "v12.1 / 1b1b100e63e8ffcf1496e324ff7b57ee9f2db2a9",
+      "license_scope": "GPLv3; file headers govern later-version permissions",
+      "upstream": "https://github.com/moonlight-stream/moonlight-android",
+      "distribution": "vendored modified source; native binaries omitted"
+    },
+    {
+      "name": "moonlight-common-c",
+      "version": "8af4562af672dd6b9ed28553ead172984fd9a683",
+      "license_scope": "GPLv3; see original headers",
+      "upstream": "https://github.com/moonlight-stream/moonlight-common-c",
+      "distribution": "vendored source"
+    },
+    {
+      "name": "ENet",
+      "version": "d3a323fc8b9559786ee059205db74e8027c756f7",
+      "license_scope": "MIT",
+      "upstream": "https://github.com/lsalzman/enet",
+      "distribution": "vendored within moonlight-common-c"
+    },
+    {
+      "name": "nanors",
+      "version": "snapshot inside pinned moonlight-common-c",
+      "license_scope": "MIT",
+      "upstream": "https://github.com/moonlight-stream/moonlight-common-c",
+      "distribution": "vendored source; retained LICENSE"
+    },
+    {
+      "name": "Sunshine",
+      "version": "v2026.914.233613",
+      "license_scope": "GPLv3; upstream files govern",
+      "upstream": "https://github.com/LizardByte/Sunshine",
+      "distribution": "independent host; filtered source snapshot"
+    },
+    {
+      "name": "Foundation Sunshine",
+      "version": "v2026.1202.61647.杂鱼 / d1bf61510a20169f012deb1d8035ab9fe952696e",
+      "license_scope": "GPLv3; upstream files govern",
+      "upstream": "https://github.com/AlkaidLab/foundation-sunshine",
+      "distribution": "alternative host; filtered snapshot without bundled helper executables"
+    },
+    {
+      "name": "WireGuard Windows",
+      "version": "1.1.1",
+      "license_scope": "MIT for this repository; drivers have separate terms",
+      "upstream": "https://git.zx2c4.com/wireguard-windows/",
+      "distribution": "independent VPN tool; source snapshot"
+    },
+    {
+      "name": "WireGuard Android",
+      "version": "1.0.20260102 / 09b75c2bd37f749e2a8c85876394854113c74be7",
+      "license_scope": "Apache-2.0 for Android repository; native dependencies retain their licenses",
+      "upstream": "https://git.zx2c4.com/wireguard-android/",
+      "distribution": "local source-built non-root Java module plus source-built wireguard-go; complete locked corresponding source supplied"
+    },
+    {
+      "name": "Virtual Display Driver",
+      "version": "25.7.23",
+      "license_scope": "MIT",
+      "upstream": "https://github.com/VirtualDrivers/Virtual-Display-Driver",
+      "distribution": "independent display driver; source snapshot only"
+    },
+    {
+      "name": "VoidLink",
+      "version": "Integration / e916dac62b9346a7d97915846ea0c3d2b260500b",
+      "license_scope": "GPLv3; bundled upstream components retain their own licenses",
+      "upstream": "https://github.com/The-Fried-Fish/VoidLink-previously-moonlight-zwm",
+      "distribution": "recommended external Apple client; filtered reference source, no IPA/native archives"
+    },
+    {
+      "name": "OpenSSL",
+      "version": "1.1.1q",
+      "license_scope": "OpenSSL / SSLeay licenses (historical version, not Apache-2.0)",
+      "upstream": "https://github.com/openssl/openssl/tree/OpenSSL_1_1_1q",
+      "distribution": "historical native dependency reference; filtered test fixtures; linking compatibility not cleared"
+    },
+    {
+      "name": "Opus",
+      "version": "1.3",
+      "license_scope": "BSD-style; see COPYING and patent notices",
+      "upstream": "https://github.com/xiph/opus/tree/v1.3",
+      "distribution": "historical native dependency reference; no compiled library"
+    },
+    {
+      "name": "Gradle wrapper",
+      "version": "8.2 (wrapper distribution URL governs)",
+      "license_scope": "Apache-2.0",
+      "upstream": "https://github.com/gradle/gradle",
+      "distribution": "upstream build bootstrap JAR/scripts, not application native code"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "niguang-remote",
+  "display_name": "Niguang Remote · niguang的远控",
+  "description": "Self-hosted Windows remote desktop for Android and iPad. Sunshine/Moonlight + WireGuard, physical-screen policies, per-app audio and an in-app PC keyboard.",
+  "description_zh": "自建 Windows 远控：Android / iPad、Sunshine / Moonlight、WireGuard 中转、电脑屏幕策略、应用音量与软件电脑键盘。",
+  "topics": [
+    "remote-desktop",
+    "self-hosted",
+    "windows",
+    "android",
+    "ipad",
+    "sunshine",
+    "moonlight",
+    "wireguard",
+    "virtual-display",
+    "remote-access",
+    "game-streaming",
+    "on-screen-keyboard",
+    "per-app-audio",
+    "csharp",
+    "python"
+  ],
+  "release_tag": "v1.1.0",
+  "private_vulnerability_reporting_recommended": true,
+  "publication_performed": false
+}

@@ -1,0 +1,5 @@
+package cn.niguang.launcher;
+public final class FloatingToolsPositionTests {
+ static void check(boolean v,String text){if(!v)throw new AssertionError(text);}
+ public static void main(String[] args){for(float f:new float[]{0,.25f,.5f,1}){float x=FloatingToolsPosition.coordinate(f,26,752);check(x>=26&&x<=752,"notch-safe bounds");check(Math.abs(FloatingToolsPosition.normalized(x,26,752)-f)<.0001,"saved placement round trip");float smaller=FloatingToolsPosition.coordinate(f,16,250);check(smaller>=16&&smaller<=250,"resized viewport retains reachable placement");}check(FloatingToolsPosition.clamp(-100,16,752)==16,"drag cannot leave left edge");check(FloatingToolsPosition.clamp(9999,16,752)==752,"drag cannot leave right edge");check(FloatingToolsPosition.coordinate(Float.NaN,16,500)==16,"corrupt persisted coordinate remains reachable");check(FloatingToolsPosition.coordinate(.9f,16,0)==16,"collapsed safe area remains bounded");System.out.println("PASS: drag clamping, safe areas, normalized persistence, resize and invalid state");}
+}

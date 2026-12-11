@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "runtime_components": [
+    {
+      "group": "androidx.annotation",
+      "name": "annotation-jvm",
+      "version": "1.9.1",
+      "type": "jar",
+      "file": "annotation-jvm-1.9.1.jar",
+      "sha256": "1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0",
+      "coordinate": "androidx.annotation:annotation-jvm:1.9.1",
+      "source_file": "maven/annotation-jvm-1.9.1-sources.jar",
+      "source_url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1-sources.jar",
+      "source_sha256": "c6ae897fbfb73ca09d4ae31a24bfff85c652097ad10644cdbb738488728cb39b",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "androidx.collection",
+      "name": "collection-jvm",
+      "version": "1.5.0",
+      "type": "jar",
+      "file": "collection-jvm-1.5.0.jar",
+      "sha256": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341",
+      "coordinate": "androidx.collection:collection-jvm:1.5.0",
+      "source_file": "maven/collection-jvm-1.5.0-sources.jar",
+      "source_url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0-sources.jar",
+      "source_sha256": "bcc6197ec5fb349e86ae3ba6c94b164d3a9ac5a03d9f9c235d7c4eb24e5878b3",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "com.github.cgutman",
+      "name": "ShieldControllerExtensions",
+      "version": "1.0.1",
+      "type": "aar",
+      "file": "ShieldControllerExtensions-1.0.1.aar",
+      "sha256": "f53ddeedfa584db60d66e11ba675d322813b60706f9b213976bf95994fcb7384",
+      "coordinate": "com.github.cgutman:ShieldControllerExtensions:1.0.1",
+      "source_file": "maven/ShieldControllerExtensions-1.0.1-source.tar.gz",
+      "source_url": "https://codeload.github.com/cgutman/ShieldControllerExtensions/tar.gz/refs/tags/1.0.1",
+      "source_sha256": "381b72c253710d315c250634c05ae88ff7093d24b0d5e83e42554e9f1552d883",
+      "declared_licenses": [
+        {
+          "name": "Apache License 2.0 (see retained LICENSE)",
+          "url": "https://github.com/cgutman/ShieldControllerExtensions/blob/1.0.1/LICENSE"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "com.google.code.findbugs",
+      "name": "jsr305",
+      "version": "3.0.2",
+      "type": "jar",
+      "file": "jsr305-3.0.2.jar",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+      "source_file": "maven/jsr305-3.0.2-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar",
+      "source_sha256": "1c9e85e272d0708c6a591dc74828c71603053b48cc75ae83cce56912a2aa063b",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "com.squareup.okhttp3",
+      "name": "okhttp",
+      "version": "4.12.0",
+      "type": "jar",
+      "file": "okhttp-4.12.0.jar",
+      "sha256": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0",
+      "coordinate": "com.squareup.okhttp3:okhttp:4.12.0",
+      "source_file": "maven/okhttp-4.12.0-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0-sources.jar",
+      "source_sha256": "d91a769a4140e542cddbac4e67fcf279299614e8bfd53bd23b85e60c2861341c",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "com.squareup.okio",
+      "name": "okio-jvm",
+      "version": "3.6.0",
+      "type": "jar",
+      "file": "okio-jvm-3.6.0.jar",
+      "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412",
+      "coordinate": "com.squareup.okio:okio-jvm:3.6.0",
+      "source_file": "maven/okio-jvm-3.6.0-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0-sources.jar",
+      "source_sha256": "870a42a7b468af8fd24d67b7b62e5861aab398c56f15a80b10642e7001564e2f",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcpkix-jdk18on",
+      "version": "1.87",
+      "type": "jar",
+      "file": "bcpkix-jdk18on-1.87.jar",
+      "sha256": "a44be2660d72ed88673372b8cc2d53a25a5aaf27122fb803ed93f07147536aa1",
+      "coordinate": "org.bouncycastle:bcpkix-jdk18on:1.87",
+      "source_file": "maven/bcpkix-jdk18on-1.87-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcpkix-jdk18on/1.87/bcpkix-jdk18on-1.87-sources.jar",
+      "source_sha256": "7fc110673a24b6b43565d723bc42f5b03a31049555493158e8a308b632a69477",
+      "declared_licenses": [
+        {
+          "name": "Bouncy Castle Licence",
+          "url": "https://www.bouncycastle.org/licence.html"
+        }
+      ],
+      "selected_license": "MIT"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk18on",
+      "version": "1.87",
+      "type": "jar",
+      "file": "bcprov-jdk18on-1.87.jar",
+      "sha256": "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa",
+      "coordinate": "org.bouncycastle:bcprov-jdk18on:1.87",
+      "source_file": "maven/bcprov-jdk18on-1.87-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87/bcprov-jdk18on-1.87-sources.jar",
+      "source_sha256": "80f01e81d834fef90f50d1c63d5f5cb9b0fc9d5a71b6e8b105e47c88349a15db",
+      "declared_licenses": [
+        {
+          "name": "Bouncy Castle Licence",
+          "url": "https://www.bouncycastle.org/licence.html"
+        }
+      ],
+      "selected_license": "MIT"
+    },
+    {
+      "group": "org.bouncycastle",
+      "name": "bcutil-jdk18on",
+      "version": "1.87",
+      "type": "jar",
+      "file": "bcutil-jdk18on-1.87.jar",
+      "sha256": "af46dd381553fdc466cd0c18f8bf2144c7dbcb7337eee3e16cab15e96613ddf0",
+      "coordinate": "org.bouncycastle:bcutil-jdk18on:1.87",
+      "source_file": "maven/bcutil-jdk18on-1.87-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcutil-jdk18on/1.87/bcutil-jdk18on-1.87-sources.jar",
+      "source_sha256": "764043f9d808b5504abef712b252cd0edb27439a84a1372ffbca5cea6adfb563",
+      "declared_licenses": [
+        {
+          "name": "Bouncy Castle Licence",
+          "url": "https://www.bouncycastle.org/licence.html"
+        }
+      ],
+      "selected_license": "MIT"
+    },
+    {
+      "group": "org.jcodec",
+      "name": "jcodec",
+      "version": "0.2.3",
+      "type": "jar",
+      "file": "jcodec-0.2.3.jar",
+      "sha256": "e07abdd06f4cf3356a9490e132035dbbb5bfad1a6a602126d1a4686a762ecb7e",
+      "coordinate": "org.jcodec:jcodec:0.2.3",
+      "source_file": "maven/jcodec-0.2.3-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jcodec/jcodec/0.2.3/jcodec-0.2.3-sources.jar",
+      "source_sha256": "c9f5f7d7472ebea186ed05d3ef5a254e75a10c7d267c0276663b6af63779d062",
+      "declared_licenses": [
+        {
+          "name": "FreeBSD",
+          "url": "http://jcodec.org/lic.html"
+        }
+      ],
+      "selected_license": "BSD-2-Clause"
+    },
+    {
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib",
+      "version": "1.9.24",
+      "type": "jar",
+      "file": "kotlin-stdlib-1.9.24.jar",
+      "sha256": "858b902696da9cf585ab9d98ffc1c2712269828354dfe9107e3711b084a36468",
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib:1.9.24",
+      "source_file": "maven/kotlin-stdlib-1.9.24-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.24/kotlin-stdlib-1.9.24-sources.jar",
+      "source_sha256": "e749e084569407e41085f51aa917ecc1b8185730ff49eb01986062753c45cf53",
+      "declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib-jdk7",
+      "version": "1.9.10",
+      "type": "jar",
+      "file": "kotlin-stdlib-jdk7-1.9.10.jar",
+      "sha256": "ac6361bf9ad1ed382c2103d9712c47cdec166232b4903ed596e8876b0681c9b7",
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10",
+      "source_file": "maven/kotlin-stdlib-jdk7-1.9.10-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10-sources.jar",
+      "source_sha256": "ea10d3e5e6e695d8a5283cbf116321acae6ba42d0bdd3eda50f7c34a26fa25cb",
+      "declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "org.jetbrains.kotlin",
+      "name": "kotlin-stdlib-jdk8",
+      "version": "1.9.10",
+      "type": "jar",
+      "file": "kotlin-stdlib-jdk8-1.9.10.jar",
+      "sha256": "a4c74d94d64ce1abe53760fe0389dd941f6fc558d0dab35e47c085a11ec80f28",
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10",
+      "source_file": "maven/kotlin-stdlib-jdk8-1.9.10-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10-sources.jar",
+      "source_sha256": "40e9a80f6b953d12389623760d438e69914098d0c4d7053f70f90533ec041259",
+      "declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "org.jetbrains",
+      "name": "annotations",
+      "version": "13.0",
+      "type": "jar",
+      "file": "annotations-13.0.jar",
+      "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+      "coordinate": "org.jetbrains:annotations:13.0",
+      "source_file": "maven/annotations-13.0-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0-sources.jar",
+      "source_sha256": "42a5e144b8e81d50d6913d1007b695e62e614705268d8cf9f13dbdc478c2c68e",
+      "declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "org.jmdns",
+      "name": "jmdns",
+      "version": "3.5.7",
+      "type": "jar",
+      "file": "jmdns-3.5.7.jar",
+      "sha256": "4fc9fd185885bf175a6ae0eaeb6b568fdf90abbdffa81d4bbebe9df5836dccda",
+      "coordinate": "org.jmdns:jmdns:3.5.7",
+      "source_file": "maven/jmdns-3.5.7-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/jmdns/jmdns/3.5.7/jmdns-3.5.7-sources.jar",
+      "source_sha256": "d2dd70081a9534c0fbb6609d4e80f17e2ade07261cb8862e389bf3f3a0f0c580",
+      "declared_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "selected_license": "Apache-2.0"
+    },
+    {
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "1.7.25",
+      "type": "jar",
+      "file": "slf4j-api-1.7.25.jar",
+      "sha256": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79",
+      "coordinate": "org.slf4j:slf4j-api:1.7.25",
+      "source_file": "maven/slf4j-api-1.7.25-sources.jar",
+      "source_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.25/slf4j-api-1.7.25-sources.jar",
+      "source_sha256": "c4bc93180a4f0aceec3b057a2514abe04a79f06c174bbed910a2afb227b79366",
+      "declared_licenses": [],
+      "selected_license": "MIT"
+    }
+  ]
+}

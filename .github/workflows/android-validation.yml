@@ -1,0 +1,51 @@
+name: Android source and license validation
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.3'
+          cache: false
+      - uses: android-actions/setup-android@v3
+      - name: Install build prerequisites
+        run: |
+          python -m pip install cmake==3.31.6 ninja==1.11.1.4
+          sdkmanager 'platforms;android-36' 'build-tools;35.0.0' 'ndk;28.2.13676358'
+      - name: Exact source inputs and native builds
+        run: |
+          python tools/fetch-android-sources.py
+          python tools/build-native.py --work-dir "$RUNNER_TEMP/niguang-native" --ndk "$ANDROID_HOME/ndk/28.2.13676358" --go-root "$GOROOT" --jobs 2
+          python tools/generate-notices.py
+      - name: Host crypto/audio regression
+        run: |
+          cmake -S tests/native -B "$RUNNER_TEMP/native-tests" -DNATIVE_SOURCES="$RUNNER_TEMP/niguang-native/sources" -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$RUNNER_TEMP/native-tests" --target native-tests -j2
+          "$RUNNER_TEMP/native-tests/native-tests"
+      - name: Build unsigned validation APK and source receipt
+        run: |
+          printf 'sdk.dir=%s\n' "$ANDROID_HOME" > android-integrated/local.properties
+          chmod +x vendor/moonlight-android/gradlew
+          vendor/moonlight-android/gradlew -p android-integrated :app:assembleRelease :app:writeDependencyInventory --no-daemon --max-workers=2
+          python tools/check-android-release.py android-integrated/app/build/outputs/apk/release/app-release-unsigned.apk --report reports/android-compliance-check.json
+          rm android-integrated/local.properties
+          python tools/package-release.py --output-directory "$RUNNER_TEMP/release" --name niguang-1.1.0-source.zip --android-corresponding-source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-validation-apk-and-matching-source
+          path: |
+            android-integrated/app/build/outputs/apk/release/app-release-unsigned.apk
+            ${{ runner.temp }}/release/*
+            reports/*.json

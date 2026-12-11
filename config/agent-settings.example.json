@@ -1,0 +1,9 @@
+{
+  "Relay": null,
+  "BlackScreenOnRemote": true,
+  "LockOnEnd": true,
+  "MuteHostOnRemote": true,
+  "MuteAfterRemote": false,
+  "HostEdition": "original",
+  "note": "Illustrative subset; installer generates machine-local paths. Never copy deployed settings.json into this repository."
+}

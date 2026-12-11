@@ -1,0 +1,966 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "niguang的远控",
+      "version": "1.1.0",
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "androidx.annotation:annotation-jvm@1.9.1",
+      "name": "androidx.annotation:annotation-jvm",
+      "version": "1.9.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e343917ebf27ba96fe4dc52b1cad7fd32b738fbc6355bb6cd5b3b305d7212d0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "androidx.collection:collection-jvm@1.5.0",
+      "name": "androidx.collection:collection-jvm",
+      "version": "1.5.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://dl.google.com/dl/android/maven2/androidx/collection/collection-jvm/1.5.0/collection-jvm-1.5.0-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.github.cgutman:ShieldControllerExtensions@1.0.1",
+      "name": "com.github.cgutman:ShieldControllerExtensions",
+      "version": "1.0.1",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://codeload.github.com/cgutman/ShieldControllerExtensions/tar.gz/refs/tags/1.0.1"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f53ddeedfa584db60d66e11ba675d322813b60706f9b213976bf95994fcb7384"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.google.code.findbugs:jsr305@3.0.2",
+      "name": "com.google.code.findbugs:jsr305",
+      "version": "3.0.2",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.squareup.okhttp3:okhttp@4.12.0",
+      "name": "com.squareup.okhttp3:okhttp",
+      "version": "4.12.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/com/squareup/okhttp3/okhttp/4.12.0/okhttp-4.12.0-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b1050081b14bb7a3a7e55a4d3ef01b5dcfabc453b4573a4fc019767191d5f4e0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "com.squareup.okio:okio-jvm@3.6.0",
+      "name": "com.squareup.okio:okio-jvm",
+      "version": "3.6.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/com/squareup/okio/okio-jvm/3.6.0/okio-jvm-3.6.0-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.bouncycastle:bcpkix-jdk18on@1.87",
+      "name": "org.bouncycastle:bcpkix-jdk18on",
+      "version": "1.87",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcpkix-jdk18on/1.87/bcpkix-jdk18on-1.87-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a44be2660d72ed88673372b8cc2d53a25a5aaf27122fb803ed93f07147536aa1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.bouncycastle:bcprov-jdk18on@1.87",
+      "name": "org.bouncycastle:bcprov-jdk18on",
+      "version": "1.87",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87/bcprov-jdk18on-1.87-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.bouncycastle:bcutil-jdk18on@1.87",
+      "name": "org.bouncycastle:bcutil-jdk18on",
+      "version": "1.87",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/bouncycastle/bcutil-jdk18on/1.87/bcutil-jdk18on-1.87-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "af46dd381553fdc466cd0c18f8bf2144c7dbcb7337eee3e16cab15e96613ddf0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jcodec:jcodec@0.2.3",
+      "name": "org.jcodec:jcodec",
+      "version": "0.2.3",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/jcodec/jcodec/0.2.3/jcodec-0.2.3-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e07abdd06f4cf3356a9490e132035dbbb5bfad1a6a602126d1a4686a762ecb7e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib@1.9.24",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib",
+      "version": "1.9.24",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.24/kotlin-stdlib-1.9.24-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "858b902696da9cf585ab9d98ffc1c2712269828354dfe9107e3711b084a36468"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib-jdk7@1.9.10",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk7",
+      "version": "1.9.10",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.9.10/kotlin-stdlib-jdk7-1.9.10-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac6361bf9ad1ed382c2103d9712c47cdec166232b4903ed596e8876b0681c9b7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains.kotlin:kotlin-stdlib-jdk8@1.9.10",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib-jdk8",
+      "version": "1.9.10",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-jdk8/1.9.10/kotlin-stdlib-jdk8-1.9.10-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a4c74d94d64ce1abe53760fe0389dd941f6fc558d0dab35e47c085a11ec80f28"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jetbrains:annotations@13.0",
+      "name": "org.jetbrains:annotations",
+      "version": "13.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.jmdns:jmdns@3.5.7",
+      "name": "org.jmdns:jmdns",
+      "version": "3.5.7",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/jmdns/jmdns/3.5.7/jmdns-3.5.7-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4fc9fd185885bf175a6ae0eaeb6b568fdf90abbdffa81d4bbebe9df5836dccda"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "org.slf4j:slf4j-api@1.7.25",
+      "name": "org.slf4j:slf4j-api",
+      "version": "1.7.25",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "APK Java/Kotlin runtime"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.25/slf4j-api-1.7.25-sources.jar"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "18c4a0095d5c1da6b817592e767bb23d29dd2f560ad74df75ff3961dbde25b79"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "github.com/google/btree@v1.1.2",
+      "name": "github.com/google/btree",
+      "version": "v1.1.2",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/github.com/google/btree/@v/v1.1.2.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "faee8550c5fffb4ae1dadde5ccaccb13298726f9fad226bb4eed0c03c90a481d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.org/x/crypto@v0.38.0",
+      "name": "golang.org/x/crypto",
+      "version": "v0.38.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.org/x/crypto/@v/v0.38.0.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "02824dd62fa3241946a2ac14fdadbd393514d76cebbfbd8bddcddbfc80c7f94b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.org/x/net@v0.40.0",
+      "name": "golang.org/x/net",
+      "version": "v0.40.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.org/x/net/@v/v0.40.0.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "388e4a624f48990057f1a2a2cc5f3e0f81e41b99dd2036247d98c931c59d44d4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.org/x/sys@v0.33.0",
+      "name": "golang.org/x/sys",
+      "version": "v0.33.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.33.0.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "182df79c87135f6dbd0d45656b6527e9221e28899ee44cc6cc7e7a396aedaef9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.org/x/term@v0.32.0",
+      "name": "golang.org/x/term",
+      "version": "v0.32.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.org/x/term/@v/v0.32.0.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e31f47c791e37f7dd1c12ad47015cf19f4a1903ac1792dacb724c5607e44c455"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.org/x/text@v0.25.0",
+      "name": "golang.org/x/text",
+      "version": "v0.25.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.org/x/text/@v/v0.25.0.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3f218b1dd9a690036d1226f46f142fc7ae3cc9cd4f28610b96bb8080b7e194c9"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.org/x/time@v0.7.0",
+      "name": "golang.org/x/time",
+      "version": "v0.7.0",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.org/x/time/@v/v0.7.0.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ce9157f4961055bd942bbb02666ca5be9f92c92f8e64361aede9d1090df44464"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.zx2c4.com/wintun@v0.0.0-20230126152724-0fa3db229ce2",
+      "name": "golang.zx2c4.com/wintun",
+      "version": "v0.0.0-20230126152724-0fa3db229ce2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.zx2c4.com/wintun/@v/v0.0.0-20230126152724-0fa3db229ce2.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "06599222daa6af8547045c446cefa9a2bab19d57bde1fc6436114308d79a2b4b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb",
+      "name": "golang.zx2c4.com/wireguard",
+      "version": "v0.0.0-20250521234502-f333402bd9cb",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/golang.zx2c4.com/wireguard/@v/v0.0.0-20250521234502-f333402bd9cb.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e40fbd4b585b8097e8d2577c2100c092f9844b44b09a6d6d640740e42e86f649"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c",
+      "name": "gvisor.dev/gvisor",
+      "version": "v0.0.0-20250503011706-39ed1f5ac29c",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "Go module source closure (may include build/test-only packages)"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://proxy.golang.org/gvisor.dev/gvisor/@v/v0.0.0-20250503011706-39ed1f5ac29c.zip"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f325eeae7ec217a3379d2845999344533562ffe4f4ca204cc18a1f78037eb43b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "moonlight-android@12.1",
+      "name": "moonlight-android",
+      "version": "12.1",
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "modified vendored source"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "moonlight-common-c@8af4562af672dd6b9ed28553ead172984fd9a683",
+      "name": "moonlight-common-c",
+      "version": "8af4562af672dd6b9ed28553ead172984fd9a683",
+      "licenses": [
+        {
+          "expression": "GPL-3.0-only"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "modified native source; PKCS7 compatibility patch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "Mbed TLS@3.6.8",
+      "name": "Mbed TLS",
+      "version": "3.6.8",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "linked native crypto, selected dual-license option"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "Opus@1.6.1",
+      "name": "Opus",
+      "version": "1.6.1",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "linked native codec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "WireGuard Android@1.0.20260102",
+      "name": "WireGuard Android",
+      "version": "1.0.20260102",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "non-root Java and JNI source"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "Go runtime@1.24.3",
+      "name": "Go runtime",
+      "version": "1.24.3",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "linked runtime plus upstream CLOCK_BOOTTIME patch"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ENet@d3a323fc8b9559786ee059205db74e8027c756f7",
+      "name": "ENet",
+      "version": "d3a323fc8b9559786ee059205db74e8027c756f7",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "native transport"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nanors@pinned common-c snapshot",
+      "name": "nanors",
+      "version": "pinned common-c snapshot",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "retained upstream native source"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "Reed-Solomon@pinned common-c snapshot",
+      "name": "Reed-Solomon",
+      "version": "pinned common-c snapshot",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "native FEC; original copyright headers retained"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SDL-derived controller/minisdl fragments@Moonlight v12.1 snapshot",
+      "name": "SDL-derived controller/minisdl fragments",
+      "version": "Moonlight v12.1 snapshot",
+      "licenses": [
+        {
+          "expression": "Zlib"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "native fragments; see retained file notices"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "Android cpufeatures@NDK 28.2.13676358",
+      "name": "Android cpufeatures",
+      "version": "NDK 28.2.13676358",
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause"
+        }
+      ],
+      "properties": [
+        {
+          "name": "niguang:scope",
+          "value": "linked ancillary source"
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "name": "niguang:coverage",
+      "value": "Resolved application runtime dependencies and corresponding source closure; Android system libraries and build tools are separate."
+    }
+  ]
+}

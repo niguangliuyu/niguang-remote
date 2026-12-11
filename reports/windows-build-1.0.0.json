@@ -1,0 +1,12 @@
+{
+  "component_version": "1.0.0",
+  "project_release": "1.1.0",
+  "compiled_from_included_source_and_resources": true,
+  "sha256": {
+    "Niguang.Agent.exe": "0d80600a25d988c425a0b526b66f840e188ccb474260cbea76d107110cb37f76",
+    "niguang.exe": "26e09596d9a101337513dc19f8ca4ae2bd7402fa6a31eb56297ea34f0f44adb5",
+    "Niguang.Wallpaper.exe": "0c411ced7e140125628b97df112f1ef029df806fa1cd1862e25399d3e0cd6009"
+  },
+  "installed_on_author_machine": false,
+  "display_or_session_changed": false
+}

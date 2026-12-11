@@ -1,0 +1,8 @@
+// SYSTEM preflight: observe window state only; never calls Apply/Minimize/Restore.
+using System;using System.IO;using System.Security.Principal;using System.Threading;using Niguang;
+class DesktopRuntimeReadOnlyProbe {
+ static int Main(string[] args){try{if(args.Length==2&&args[0]=="display-options-helper"){AdaptiveDisplayRuntime.Helper(args[1]);return 0;}if(args.Length!=1||!WindowsIdentity.GetCurrent().IsSystem)throw new InvalidOperationException("SYSTEM-only preflight");var before=PipeClient.Send(new Command{Action="status"},false);if(!before.Ok||before.State!="idle"||WindowsDesktop.Locked())throw new InvalidOperationException("Must be idle and unlocked");var settings=Json.Read<Settings>(File.ReadAllText(Paths.Config));DesktopControlState state=null;
+  using(var runtime=new DesktopControlRuntime()){runtime.Start(settings.OwnerSid);for(int i=0;i<30&&state==null;i++){state=runtime.Read();if(state==null)Thread.Sleep(25);}if(state==null)throw new InvalidOperationException("No native observation");}
+  var modes=AdaptiveDisplayRuntime.Read(settings.OwnerSid);if(modes.Modes==null||modes.Modes.Length==0)throw new InvalidOperationException("No verified VDD modes; no update started");var after=PipeClient.Send(new Command{Action="status"},false);if(after.State!="idle")throw new InvalidOperationException("Standby changed during preflight");File.WriteAllText(args[0],Json.Write(new{Ok=true,State=after.State,ObservedMode=state.Mode,SupportedModes=modes.Modes.Length,WindowWrites=0,DisplayChanges=0,HelperDisposed=true}));return 0;
+ }catch(Exception e){if(args.Length==1)File.WriteAllText(args[0],Json.Write(new{Ok=false,Error=e.GetType().Name+": "+e.Message}));return 1;}}
+}

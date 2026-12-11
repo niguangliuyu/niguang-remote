@@ -1,0 +1,1127 @@
+{
+  "schema": 1,
+  "kind": "android",
+  "fingerprint": "445fb2cea21dfea3d7a557f317f49f948da1dce7de616a2ddcc9243c12072476",
+  "inputs": [
+    {
+      "path": "android/src/cn/niguang/launcher/DeploymentConfig.java",
+      "sha256": "d6e0d2234160c7a0448255776a5123311c46e6fa4a2f15b7d4b06ef5b1b11a34"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/LocalText.java",
+      "sha256": "795d659d8acf72911bc248816d968a44a646e89bdde20d0ccbbf2a6bed1fdb23"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MainActivity.java",
+      "sha256": "0ceaff01874cd5649df4180e1eacb828ff336fffe6d71e37a1b634618b0828b4"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileApi.java",
+      "sha256": "23bfca0b33aaa553184969174ab32aa8dae51fe9f490128ef535647269379c39"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileDeployment.java",
+      "sha256": "a941f6513de947234679d057f75cb9ae36ae7495377dfe3c9f53e22d5d2afbce"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileFeedback.java",
+      "sha256": "be01061c7f8d2ebf42e37c0a7cb265f655ef71163e5c946ff8ab27cb1988d459"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileMessages.java",
+      "sha256": "e6c189f940ce9a5ab9c72e159828131e30ca480205a9db2144f2d1b9cba1900c"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileReconnectWait.java",
+      "sha256": "3608eaf68ab23397c6d0936bd4fd139f0bc70986784614a21f9e1e5c1c1b6f5f"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileRequestState.java",
+      "sha256": "a811237d70b3c01371b7639b8f35658bdf8a7f778ed89de8f0e1d1159edaee5b"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileSecrets.java",
+      "sha256": "ed74a9b58f3056a85bf52c7b1450d8a08b88df4709c8d488fb020b8c48daf608"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileSessionState.java",
+      "sha256": "717883a57485e917f49cef7dfa8d1c8f2d202df90b26e080f7057fea3b9c5986"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileTunnelOwnership.java",
+      "sha256": "3cdf9767bc2568505879a2daa92109d00f4a6811d8ee532aa702af6e57e86999"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileUi.java",
+      "sha256": "47c17ffebcf2f68c921a9a5e71a680a3f4304af83a20ef5593dd4bd036802b48"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/OpenSourceActivity.java",
+      "sha256": "a8d5e9ffd566f6395c99eab6adf933ad52141dd62776c9361a234c6842dc1b43"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RelayTrust.java",
+      "sha256": "b1d7a156174443ad95aaf87fe4b7823e50ca9ff485492d967bb762944be0222b"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RemoteControlClient.java",
+      "sha256": "9b8e3a3fc82cd75cf7b69618ef81db85faafe79b593e19f20be047750f94a0bb"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RemoteControlSheet.java",
+      "sha256": "749979b7663edf8ffcf8362c119c7b16804effda9fbd4ce65269c6cdf3b41b48"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RemoteVolumeView.java",
+      "sha256": "193264a72e1ae4b21954ae7b7b457c22be0e3a105625d93d58476beb8556437a"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/SessionControlsView.java",
+      "sha256": "efc2a749fa1c322512824f711c491b53f3a97f457dc830021b28862d86cce28a"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/SessionToggle.java",
+      "sha256": "0f4238c4817b3894219ddbbc5b00ae494704a4a1441f7008980646d3f845eebd"
+    },
+    {
+      "path": "android-integrated/app/build.gradle",
+      "sha256": "68fc08e4dfa17904cd45a3f72c4e648fd7907004038fea23de7d4993bf7c8854"
+    },
+    {
+      "path": "android-integrated/app/gradle.lockfile",
+      "sha256": "efab12acbfe7dfd164251022b762da02dd0a12407ec89d8bec574f0f6465250f"
+    },
+    {
+      "path": "android-integrated/app/src/main/AndroidManifest.xml",
+      "sha256": "a5fe22f39df4e780e6d114613a6bcda00e611c1d5eef6745d5523f78b73d93ef"
+    },
+    {
+      "path": "android-integrated/app/src/main/assets/licenses/index.html",
+      "sha256": "deb8d48a25d3a1a300c78a42285f0a8bf51b3e80cb81318cfde8258b0b9dc418"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/DecoderCapabilities.java",
+      "sha256": "17885b06e72f5ed746e9fd0e649943cc633c0d5190807c1d1d9e801dee8f6cd3"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/DesktopButtonState.java",
+      "sha256": "adb96ccd4c7832049abab6b7baf4dc28784bf26615826d02cbf0ab7e457246d6"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/EdgeToolsGeometry.java",
+      "sha256": "9d8abe268a93727fd089572a0b93e703498c46452de568567e9b9d17f6f438b1"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/FloatingToolPalette.java",
+      "sha256": "8c218befa0adcba0b2670e4383c302eca9c501672064acc80d70265d7c11b9a9"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/FloatingToolsPosition.java",
+      "sha256": "395272224f03bde696799308ba9cd822af47d2fc53c2da4a61b323be44c7a092"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/KeyboardSettingsPane.java",
+      "sha256": "753aa5588769bb5535bd21a6007cc83702980694b863a37ca21e8e6819a31bc1"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/LocalKeyboardRouting.java",
+      "sha256": "21a30e0b3080d167ae05fba47a6a2292275a7e5b22920985154d382a0c214453"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/MobileConnectActivity.java",
+      "sha256": "e7e28ae31668dbf9f09c9f2e4f1c43fe3fa9af42db78f418bbdfe2d33e3aab78"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/MobileDisplay.java",
+      "sha256": "042b2dab6a4a92c86188374ed850099700b6348a2b1498c17dde2f3179d54fda"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/MobileRelay.java",
+      "sha256": "aee87f8b6cb9d41e746e830cb2b283cdc79d1452adcc7f1113295a69fe671867"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/MobileStreamActivity.java",
+      "sha256": "77a4f4d67a4c15d9b8c5fa7abca9de7ea373bed2a676a43c4f9f32e3cd271c87"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/MobileTunnel.java",
+      "sha256": "3124da17d6fbce50bff75eae24e8bde6af49b81f8f756697e7931464d62c71e8"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/MobileVpnConfig.java",
+      "sha256": "b5449a74be629191e4a293d3e3df54bac837e3d71e3925467ebee871bf4de615"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/PcKeyboardInput.java",
+      "sha256": "f6b2d88394442cd14d84477e0c76e4c99b8a6ec4a35cd4f854fc575e3c6e1684"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/PcKeyboardOverlay.java",
+      "sha256": "613710dee78ae8081f0a2b5b69a2a9ae7afead81e27b44e25318c823975eb062"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/PcKeyboardPreferences.java",
+      "sha256": "c7783430ce9489aa5ffc094b00107c70057d64f1ba1edb12c39efe5204dc09a5"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/PcKeys.java",
+      "sha256": "60b8e3286d9136be579083e46da03b43357ed64e697cfb5cb83cdf5e51e6ef9f"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/QuickToolsOptions.java",
+      "sha256": "84cec27697657b090529b400ec9cf568dde21cdc2dde2148309a245bd2b580f9"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/StreamSessionPane.java",
+      "sha256": "028cb49d070e4d2f6570373ee42a61dc5cfc3ef577eb36b71bf21712774ebe42"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/StreamToolsOverlay.java",
+      "sha256": "f2ff262837655493dedb700db2dc11fb3c9ba99b7b06c396fa5676796d9f4edd"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/StreamToolTile.java",
+      "sha256": "e7a2023f8b39859954942114ede91bc3a38659f4a652c87b74aaf8571e140015"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/TouchGestureEngine.java",
+      "sha256": "d5faf2f41e36bb7c61fdaf35c2bd73218e3511654a2ba6c6200ca8d70150eb01"
+    },
+    {
+      "path": "android-integrated/app/src/main/res/drawable-nodpi/niguang.png",
+      "sha256": "5cd31675f9f12e8bbd12787784ce04e9dff2e24e7e7030dc7d0c50b8013a501e"
+    },
+    {
+      "path": "android-integrated/app/src/main/res/values/mobile_ui.xml",
+      "sha256": "22d9ca9721479e9f89fdcb616e401746f9dd6101fbf0ab54922564fe0fc0454f"
+    },
+    {
+      "path": "android-integrated/app/src/main/res/xml/niguang_locales.xml",
+      "sha256": "f2288e7f9984fd2138158a59ed41af0baaa1b9bac324bf0db9a2b5dc388a4494"
+    },
+    {
+      "path": "android-integrated/app/src/main/res/xml/niguang_network_security.xml",
+      "sha256": "8d292aa116a5bdd302157e1e2fd788246df4be88c3dfed4a0d3c6e6896eae637"
+    },
+    {
+      "path": "android-integrated/build.gradle",
+      "sha256": "ca5837997ada3e12a7069c1f7fc5ce6e2f280704fe8ee92b6483dee4e1c21af2"
+    },
+    {
+      "path": "android-integrated/gradle.properties",
+      "sha256": "6e08b0a8abc9999e45b475098fbae4db97efc7f1bb792a521390d58a65124cff"
+    },
+    {
+      "path": "android-integrated/settings.gradle",
+      "sha256": "f62bebfb2a127c6c40f8e1a035b98effe4a64593361cb40582684f150ea37f34"
+    },
+    {
+      "path": "android-integrated/wireguard-tunnel/build.gradle",
+      "sha256": "dc9687a19466a11d417c2be215a241ca6e2d18a49f59d4f0fba0df1ceeb2c383"
+    },
+    {
+      "path": "android-integrated/wireguard-tunnel/gradle.lockfile",
+      "sha256": "8b33d95d7d4f7541b516c83fdd9130042f46edc105d751f3f35c51a4d69b2f58"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/AppView.java",
+      "sha256": "60c1bbb5a0f9625e271d25c28799124dd8ed9e8db0972addca9365ffea8d3355"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/audio/AndroidAudioRenderer.java",
+      "sha256": "4a554435a1d9f540b947bc18761c3ec1d1e9dc5f162db704a78b9659310e3e45"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/crypto/AndroidCryptoProvider.java",
+      "sha256": "369e60e275c0f7be1d270bc08435ee1840042a192763e71402c15a168cc50db6"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/AndroidNativePointerCaptureProvider.java",
+      "sha256": "7ef8f7820b410a46b53f11764372730d0de76338c7414d55e4030fb6ead08f72"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/AndroidPointerIconCaptureProvider.java",
+      "sha256": "f59f0352aa6fdfc743117cf5ef96a4d1c10d57ecdbc341777f163dc6bf023733"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/InputCaptureManager.java",
+      "sha256": "ebc159ca50b3a0cc3e11d0dac17b68fb3f21df04eac61526e320ba057d7a1037"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/InputCaptureProvider.java",
+      "sha256": "2551967942f72080b3461502026e7b0db9b7a8e586407b581bfb13b6d5948f8f"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/NullCaptureProvider.java",
+      "sha256": "7ea3bf9231efaf511e4290af554584070d6833668d0adbf3c8cf7954ef512eda"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/ShieldCaptureProvider.java",
+      "sha256": "07390a201639b89d42d7df5e32a1ce6829d068b7eac708fdff02eb1fcee6b949"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/ControllerHandler.java",
+      "sha256": "819e71d41dd3a6745446a63c04cf81d54941443cd22326c0a4210f8c509776e4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/AbstractController.java",
+      "sha256": "1b172ea76664d872c2094dc305a657cab48f0dc3e92041d702d9dd96364ebed0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/AbstractXboxController.java",
+      "sha256": "fc5b13d91ddfa1a7c76daa7a6eac7a770baf9aafa1eac31162954b53a24ebdd3"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/UsbDriverListener.java",
+      "sha256": "900533095262b48b8f4f6760a2b40e16a250fee2ae675f7868a0df252b93e6ed"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/UsbDriverService.java",
+      "sha256": "074c43280ece5d8eb59611ed648d1a3cb8bc80be30f56de925cd754dbcee4b8c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/Xbox360Controller.java",
+      "sha256": "fa890f79811937a6554f793de6572297c11ebce558ad2e67ab06fb9695a78918"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/Xbox360WirelessDongle.java",
+      "sha256": "2dd1c14571f3adb3978b93f1bd8be6a9a3c89ff4f149a287a17181a4e517fe67"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/XboxOneController.java",
+      "sha256": "ce2a97f2f3386247c7deab96702a02020868cb84f25ff8309298c861a9934e5d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/evdev/EvdevCaptureProviderShim.java",
+      "sha256": "2e4d825186e2b93aaa15d4e488b0a846f302a6a151a116cf0a27b01d1b0b8240"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/evdev/EvdevListener.java",
+      "sha256": "56eef708ef6272d5e0947aa7cc9265ac2eaf9fc7506c36ab8f8aab26cecbc105"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/KeyboardTranslator.java",
+      "sha256": "ef09b07d5365b9d83a55260817e36051240b81efb3ea1beadadf538f9ec65ce7"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/touch/AbsoluteTouchContext.java",
+      "sha256": "b1cddd3ccf02cac264babda7c3252b167844c214daf6b3e7fa7ad16765396c47"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/touch/RelativeTouchContext.java",
+      "sha256": "93ddadbb241316fe2af3dd077b027843200ec423c5e2b945fb4a4d2fbbbe1b0c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/touch/TouchContext.java",
+      "sha256": "61f4262b96bace59db08fdfe46172b32b5604ad1545b18548b079c569159fd23"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/AnalogStick.java",
+      "sha256": "d0291e63ec5f279fa3da95bcb54027ae1c8a9e6cc1c98b61e4cf80808e28a152"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/DigitalButton.java",
+      "sha256": "9d23cf049f4e87aa273ab230705c8e1ad86468b58a0e731931a3e528568c113a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/DigitalPad.java",
+      "sha256": "fc7e520ed6cfb895dc4a194ea0191d3305f23e2b054aa99f2418a21f78703e11"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/LeftAnalogStick.java",
+      "sha256": "a2d0988e62fdd138f64416e2c9a61dbc3cb55809ff282fccfc9053f846df08c9"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/LeftTrigger.java",
+      "sha256": "6f007b7c5cb45e9fff9cf874a198d87650f127f04343c584a2db7d6554d1826b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/RightAnalogStick.java",
+      "sha256": "ac50be90e56bffccaa9ce21cfb066aa90038bec20e139df9f98cabfe333f54a6"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/RightTrigger.java",
+      "sha256": "ccb06cb963d9f95e326f08b036a3bd310e2500a5096f4daa602de667460e7541"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/VirtualController.java",
+      "sha256": "1c3de099dd68aae0a34a0f35afadce444d93d59fa9ccb2c2919951a39ef1cb40"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/VirtualControllerConfigurationLoader.java",
+      "sha256": "e541df697f0efba61e4785443d33ca4b01d09f6cfc66bf961843403bbc45d6f8"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/virtual_controller/VirtualControllerElement.java",
+      "sha256": "a371d529351607f3b70315bc083f948620deb971ef4df1d55d9ce29fa42d2d4c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/PlatformBinding.java",
+      "sha256": "25d09f985bbfebe6cf008e1a5278aac2f5aa8569a1f0b37988b878a7a24fb5f0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/video/CrashListener.java",
+      "sha256": "b2143efe5b0f44710fffaf2a5bfae99f82578eb64ff9882136527a8795e1a01b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/video/MediaCodecDecoderRenderer.java",
+      "sha256": "88e9eaca4c8156a8a070bee92e0f51ba8e614f7cd748dd1db47c8e86627c0b60"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/video/MediaCodecHelper.java",
+      "sha256": "bdd8d4e017ec458f69ce4b4bc46e9246d81266cd03948484260846fd4ad61aa5"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/video/PerfOverlayListener.java",
+      "sha256": "b2669f55ff4b593e782122a90b6641f6614dffc3a4dbda325a8d040082c9f2b3"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/video/VideoStats.java",
+      "sha256": "cc6e2b88fa62c7c73f3e5d3f9b548d0deafae60659d859b97cd5698776ddc961"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/ComputerDatabaseManager.java",
+      "sha256": "fd94d29c32e7485c9519d0cf5c10d24a17a93635bfd3f4a8262d4b5632487576"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/ComputerManagerListener.java",
+      "sha256": "00a8bf450d1872ffd23e7c19235a364f1dec5e5f9759239ac8c6f5597a965ea9"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/ComputerManagerService.java",
+      "sha256": "c03fb32dc2c2a10fd5fc6ae645be29a7bde70d31404fae6e724be58c5f9b807b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/IdentityManager.java",
+      "sha256": "883d5a9367067923c52e37333c08cc52c367e336e039a676aa938580201afcd0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/LegacyDatabaseReader.java",
+      "sha256": "c93c7cc5ff6e6e3664bcd72f253b1fa24917113aa722880e8c06241bbe031d77"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/LegacyDatabaseReader2.java",
+      "sha256": "06cc1ab771c0be9a0e59cdd8e92be9cdf96c78076a5ce7995019c3832f7106c0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/computers/LegacyDatabaseReader3.java",
+      "sha256": "ed97599a70fad2e863c696771f9dc82be3487402ea851e447510fdef2e17136a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/discovery/DiscoveryService.java",
+      "sha256": "d3d2d4eb80db28df124ab46a2e06b77a4421c9c45974c6d423715bdab095797b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/Game.java",
+      "sha256": "12b87ab054be877e99886a2e4583da98a111434627428f20e0c0af7aa926f20f"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/AppGridAdapter.java",
+      "sha256": "c811ef0c7536b6592327b74e288e343a94a11a53de7c83e1bf52b20d7224d0c5"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/assets/CachedAppAssetLoader.java",
+      "sha256": "f58e36f48659a4c638c2171c1d6999471dea153d72797d30e1a75aa445da21b4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/assets/DiskAssetLoader.java",
+      "sha256": "8f26fd575895000cb58891a5e265e89289a99ba9696434d9c8a7cb82706b4ed2"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/assets/MemoryAssetLoader.java",
+      "sha256": "1fd6e357556de836b7b2c1234fd7b142a3aef8db1a4b34b464e7106e559e2d57"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/assets/NetworkAssetLoader.java",
+      "sha256": "1d636111a59b86aa45c20fb5b684564d6fe1bba5f8d8fdf07a663a0ec46c01fe"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/assets/ScaledBitmap.java",
+      "sha256": "892b8ac8f12c8a54850efa30054e30844e1027d12838eb1fc620eb4a0dd32c21"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/GenericGridAdapter.java",
+      "sha256": "a95ff9855c98c908bbc5fb8e0399bb3a3f384eb0a2e778f8dffe5431cbbc404c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/PcGridAdapter.java",
+      "sha256": "ccd970e7ad9a4eaa5c85f4409ffd9780bd76368505e76bc3fc1e888dd4c47bab"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/HelpActivity.java",
+      "sha256": "f3e6b69c96ccb2d1cee7486d77d07e00d860bcdc1b2ce5624d8630c35ff0bc0d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/LimeLog.java",
+      "sha256": "a54f144f3915f4e460b2b202f20c379808be98adba893074fd7ab92c6dfeabc1"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/audio/AudioRenderer.java",
+      "sha256": "25ae6a9fe84e12dca2cc7abadc6b3e85d10e86c6109e6f6bde4564d15a978c16"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/ByteBufferDescriptor.java",
+      "sha256": "b84abbf547d35f1bd3f3a3ce157fdfd9d4b26647e2b2600066a3c2eead8d631d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/video/VideoDecoderRenderer.java",
+      "sha256": "60e85f94c7b19bf9089db930640fdcd347cc07a93b553f1e8d77017d64b9c421"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/ConnectionContext.java",
+      "sha256": "bae4c2c066722af2b66cf9f9339340af96d182c0e51a45b4e8601d8c2e781396"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/ComputerDetails.java",
+      "sha256": "ea81e188758cd927d3a51e12de883a5423f61aed197c13c1851d99323904245c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/HostHttpResponseException.java",
+      "sha256": "f58b5210e0cf079befcd29c066654bdfd2e17650644529ca9604d1805b60a79e"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/LimelightCryptoProvider.java",
+      "sha256": "c292cbea90e46274df2c72f95d9fdfe09de065277439614e0e2bb015248fc37a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/NvApp.java",
+      "sha256": "019915a98811c73c1a78476cb55de4a962644d9581dcb55ae5eac973142bff49"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/NvHTTP.java",
+      "sha256": "6efda8785c0fa0640882bfabed74f376c709935e5efd76849e2d343e4b2db957"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/PairingManager.java",
+      "sha256": "97cfccd94f03b57bd53b2c030535af9c84857132f281c2b4ecbc8e8e4d3dd7b7"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/input/ControllerPacket.java",
+      "sha256": "9f4fc965b9a6d9b4bc79a366b7aa09c113d3dced26e2c1903d886d8234814e79"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/input/KeyboardPacket.java",
+      "sha256": "af92283f4c822e9076eebc841ebc8dbb677899d7b626b73e5f0c9bec1317c820"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/input/MouseButtonPacket.java",
+      "sha256": "89a028e899e27b392ebccf75c6743830804053a37c9a28aeb841094fa05e5feb"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/jni/MoonBridge.java",
+      "sha256": "e939273f89d2c26e89c205e79b52a047d07e2138e0b70d72f4c2f0b045915f7d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/mdns/JmDNSDiscoveryAgent.java",
+      "sha256": "e385a00a82c3fc32d0a68d22db0c03b1a94e80cd914c84c72f76cd09cf4ae610"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/mdns/MdnsComputer.java",
+      "sha256": "4e504ffeb41d3873b453699e8b2861b033a963ba7d5108dda93b433c2d46d6c9"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/mdns/MdnsDiscoveryAgent.java",
+      "sha256": "49bbc89d3101e5c5e3d62ab023d70446003ce79dd53a1b1b3d60f8e9c924e1bb"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/mdns/MdnsDiscoveryListener.java",
+      "sha256": "c6265ba5ae74ed5fad7d23ccf608b894659d52bbbe42031e178c5ebf87aef9f9"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/mdns/NsdManagerDiscoveryAgent.java",
+      "sha256": "604609bb3f9b034f47c523839958e5b38b7abde1f8a669e7b3b666b3d4c1bc4e"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/NvConnection.java",
+      "sha256": "c773363c47a65181f1c2df7e334e8cec9d089ba27bcda989fe1e22ecf2c94d50"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/NvConnectionListener.java",
+      "sha256": "3e803097544d1e964821b597a3a21496777853a654ebfd5ac68a41874b7a4e01"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/StreamConfiguration.java",
+      "sha256": "71ba02d0cab99d4e03a411a5db52297c1f7ae2d8b147f87ec72a1543f1e814d4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/wol/WakeOnLanSender.java",
+      "sha256": "2d75ec8f5f842b9856c5e0001e9639334e930601218115820a933460674f2037"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/PcView.java",
+      "sha256": "4d59b521ac5c768801bc887e9fad9e668b765d1d0479e002a40b517fd45ca020"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/PosterContentProvider.java",
+      "sha256": "527c571caa97b55d439a4b274ccccc632e38fe4513a76c0210e72c617a57e744"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/AddComputerManually.java",
+      "sha256": "ffeb1ed42dca95429d71f6de6bb70afd1b6e4ab3ef1f5a1c0b9d0cd7fa26aa64"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/ConfirmDeleteOscPreference.java",
+      "sha256": "4433b25651a24537ec4796758fe4fdfd408d49c5eb4d84a776d517156966dcc7"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/GlPreferences.java",
+      "sha256": "c19a6a3da3ce7b4cdd316954eabbe7652aafeeb755634b9c7355e7adb33ca4e0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/LanguagePreference.java",
+      "sha256": "71ee9252e50e80d634788db115e3d219481513c166b6340df93fbdeb0e048cc4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/PreferenceConfiguration.java",
+      "sha256": "ab48f810a749a1ec88cf4af0d0da1eda0b9690016eb82eb91c591df77609b337"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/SeekBarPreference.java",
+      "sha256": "d00cc31661d8e7a6fc47a429570ea0a5d6642c90abb5e61ce34409ccc182b527"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/SmallIconCheckboxPreference.java",
+      "sha256": "351c1237dd13b05e5d0b3789af56fec7c6f4961041f989329ae68cf3f2dbbd32"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/StreamSettings.java",
+      "sha256": "c2fac3df56b8ef1c66ee045362433da0cb982181d505e0f2b3a0d47d88e50341"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/WebLauncherPreference.java",
+      "sha256": "7529fb52467a5c6eea2d8a77ad4df9632edf74ee0ebfee33d6138d91b3f64a4a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ShortcutTrampoline.java",
+      "sha256": "ca790060dc1d35dde8b1df4ccf5fc91260051ee8af7136cb5286399236d2d86c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ui/AdapterFragment.java",
+      "sha256": "150fe3e336761d5938628afd12d88f53ef5a93571ddbba700773696a754f3fea"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ui/AdapterFragmentCallbacks.java",
+      "sha256": "d5a80770aec15b055fd7dd4f50771a77e8f87f9385e389fbbfde3e8789a498a4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ui/GameGestures.java",
+      "sha256": "efb65df78edb655c52f46dd64613a688167fcef9b5ab928dedd4a303eea9c76a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ui/StreamView.java",
+      "sha256": "90520cdd2e25d14662b5e6439b2ebf38d0dacf2ea4801381faefd883f3a9a82b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/CacheHelper.java",
+      "sha256": "b55eb6df6c2b4b8e7bd0101e1affa68d6bdb97209a4abff7774bd0b839e70f93"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/Dialog.java",
+      "sha256": "c914e5984d4109f6e786c9128a75253afbf336add7ecf4879b07042b4f950a73"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/HelpLauncher.java",
+      "sha256": "55ee55a861603e559b565de8d03db63c6514a34f134f69896ed23ca114fe81fd"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/NetHelper.java",
+      "sha256": "bbc50f3c2c679ef5d5c3dbc34a43573dfcb3fff94a3207d6effe6ea0c4f99f60"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/ServerHelper.java",
+      "sha256": "1c94006251f55ad29b69788a71232746b4b3a46de6941aee925400993f1c3056"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/ShortcutHelper.java",
+      "sha256": "351145ece0fe1836f8f42885a3bc67b9611e09ab8d7c5342c3b5a0b10520d025"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/SpinnerDialog.java",
+      "sha256": "18f75e3d477e8bc44ab4e0469b0cc4734ef4fddcfc264ae7adf75c18ebb54f3d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/TvChannelHelper.java",
+      "sha256": "c162ce2d16085da775fa74025bf65c204548e977b75be20515fce8ce0c96a5db"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/UiHelper.java",
+      "sha256": "fee99b60e1aa03fa2b26c1600ea9c6c9eee8cc5b5429ef4d01c7710ef5aa462f"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/utils/Vector2d.java",
+      "sha256": "524b903374f0730f2f16f8ad8c839c410ed32b5ba35db93d12621ce49c910944"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/anim/boxart_fadein.xml",
+      "sha256": "7b052e01f2d111bce7ece5ec9047232f8625272fdeff8e61ed065f59bc9bf871"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/anim/boxart_fadeout.xml",
+      "sha256": "13be8029ab55f995444683c325d7bf733f303c53cf79d1a563ad0c2c6d23f0d5"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/app_icon.png",
+      "sha256": "b8064a3ee1ddcbcae0d4959f02a9b9fcf368bd97c09c0e0ccef07c39f4219acf"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_add.xml",
+      "sha256": "82e107ef6ac0dff333908e75e0e3617a8596eabda542dfa20713afb7077fbc91"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_channel.xml",
+      "sha256": "cb73a65e013e61f2b2858a8b736c044e3b933df9bc83e80c40776afb8cac952e"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_computer.xml",
+      "sha256": "5d8aa198aa1d1af30478b747915aae049b0681bafeb4bf9b9d0f438be65fae0b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_help.xml",
+      "sha256": "b6c2638de731961983c30315ecb19a97c9970e68467e0dc774acb62aac435d6a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_lime_layer.xml",
+      "sha256": "ebc19c9267e1d2e437621fd743a1b203f9d4be78a53ef2e52dcc23e296978e39"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_lock.xml",
+      "sha256": "06dcefa9ebf3410c115e719a42ab3e9daa9862ffebfee8543b3629a689b247b8"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_pc_offline.xml",
+      "sha256": "1f2533e1e4b44917b77a135bbeeaa2a6ac1e2696c888ce9c1d953593df53fa29"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_play.xml",
+      "sha256": "6d5c4aea9d036afbf0acf9e84749e7d66b5c102ec1882f07bd19697c6a28b9e6"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/ic_settings.xml",
+      "sha256": "d9c3e6d2d902e7e9d9c8793e2c43f6f9475c53acab386518da94f22e08b5b648"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable/list_view_unselected.xml",
+      "sha256": "bd412574863d986cb490d8479766a1b465d815bff3b7c05f9f8389cfb93343f0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/atv_banner.png",
+      "sha256": "beb6a2294b10ee38a0acba4ce0938d3043513b60cf687253efbf7458d893fcac"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/no_app_image.png",
+      "sha256": "96ceaed30d385cf81c0ba0efd4aa619638dc7af516dad4a9ed306be6966b856b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/ouya_icon.png",
+      "sha256": "ff499ff5ea58f5283bad7b9b2f6438e868d9bb4bc4a370813ec5020774f63740"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/activity_add_computer_manually.xml",
+      "sha256": "321551f4c7a98dbdc99244f753b1e36bb7ae5531169125623d7679eda927ab57"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/activity_app_view.xml",
+      "sha256": "25a5374f07cabee7da929440ddcfe8d831bfd66cd30ea66f2b8b131682597875"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/activity_configure_virtual_controller.xml",
+      "sha256": "f7bdaf65fe6a35649fee084c6c9b56bf72934f19d9197caa9ff02d94e678136a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/activity_game.xml",
+      "sha256": "7e67761da358863454b4a1983fdb51efdd5ee5cec0a6e8f707574132d04399ad"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/activity_pc_view.xml",
+      "sha256": "311ee76f7452cab0264095197231df337b9430aaec7b7b6571e201884fee334e"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/activity_stream_settings.xml",
+      "sha256": "e9e2ecfdeb6d66cedf6589ec94d23a42f0a982db3c8a437273537b33cf3d5734"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/app_grid_item.xml",
+      "sha256": "ecb21ce0e987e97a196b9294d7a7915a1ae67e7778e45454467742b0b4e9d2b2"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/app_grid_item_small.xml",
+      "sha256": "0abd6dc2f0c65677b26118e05de465aee00420a85ee4ef784f588202801e7c4a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/app_grid_view.xml",
+      "sha256": "19ec7a915ae161451989fe54b9a4a75d0cec463f80d760f1b7818ac84f3b25ed"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/app_grid_view_small.xml",
+      "sha256": "c0da8484252f600db2f277828ae1ab51a1873034b19112a18f020a9d01a3bcc3"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/pc_grid_item.xml",
+      "sha256": "d1902033d2a2c793f170f56e099a2bfc741c6912e00897247427689ceb212dee"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout/pc_grid_view.xml",
+      "sha256": "953188cf73a4ac16d874dabdc4504741e994527149c23096731fa942e63d1b05"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/layout-land/activity_pc_view.xml",
+      "sha256": "885540d3ab65b17baf75222b4f839c482fc97d835304dbd9e15c815d3c621b7f"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "sha256": "ae7ebffe6b56372f159075bac34892be83c441c9d144fff5497b5936644f2fab"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-anydpi-v26/ic_pc_scut.xml",
+      "sha256": "c482d9a6cfa39b2229b559be7cd8b0279dd537f11079351569c287af79d2082e"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "sha256": "15106612150d7b7969eb56ccf3824477fbb8377dc97702dba18c8142c63aebdd"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+      "sha256": "522b3c6ce8125d41a19a1f00abca7ce2629510983760f24b4ace52d32ddd82d1"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-hdpi/ic_pc_scut.png",
+      "sha256": "78e1feb0c02643219f249a341785a642908d01a1dbef77a3ae5bd9add660601d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-hdpi/ic_pc_scut_foreground.png",
+      "sha256": "3f4b9e27ea716caab9c9cb99b8d8883e5c14928353a84062e33afea7945cf991"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "sha256": "658d944f27913ea77744a4db218701407edf87dc1a518c0849b9938387971103"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+      "sha256": "0a0d9408e31285104dd8863dc538e8088d745048c6858fccfa95752206e5c4ee"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-mdpi/ic_pc_scut.png",
+      "sha256": "4206356cd0cbab94e01ce8f1a3a9a9c9aa0151c7edfcd8a261331f536a11416a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-mdpi/ic_pc_scut_foreground.png",
+      "sha256": "e7394eb0a873e29ebefe800c76e6d858e2395c5da81a5c6d59b16458e440d711"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "sha256": "b8064a3ee1ddcbcae0d4959f02a9b9fcf368bd97c09c0e0ccef07c39f4219acf"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+      "sha256": "44ecc51ba2841674a6396f69de848084b244e2a8839efd8f0802cd0cc07da29a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xhdpi/ic_pc_scut.png",
+      "sha256": "6696dab18940cba196d656e60ad4c9db3f152f1d41a978600071cb7804e94377"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xhdpi/ic_pc_scut_foreground.png",
+      "sha256": "63cb2ff1699d263ff3a9daaac5574eba12d4db598d849b2b542d7161b943c243"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "sha256": "4cbb054bf870d038ff6ba4bd2b6d887426aef12a4281fa3ae6ca9e5396596eb4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+      "sha256": "b5242846fe6de6a9fcb4e996647fb40943e59b059fe32360d26fa9d26f8edf29"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxhdpi/ic_pc_scut.png",
+      "sha256": "8cbcd37cedcf29c8ec1f09229587c3340896d3155495eb0433192b5ba87e3b39"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxhdpi/ic_pc_scut_foreground.png",
+      "sha256": "9381281ee22a7d3a64697b02e1d9dd81e059a219e9e456a19fa98b2653d97ed8"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "sha256": "95ebbac2684754e19c0764803244b3c53a4addb55131a473146a235e94083dd6"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "sha256": "56e59cc3158c70027d526fe9109367f0d991512f87b0b8e109c27403c3497244"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxxhdpi/ic_pc_scut.png",
+      "sha256": "7a0c4e645b331a085713f7ab7ecf2d49a4cbed11c9818ec7cca69892ac828006"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/mipmap-xxxhdpi/ic_pc_scut_foreground.png",
+      "sha256": "88fc29a3bd82a5aaafcd17bcad027fbfb410cb95287ff3aae156216e86742eab"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/arrays.xml",
+      "sha256": "09d4f3edf3f432c74ec0bbd306f7f26f0e6ece9657871ab5157baf0a56dda4d2"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/dimens.xml",
+      "sha256": "1f3bef5b01b1dd2480673977b223480b0c96c136c23d97a73b77d35d5a918fc8"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/ic_launcher_background.xml",
+      "sha256": "012a3be9f0297fd8e92fe2c695265a83810ce9adc273e43ef90191730d0c7974"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/ic_pc_scut_background.xml",
+      "sha256": "b1af1c680ea839707d2d03798b0d0dc930dc81480becfd26618bf2b3e95ce533"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/strings.xml",
+      "sha256": "cb62a2f64251cc17cd62299ea1ac5a2897c33891e397b49678cf16b54d63a544"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/styles.xml",
+      "sha256": "846604a03c9a716c1bdb58bea5469f190f09c892bb079d123c1d012ade9a8b04"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-bg/strings.xml",
+      "sha256": "bd55caf8c7b76c0b47b727236d632d38c3aba01a6b2bd97254e221149ed975df"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-ckb/strings.xml",
+      "sha256": "e85037e9480e61209c34438598f52f18901cc4902489f0433094236e568e178d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-cs/strings.xml",
+      "sha256": "630b343a4ab6702a6072f915ac46c86dfaadfe98934028f80e219e3911f04e65"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-de/strings.xml",
+      "sha256": "110c93b1b6a88a005cddd01b6737c84c0e1d6b2f52e684ef4e8884291e463405"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-el/strings.xml",
+      "sha256": "95102524372a5dbb3fb38c3ae83a9726effd8df368d705623e093ed6aa78c8d1"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-es/strings.xml",
+      "sha256": "d41c61fd8a8b0713552f4541d53786f1a46d7d1d2e756e3edc829ee6e3220935"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-fa/strings.xml",
+      "sha256": "e85037e9480e61209c34438598f52f18901cc4902489f0433094236e568e178d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-fr/strings.xml",
+      "sha256": "c019e8dae715aaf9ceb026e71a152b6283f485fc2d3c17f25d9a894184cbfca4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-hu/strings.xml",
+      "sha256": "0e28fb40956ce3e41d366414aa2e079927a01105eb91207022d2d1aff6968fc0"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-in/strings.xml",
+      "sha256": "f4d5a349334617baff3ac1cfb4045edbdfa7288ef40891f223e703a550ed7a5e"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-it/strings.xml",
+      "sha256": "5410021c7444290fbd2bbcd9c7c517e317b4ee80d2450c2cb8d65593b03f7e82"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-iw/strings.xml",
+      "sha256": "a97e0408c88af02fa16c34b5a36be63df768551f3b28cac85c5caa89d6a94e09"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-ja/strings.xml",
+      "sha256": "9e55dd12a249799b7bf123139941bb259b17485332f29e774174eab470bcbbf9"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-ko/strings.xml",
+      "sha256": "0ea2973c30f6c09c5b853b10adb719a47f1543811da5e53312235c6f8f982ece"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-nb-rNO/strings.xml",
+      "sha256": "e57ea9d9596d025fc0ef6b1eceb16cf272b2429d62153cb4e093df4101374745"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-nl/strings.xml",
+      "sha256": "de5af04123ce5a38c85fe13718ddfd6e369e2ec373d69ab0bd1e13e7359f43ee"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-pl/strings.xml",
+      "sha256": "cff40847cc17c997920f6d2c36f24581d66b6160270b95792f08ab61cd37a11a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-pt/strings.xml",
+      "sha256": "711fd956c7fc3aa260041002c71ceb4ff0b246d7b428a6422feba64be54645c9"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-pt-rBR/strings.xml",
+      "sha256": "c2de7b6aadde71a11ef1667fd4242f7c042ab30e8a02b8d452d25e510ab981a2"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-ro/strings.xml",
+      "sha256": "e86351d27f87395959e999160d643a09f99c100b338d45400bbdb17dcdaef838"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-ru/strings.xml",
+      "sha256": "4866801b2ef5753338a8ebfe93ba8754c6f8625587aa4f703947c824d871e95c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-sv/strings.xml",
+      "sha256": "a070061327848564c7a4d59b8ca2ddafc4fc5b70422189f4d4430ab597083289"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-tr/strings.xml",
+      "sha256": "3825f5ce2e163e8c25a39bcaae9768d7257eb1271fb35284a59d4bd6486207be"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-uk/strings.xml",
+      "sha256": "de05089c8656be74029d007d849682775310d892265eed0b818d9faa0bf8fe38"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-v14/styles.xml",
+      "sha256": "630edd13c3d4a82d8c3e9bb2ac723df859f90c219b3003d840f3b8fab6981ee1"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-v21/styles.xml",
+      "sha256": "43ac924b050be1e3e4eed72158c633c882a4f36d75188565ce665f628e01e017"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-v24/styles.xml",
+      "sha256": "a9262d29e2df84fdfa9a53f39028127e5d2c3345f27060082e56023e4e9fe18a"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-v29/styles.xml",
+      "sha256": "34a86d512eb31f4fc157ae86bd365dbee20bcf54a403a94744eff390fc769d60"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-vi/strings.xml",
+      "sha256": "6a34d63c59d0c216390a7a701db81accde5d9a6d4928f3aa49cbb383a0558182"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-zh-rCN/strings.xml",
+      "sha256": "2e682765ed997c3a5c5507feb44cefabe2a3d568f33a381cbe81ac4d0e2a917c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-zh-rTW/strings.xml",
+      "sha256": "ca738843fdec1223db0440ffe05473f8319224d70b549cc4be7ac2cff73e0e09"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/xml/backup_rules.xml",
+      "sha256": "0e307922c91f28ec1db70b1f542679706710b1ac776d4f64e9c8b73518d5ed51"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/xml/backup_rules_s.xml",
+      "sha256": "c733abad523cc8b16f1dba54e5d08295c6c516d13369e8c7e2997b5bb79b2bcc"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/xml/game_mode_config.xml",
+      "sha256": "32b42dfa0b0a3b4e07ca549644044c79c608c267f12653e5ae4627f9b71acbfc"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/xml/locales_config.xml",
+      "sha256": "9f72e30a17e351ced7be8a22f5401ca1232dd135a1961dd1006fe2f43c8c58e7"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/xml/network_security_config.xml",
+      "sha256": "663d1e416e1e2699222d0bb06fe6bc2eaee84926ad721d85646d2050d53a2bf3"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/xml/preferences.xml",
+      "sha256": "d8345c291c9e46e3e63457538850d89b38d5c8383be8f6a8bd954ad88cfa1606"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/AndroidManifest.xml",
+      "sha256": "233a8942447cb6e283e000a02b4ba4832b7eeba0df0ddb499cb1985bcec71997"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/backend/Backend.java",
+      "sha256": "8a91c5de03e50c8c775377eab49627f9a6d41d335d90c273acb2991358be9c4d"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/backend/BackendException.java",
+      "sha256": "07af15c6e9a645f0cdd157b9aff32a138fbc07d8e760b9028c805e955464b4f3"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/backend/GoBackend.java",
+      "sha256": "9e1a87b315fa38d971f3bcc850f02850c9407abc4df48b50d01c6f3e716430fc"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/backend/Statistics.java",
+      "sha256": "884fc7a621ee9bd45133e4b3a9c31966581c1cbb6de6e2d4bd700c056bf6e298"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/backend/Tunnel.java",
+      "sha256": "6825beab5566d75b7ed19266c43e1a7f627366b9e190d134067653662734dac6"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/backend/WgQuickBackend.java",
+      "sha256": "a37b63a2a46d933550d018f70c609affce323ef32a38dc54d2757975b1056099"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/util/RootShell.java",
+      "sha256": "b0d60b6700122aaac9aefdc27a64c6484a5893b5d9e7e9fe11ed7dbd15ddcd53"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/util/SharedLibraryLoader.java",
+      "sha256": "2c3e87a9a18411fecd7929ba45fbae90589c2e0021e97af9c5373968f4ffc784"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/android/util/ToolsInstaller.java",
+      "sha256": "8c84e9403f2b96c624dced64737e21a855e04f4eaedb4e2821b2c62b8865b71b"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/Attribute.java",
+      "sha256": "44a174ad572da1ae7b2981d1e88a253098fb4ec3025332f266e36c6c0e39eb5a"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/BadConfigException.java",
+      "sha256": "a63be5cfceb193f85c2cf1f48c1bdf0ddcf5f4ebbaa6aa717c5e7a3ce7966b6c"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/Config.java",
+      "sha256": "6a6f5d29149115c781ab61c99b64ab809c4e7e168b0556cc443ee9b6a730f3ba"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/InetAddresses.java",
+      "sha256": "bf8777d47f5ad5aa05bcd2b593be82d5c3f9ad4907629b19601afd8a2efcfee2"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/InetEndpoint.java",
+      "sha256": "a6aa1301d723f4d8b4f429650c81b8e1acde48ba62d632f99d156f25d168d177"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/InetNetwork.java",
+      "sha256": "d5ffff9549f05c690c397d3d758c48fb9219105d41d267c17d272522c2c16b61"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/Interface.java",
+      "sha256": "b86d3463b79c230e51c5015055da26148e9d4388e4fdce45965c56d1b21c5097"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/ParseException.java",
+      "sha256": "7b05592eb7fb6c218bd4db40ceef1495e5464708323e227fda104ce982146277"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/config/Peer.java",
+      "sha256": "c693f7caee9d2f7d60dbe28c9e62257e130d6f5ba8528305420ad04aea8c8e32"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/crypto/Curve25519.java",
+      "sha256": "491c6cd93de6ea8704010aa408a3e9d50fab76dc39e7dd422c1bb3d63f67b6db"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/crypto/Key.java",
+      "sha256": "0383a1fb635e1b58f82557a5596cdd4e49d99122d98408d3a817d1bccb14911b"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/crypto/KeyFormatException.java",
+      "sha256": "d9d45eb635bf6f822d2dc6687fc020ede4f659f2290c318ed533c74200831fc8"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/crypto/KeyPair.java",
+      "sha256": "99a2d55215588064348200cac85cdefc0930355c6226cc537c8504381a0c37df"
+    },
+    {
+      "path": "vendor/wireguard-android/tunnel/src/main/java/com/wireguard/util/NonNullForAll.java",
+      "sha256": "2551161f18d589a9e7ec04e594b5c162a7a0a7f462b2212c3e7edd4de38814f5"
+    }
+  ]
+}

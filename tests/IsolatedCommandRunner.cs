@@ -1,0 +1,4 @@
+using System;using System.IO;
+class IsolatedCommandRunner {
+ static int Main(string[] args){try{if(args.Length!=3)throw new ArgumentException("worker.ps1 log timeout-ms required");uint code;bool done;var scope=new GuardedTestProcess();try{scope.Start(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System),"WindowsPowerShell","v1.0","powershell.exe"),new[]{"-NoProfile","-ExecutionPolicy","Bypass","-File",Path.GetFullPath(args[0])},Path.GetDirectoryName(Path.GetFullPath(args[0])),Path.GetFullPath(args[1]));done=scope.Wait(Int32.Parse(args[2]),out code);}finally{scope.Dispose();}if(!scope.CleanupVerified)throw new IOException("Owned test process cleanup not confirmed");Console.WriteLine("cleanupVerified=true; completed="+done+"; exit="+code);return done&&code==0?0:1;}catch(Exception e){Console.Error.WriteLine(e.Message);return 2;}}
+}

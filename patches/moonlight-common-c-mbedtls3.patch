@@ -1,0 +1,30 @@
+--- a/src/PlatformCrypto.c
++++ b/src/PlatformCrypto.c
+@@ -64,6 +64,13 @@
+             return false;
+         }
+ 
++        // niguang modification (2026-12-08): Mbed TLS 3.6.8 requires
++        // an explicit CBC padding choice. Match OpenSSL's PKCS#7 behavior.
++        if (cipherMode == MBEDTLS_MODE_CBC &&
++            mbedtls_cipher_set_padding_mode(&ctx->ctx, MBEDTLS_PADDING_PKCS7) != 0) {
++            return false;
++        }
++
+         if (mbedtls_cipher_setkey(&ctx->ctx, key, keyLength * 8, MBEDTLS_ENCRYPT) != 0) {
+             return false;
+         }
+@@ -266,6 +273,13 @@
+             return false;
+         }
+ 
++        // niguang modification (2026-12-08): Mbed TLS 3.6.8 requires
++        // an explicit CBC padding choice. Match OpenSSL's PKCS#7 behavior.
++        if (cipherMode == MBEDTLS_MODE_CBC &&
++            mbedtls_cipher_set_padding_mode(&ctx->ctx, MBEDTLS_PADDING_PKCS7) != 0) {
++            return false;
++        }
++
+         if (mbedtls_cipher_setkey(&ctx->ctx, key, keyLength * 8, MBEDTLS_DECRYPT) != 0) {
+             return false;
+         }

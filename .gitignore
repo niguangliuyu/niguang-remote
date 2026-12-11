@@ -1,0 +1,37 @@
+# Never commit a configured deployment or runtime state.
+.git-private/
+.gradle/
+**/build/
+**/__pycache__/
+*.pyc
+dist/
+releases/
+private/
+runtime/
+local.properties
+*.log
+*.apk
+*.exe
+*.dll
+*.msi
+*.a
+*.so
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+*.crt
+*.conf.private
+*bootstrap*.json
+settings.json
+third-party/sources/*
+!third-party/sources/README.md
+third-party/corresponding-source/*
+!third-party/corresponding-source/README.md
+!third-party/corresponding-source/wireguard-go-vendor.tar.gz
+
+# Retained legal files are source materials even when an upstream module is named build.
+!third-party/licenses/**/
+!third-party/licenses/**

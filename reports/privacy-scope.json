@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "public_information_explicitly_authorized": [
+    "OPPO Find X8 model name",
+    "iPad Air 8 model name as supplied by author",
+    "6 Mbps maximum server bandwidth",
+    "personal resolution presets"
+  ],
+  "private_fingerprint_count_checked": 11,
+  "model_only_needles_excluded": 1,
+  "excluded_model_scope": "only names explicitly authorized for documentation; no addresses, credentials or unique identifiers exempted",
+  "upstream_public_fixtures": "Retained inside hash-locked original source archives; not deployed credentials."
+}

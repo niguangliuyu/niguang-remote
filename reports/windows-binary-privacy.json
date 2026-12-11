@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "file": "niguang.exe",
+      "bytes": 685056,
+      "sha256": "092563fc62625b6095917e4e9a890b87f6a613873c0e9060e621a16461d97dd8"
+    },
+    {
+      "file": "Niguang.Agent.exe",
+      "bytes": 222720,
+      "sha256": "a5a3a9978f7c6b633b04cce93d5f6d5b4d5e27a808f80b5913d3b9e4bf90acb3"
+    },
+    {
+      "file": "Niguang.Wallpaper.exe",
+      "bytes": 565248,
+      "sha256": "b43f8ba9e894dad64ee97dfdaf3a5bb0253d4852856765219acd91644d105e0f"
+    }
+  ],
+  "private_fingerprints_found": false,
+  "private_fingerprint_count_checked": 11,
+  "packaged_executables": "three project components only; no third-party installers"
+}

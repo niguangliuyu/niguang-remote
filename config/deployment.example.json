@@ -1,0 +1,8 @@
+{
+  "public_ipv4": "192.0.2.10",
+  "control_port": 18443,
+  "wireguard_port": 51820,
+  "example_vpn_subnet": "10.203.0.0/24",
+  "windows_host": "10.203.0.2",
+  "note": "Documentation address only. Generate private keys and credentials on your own server."
+}

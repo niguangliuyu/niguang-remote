@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "windows_components": [
+    {
+      "file": "niguang.exe",
+      "sha256": "092563fc62625b6095917e4e9a890b87f6a613873c0e9060e621a16461d97dd8"
+    },
+    {
+      "file": "Niguang.Agent.exe",
+      "sha256": "a5a3a9978f7c6b633b04cce93d5f6d5b4d5e27a808f80b5913d3b9e4bf90acb3"
+    },
+    {
+      "file": "Niguang.Wallpaper.exe",
+      "sha256": "b43f8ba9e894dad64ee97dfdaf3a5bb0253d4852856765219acd91644d105e0f"
+    }
+  ],
+  "source_inputs": [
+    {
+      "path": "assets/i18n/source-strings.json",
+      "sha256": "b3405cda6605112f16a3a71df9de524f44adc714949564d65f952b7e98fe60c9"
+    },
+    {
+      "path": "assets/i18n/translations.tsv",
+      "sha256": "1ce7bddad4e082ac37675333e14c673502cc52c1e8402baa6cb76729e0333c04"
+    },
+    {
+      "path": "assets/i18n/ui-locales.json",
+      "sha256": "6d0484a3e1c66f9b880b3d87ca50ba33eed43457d9a42943029eac38fd44a1eb"
+    },
+    {
+      "path": "assets/niguang.ico",
+      "sha256": "da80c919bd167838e96186b61c576299261907ca619e3f6daf0dfb3903b53592"
+    },
+    {
+      "path": "assets/niguang.manifest",
+      "sha256": "ecdb1765e573a24e4bccea0297ba6765b84f5f11089c6ce24b99e58d7f605870"
+    },
+    {
+      "path": "assets/niguang.png",
+      "sha256": "5cd31675f9f12e8bbd12787784ce04e9dff2e24e7e7030dc7d0c50b8013a501e"
+    },
+    {
+      "path": "assets/niguang.svg",
+      "sha256": "24f3b7c07aabca2153ddc9e4098ea8923c6984cd4a1c4b31c9adff507ffa3b80"
+    },
+    {
+      "path": "src/AdaptiveDisplay.cs",
+      "sha256": "eb6267b26a67a2f5fff452db01d863030876569709f37c4d62b291c1aee7a95e"
+    },
+    {
+      "path": "src/AdaptiveDisplayRuntime.cs",
+      "sha256": "c38a9e22e41e0b2ebf045971a484a6cdff3621108cde8f7c8ed78d095fe630c1"
+    },
+    {
+      "path": "src/Agent.cs",
+      "sha256": "0e4b2635e8190bf36750f5beae60735447c0befee8bfb7eb7812206c02d7ab3f"
+    },
+    {
+      "path": "src/AudioMixer.cs",
+      "sha256": "5a5ed10a0f59dc174382805994eee7f90fec88923018658b02f9af4bb7c4ef72"
+    },
+    {
+      "path": "src/AudioMixer.Ui.cs",
+      "sha256": "55c3f46367c1ee7b927acf3306b3b5359a283378e0d37cf6cfb7df6a9829430a"
+    },
+    {
+      "path": "src/AudioRoute.cs",
+      "sha256": "f6efa34bf37079abf5a46602a78088e5472db3050d73518c975ddfd5ac4805e2"
+    },
+    {
+      "path": "src/ComponentInfo.cs",
+      "sha256": "037c4c3b687bef977a370d0225f894cab732833c4c99b865bef9bc1a192bfe73"
+    },
+    {
+      "path": "src/Core.cs",
+      "sha256": "1b034b9fd83e876ec8a7b937ecda2dd3daaa8a0c6fa44f3f9fa522bd8b855716"
+    },
+    {
+      "path": "src/DesktopControl.cs",
+      "sha256": "e0565a8191663fd8c62eede0242b666c26f5802fd83adf5c52275e627058f88f"
+    },
+    {
+      "path": "src/DesktopIconCache.cs",
+      "sha256": "e103ea5545c4381cdf039c65a7ed3f5fbeb6b718ab8d9d695ed9da476194ad8c"
+    },
+    {
+      "path": "src/DesktopIcons.cs",
+      "sha256": "1110660e0ec440ff84d590d9ad58059798991d0511b618c8f5f7af1ad232032d"
+    },
+    {
+      "path": "src/DesktopLayout.cs",
+      "sha256": "cf2b57f0e496a38bdf118ca8c98f095355bc73a40cb627786b8a5a34c4fd4351"
+    },
+    {
+      "path": "src/HostAudioRuntime.cs",
+      "sha256": "290e920a8c8beab3f567f2540602477e2f91b2dbe632e3c9d894945efaaf2f56"
+    },
+    {
+      "path": "src/Launcher.cs",
+      "sha256": "1b90bdc15979ed5295d9743d0c1f56613a6e3fabacde299424bccdeabde88c77"
+    },
+    {
+      "path": "src/Launcher.Display.Ui.cs",
+      "sha256": "ac9baba765825a3ab3d7998b30848dca5fe166012d6d68e017e191ba523d338d"
+    },
+    {
+      "path": "src/Launcher.Localization.cs",
+      "sha256": "3185ccdc7a7f8deed3eaf671527b7f2057c967cd1d33f9bbe642723304a4e804"
+    },
+    {
+      "path": "src/Launcher.Pairing.Ui.cs",
+      "sha256": "120ae1833fb2fb3112ea015af100aaf38250f6025a6e2ba4b3106454f5a0c02a"
+    },
+    {
+      "path": "src/Launcher.Ui.cs",
+      "sha256": "7456578ec1b0f29d5edbfddaebcfb07489603e5b67f86c1e0447bff0d543aff3"
+    },
+    {
+      "path": "src/Localization.cs",
+      "sha256": "c17452ca87f525893d5e74730a485bc0c950d4a055c7ba43923ffea86b5feb9d"
+    },
+    {
+      "path": "src/PagedDesktop.cs",
+      "sha256": "68604f6d821a27e6463841c80d62c35263c957c776e2834dbb0e0562ffe9c002"
+    },
+    {
+      "path": "src/Reconnect.Ui.cs",
+      "sha256": "e3da6571f10707459a1056f06e37d2aabdbc4d26be3f35334dac669b2b572b79"
+    },
+    {
+      "path": "src/Relay.cs",
+      "sha256": "44dc0d3ee8966def4b5a0c5cdeddfa48d25467bad3996764552557a2ff6b37e5"
+    },
+    {
+      "path": "src/RemoteMixer.cs",
+      "sha256": "22f9cfeff40a62e46b9e15c146666aac69d444c27c953f2448dbb6345cbef62d"
+    },
+    {
+      "path": "src/SunshinePairing.cs",
+      "sha256": "06e650436095af03770f7021b4acc2ecea5fdddd8a925b4df6789c981b678d55"
+    },
+    {
+      "path": "src/Tray.cs",
+      "sha256": "d419e3d20b9553c724cd960f5e3851d8f7e605db818247c44a09cb85d12ecafb"
+    },
+    {
+      "path": "src/Ui.Widgets.cs",
+      "sha256": "c8bfb1c0550ff9e948c7e46bd2d2389aed212a73c3989c0564034214a146ba2b"
+    },
+    {
+      "path": "src/Wallpaper.cs",
+      "sha256": "6d4525a88d1ede7ba211d7aca64eb7fe4d0c2a13e965b36fe3c6a9a0fd06468e"
+    },
+    {
+      "path": "src/WallpaperHost.cs",
+      "sha256": "9b701a13ba8ce146f78018f9fd1e5c53a79a3bee8d4867436a3ba8efe3865cc0"
+    },
+    {
+      "path": "src/Windows.cs",
+      "sha256": "7798b2dd579bd34d8368ff134b347507e605fead64dc86c7b743f29f5bd05971"
+    }
+  ],
+  "android_locale_asset_matches_source": true
+}

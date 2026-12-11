@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "release": "1.1.0",
+  "date": "2026-12-11",
+  "passed": true,
+  "source_files_and_members_checked": 37234,
+  "nested_source_archives_checked": 39,
+  "known_private_comparison_values": 31,
+  "private_values_printed": false,
+  "source": true,
+  "actual_apk": true,
+  "windows_executables": 3,
+  "image_metadata_checks": 9,
+  "offline_guide_embedded_images_match_approved_generic_sources": true,
+  "markdown_documents": 50,
+  "local_links": 184,
+  "retained_notice_paths_in_git": 149,
+  "intentional_public_notes": [
+    "project brand",
+    "previously approved generic test models, presets and 6 Mbps experience",
+    "upstream attribution and necessary public signature/hash material"
+  ],
+  "boundaries": [
+    "Protected current service runtime configuration was not reread; existing deployment fingerprints and readable local identifiers were compared. Service ACLs were not relaxed.",
+    "No guarantee of absence of every possible secret or vulnerability.",
+    "No real server/session/display operation or GitHub publication.",
+    "Public upstream test identities in locked corresponding source retain their original licensing context."
+  ],
+  "final_source_archive_verification": "recorded separately after packaging"
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img">
+<title>电脑实体屏选项 / Physical-screen choices</title>
+<rect width="1200" height="480" rx="24" fill="#f5f7fb"/>
+<style>text{font-family:"Segoe UI","Noto Sans CJK SC",Arial,sans-serif;fill:#18212b}.title{font-size:26px;font-weight:700}.sub{font-size:16px;fill:#687587}.label{font-size:20px;font-weight:650}.small{font-size:15px}</style>
+<text class="title" x="36" y="48">电脑实体屏选项 / Physical-screen choices</text>
+<text class="sub" x="36" y="78">配对先用“显示远控桌面”。壁纸不能替代安全锁屏。</text>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#0f58ff" stroke-width="1.5"/></marker></defs>
+<rect x="28" y="150" width="270" height="250" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="48" y="184">显示远控桌面</text>
+<text class="small" x="48" y="215">Show remote desktop</text>
+<text class="small" x="48" y="240">Local screen shows content</text>
+<text class="small" x="48" y="265">Useful for first pairing</text>
+<rect x="318" y="150" width="270" height="250" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="338" y="184">关闭实体屏</text>
+<text class="small" x="338" y="215">Turn physical display off</text>
+<text class="small" x="338" y="240">Verify on your own monitor</text>
+<text class="small" x="338" y="265">Keep recovery access</text>
+<rect x="608" y="150" width="270" height="250" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="628" y="184">壁纸试运行</text>
+<text class="small" x="628" y="215">Wallpaper trial</text>
+<text class="small" x="628" y="240">Visible Exit trial button</text>
+<text class="small" x="628" y="265">Exit ends this session</text>
+<rect x="898" y="150" width="270" height="250" rx="16" fill="white" stroke="#dde3ed"/>
+<text class="label" x="918" y="184">显示指定壁纸</text>
+<text class="small" x="918" y="215">Formal wallpaper</text>
+<text class="small" x="918" y="240">Image only; no trial controls</text>
+<text class="small" x="918" y="265">Transitions may reveal desktop</text>
+<text class="sub" x="36" y="445">Generic diagram, not a live host screenshot. / 示意图，无私人桌面内容。</text>
+</svg>

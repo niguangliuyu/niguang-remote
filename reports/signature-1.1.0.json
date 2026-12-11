@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "same_certificate_as_accepted_rc": true,
+  "embedded_locales_match_source": true,
+  "signing_private_key_distributed": false
+}

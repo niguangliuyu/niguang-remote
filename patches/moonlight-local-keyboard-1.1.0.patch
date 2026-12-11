@@ -1,0 +1,12 @@
+--- a/app/src/main/java/com/limelight/Game.java
++++ b/app/src/main/java/com/limelight/Game.java
+@@ -1493,7 +1493,8 @@
+         return handleKeyMultiple(event) || super.onKeyMultiple(keyCode, repeatCount, event);
+     }
+ 
+-    private boolean handleKeyMultiple(KeyEvent event) {
++    // Allow the local shortcut editor to consume captured IME text without streaming it.
++    protected boolean handleKeyMultiple(KeyEvent event) {
+         // We can receive keys from a software keyboard that don't correspond to any existing
+         // KEYCODE value. Android will give those to us as an ACTION_MULTIPLE KeyEvent.
+         //

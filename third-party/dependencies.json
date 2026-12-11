@@ -1,0 +1,18 @@
+{
+  "schema": 2,
+  "resolved_android_runtime_inventory_complete": true,
+  "native_payload_libraries": 8,
+  "maven_components": 16,
+  "go_source_modules": 10,
+  "sbom": "android-sbom.cdx.json",
+  "license_index": "license-index.json",
+  "system_libraries": [
+    "Android libc",
+    "Android libm",
+    "Android libdl",
+    "Android liblog"
+  ],
+  "system_library_scope": "Provided by Android, not redistributed as application libraries",
+  "build_tools_scope": "Operator-provided NDK/JDK/SDK/Go/CMake/Ninja; applicable notices retained",
+  "historical_unreviewed_apks_covered": false
+}

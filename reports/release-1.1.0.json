@@ -1,0 +1,41 @@
+{
+  "schema": 2,
+  "release": "1.1.0",
+  "date": "2026-12-11",
+  "components": {
+    "android": "1.1.0",
+    "android_version_code": 43,
+    "windows": "1.0.0"
+  },
+  "author_acceptance": {
+    "accepted": "1.1.0-rc1",
+    "reported_by": "operator in this project",
+    "scope": "author devices and configured deployment",
+    "final_application_function_sources_identical": true,
+    "final_delta": "Android version metadata and embedded legal release references only"
+  },
+  "android_tests": {
+    "tests": 38,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "python_tests": {
+    "passed": 42,
+    "failed": 0
+  },
+  "windows": "three components compiled from supplied source/resources; file versions 1.0.0.0; no installation",
+  "native_libraries": 8,
+  "notice_groups": 43,
+  "locales": 9,
+  "documentation": "bilingual, generic isolated screenshots and diagrams, link check",
+  "automatic_session_actions": false,
+  "real_display_changes": false,
+  "server_deployed": false,
+  "github_uploaded": false,
+  "limits": [
+    "No independent fresh third-party deployment acceptance.",
+    "No universal hardware or zero-vulnerability guarantee.",
+    "Privacy review scope is recorded separately."
+  ]
+}

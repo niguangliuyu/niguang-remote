@@ -1,0 +1,6 @@
+// Explicit read-only adapter check. No launch, position API, snapshot write,
+// process/service mutation, display change or input injection is called.
+using System;using System.Drawing;using System.Linq;using System.Windows.Forms;using Niguang;
+class PagedCatalogReadOnlyProbe {
+ [STAThread]static int Main(){try{string before=Json.Write(DesktopIcons.Inspect(Screen.PrimaryScreen.Bounds));bool pending=DesktopIcons.Pending;var items=DesktopIcons.ReadCatalog();if(items.Select(i=>i.Identity).Distinct(StringComparer.OrdinalIgnoreCase).Count()!=items.Count)throw new Exception("duplicate catalog");int images=0;foreach(var item in items)using(var image=DesktopIcons.CatalogImage(item))if(image!=null)images++;string after=Json.Write(DesktopIcons.Inspect(Screen.PrimaryScreen.Bounds));if(before!=after||pending!=DesktopIcons.Pending)throw new Exception("read-only invariant changed");Console.WriteLine(Json.Write(new{Ok=true,Items=items.Count,IconsRead=images,UniqueIdentities=true,OriginalPositionsUnchanged=true,SnapshotPresenceUnchanged=true,DisplaySurfaceAvailable=DesktopIcons.DesktopSurface()!=IntPtr.Zero,RealLaunches=0}));return 0;}catch(Exception error){Console.WriteLine(error.GetType().Name+": "+error.Message);return 1;}}
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "scope": "release-eligible files and top-level tar/locked ZIP member content; build/runtime directories excluded",
-  "files_and_members_checked": 37234,
+  "files_and_members_checked": 37237,
   "archives_opened": 39,
   "findings": [],
   "passed": true,

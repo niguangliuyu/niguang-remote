@@ -21,8 +21,10 @@
     "skipped": 0
   },
   "python_tests": {
-    "passed": 42,
-    "failed": 0
+    "passed": 47,
+    "failed": 0,
+    "platform": "Windows",
+    "linux_ci_rerun": "pending operator push"
   },
   "windows": "three components compiled from supplied source/resources; file versions 1.0.0.0; no installation",
   "native_libraries": 8,
@@ -32,10 +34,38 @@
   "automatic_session_actions": false,
   "real_display_changes": false,
   "server_deployed": false,
-  "github_uploaded": false,
+  "github_uploaded": true,
   "limits": [
     "No independent fresh third-party deployment acceptance.",
     "No universal hardware or zero-vulnerability guarantee.",
     "Privacy review scope is recorded separately."
-  ]
+  ],
+  "server_preflight_followup": {
+    "schema": 1,
+    "date": "2026-12-11",
+    "cause": "Unprivileged Linux preflight raised PermissionError while inspecting a protected deployment path.",
+    "failed_run": "https://github.com/niguangliuyu/niguang-remote/actions/runs/48748218419",
+    "original_run": {
+      "windows": "passed",
+      "documentation": "passed",
+      "source_scan": "passed",
+      "python_tests": {
+        "passed": 40,
+        "failed": 2
+      }
+    },
+    "fix": "Read-only checks report incomplete inventory; application refuses existing or unverified paths before changes. Dangling symlinks count as existing.",
+    "local_validation": {
+      "platform": "Windows",
+      "python": "3.12",
+      "tests_passed": 47,
+      "tests_failed": 0,
+      "permission_errors_simulated": true,
+      "documentation_links": 184,
+      "documentation_passed": true
+    },
+    "linux_rerun": "pending operator push",
+    "binaries_changed": false,
+    "real_server_or_display_actions": false
+  }
 }

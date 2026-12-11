@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "kind": "sanitized-source-only",
+  "kind": "android-corresponding-source",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -33,119 +33,64 @@
       "sha256": "48d48dc3a03274bba8a9e062c44cb0f4bcc8dfb2320d866dfdfd68a4b21fa5cd"
     },
     {
-      "path": "android/AndroidManifest.xml",
-      "bytes": 1045,
-      "sha256": "2a140bf3fdfa48e77926446f17ed419a8a2f172ea2484422cfb21c949138275a"
+      "path": "CHANGELOG.md",
+      "bytes": 1192,
+      "sha256": "edd7517ac5660c700dc364db6c70ac4908e09b6e7e7316fadae176deec798d0e"
     },
     {
-      "path": "android/res/drawable-nodpi/niguang.png",
-      "bytes": 9768,
-      "sha256": "5cd31675f9f12e8bbd12787784ce04e9dff2e24e7e7030dc7d0c50b8013a501e"
+      "path": "CONTRIBUTING.md",
+      "bytes": 958,
+      "sha256": "2e9d25b4785444fe9f49b079ecdd0c421451c78805aef8848971e0221110cc0f"
     },
     {
-      "path": "android/res/xml/network_security_config.xml",
-      "bytes": 342,
-      "sha256": "8d292aa116a5bdd302157e1e2fd788246df4be88c3dfed4a0d3c6e6896eae637"
+      "path": "LICENSE",
+      "bytes": 35821,
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
     },
     {
-      "path": "android/src/cn/niguang/launcher/DeploymentConfig.java",
-      "bytes": 2021,
-      "sha256": "d6e0d2234160c7a0448255776a5123311c46e6fa4a2f15b7d4b06ef5b1b11a34"
+      "path": "MODIFICATIONS.md",
+      "bytes": 4514,
+      "sha256": "b150b684c4e259714937f1c8e32d3c15273b9c860e4c322478c19040f5f8320e"
     },
     {
-      "path": "android/src/cn/niguang/launcher/LocalText.java",
-      "bytes": 8223,
-      "sha256": "795d659d8acf72911bc248816d968a44a646e89bdde20d0ccbbf2a6bed1fdb23"
+      "path": "NOTICE",
+      "bytes": 699,
+      "sha256": "9bf897e1e541274ab6cb67ab9b9f94456ff08b5a1079f329d25d7d8a6b40536c"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MainActivity.java",
-      "bytes": 21413,
-      "sha256": "0ceaff01874cd5649df4180e1eacb828ff336fffe6d71e37a1b634618b0828b4"
+      "path": "PUBLISHING.md",
+      "bytes": 2847,
+      "sha256": "033ea5ada361814bfdddcbc0521e39c848daeab7807f5c0a7f572c5592a82309"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MobileApi.java",
-      "bytes": 2591,
-      "sha256": "23bfca0b33aaa553184969174ab32aa8dae51fe9f490128ef535647269379c39"
+      "path": "README.en.md",
+      "bytes": 5450,
+      "sha256": "1b82b26f164f3459b8e52ba6a58ba654ec49d68320c57fd7f379ecbf57ce7d30"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MobileDeployment.java",
-      "bytes": 1261,
-      "sha256": "a941f6513de947234679d057f75cb9ae36ae7495377dfe3c9f53e22d5d2afbce"
+      "path": "README.md",
+      "bytes": 6731,
+      "sha256": "3d3e65048a3766fd92e76772c4bed6b04bd5dbbaa44b23544a96b6f1e9b1ccc7"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MobileFeedback.java",
-      "bytes": 19739,
-      "sha256": "be01061c7f8d2ebf42e37c0a7cb265f655ef71163e5c946ff8ab27cb1988d459"
+      "path": "SECURITY.md",
+      "bytes": 1241,
+      "sha256": "6177a579d8dc48a4cdae69a8d6bc08cb8e20135e777998c41a47375b5ece5d8e"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MobileMessages.java",
-      "bytes": 602,
-      "sha256": "e6c189f940ce9a5ab9c72e159828131e30ca480205a9db2144f2d1b9cba1900c"
+      "path": "START_HERE.md",
+      "bytes": 2407,
+      "sha256": "7656f307b27ce071883726333eb01d41371aaddc7724d6c15dede8b2a13c22de"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MobileReconnectWait.java",
-      "bytes": 1008,
-      "sha256": "3608eaf68ab23397c6d0936bd4fd139f0bc70986784614a21f9e1e5c1c1b6f5f"
+      "path": "SUPPORT.md",
+      "bytes": 935,
+      "sha256": "cb0a812441803d928594f3b60f995d21bff8c13a2ad8f06499f68f0d33700837"
     },
     {
-      "path": "android/src/cn/niguang/launcher/MobileRequestState.java",
-      "bytes": 635,
-      "sha256": "a811237d70b3c01371b7639b8f35658bdf8a7f778ed89de8f0e1d1159edaee5b"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/MobileSecrets.java",
-      "bytes": 2046,
-      "sha256": "ed74a9b58f3056a85bf52c7b1450d8a08b88df4709c8d488fb020b8c48daf608"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/MobileSessionState.java",
-      "bytes": 676,
-      "sha256": "717883a57485e917f49cef7dfa8d1c8f2d202df90b26e080f7057fea3b9c5986"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/MobileTunnelOwnership.java",
-      "bytes": 391,
-      "sha256": "3cdf9767bc2568505879a2daa92109d00f4a6811d8ee532aa702af6e57e86999"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/MobileUi.java",
-      "bytes": 10698,
-      "sha256": "47c17ffebcf2f68c921a9a5e71a680a3f4304af83a20ef5593dd4bd036802b48"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/OpenSourceActivity.java",
-      "bytes": 1316,
-      "sha256": "a8d5e9ffd566f6395c99eab6adf933ad52141dd62776c9361a234c6842dc1b43"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/RelayTrust.java",
-      "bytes": 1869,
-      "sha256": "b1d7a156174443ad95aaf87fe4b7823e50ca9ff485492d967bb762944be0222b"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/RemoteControlClient.java",
-      "bytes": 6370,
-      "sha256": "9b8e3a3fc82cd75cf7b69618ef81db85faafe79b593e19f20be047750f94a0bb"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/RemoteControlSheet.java",
-      "bytes": 6248,
-      "sha256": "749979b7663edf8ffcf8362c119c7b16804effda9fbd4ce65269c6cdf3b41b48"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/RemoteVolumeView.java",
-      "bytes": 13706,
-      "sha256": "193264a72e1ae4b21954ae7b7b457c22be0e3a105625d93d58476beb8556437a"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/SessionControlsView.java",
-      "bytes": 4879,
-      "sha256": "efc2a749fa1c322512824f711c491b53f3a97f457dc830021b28862d86cce28a"
-    },
-    {
-      "path": "android/src/cn/niguang/launcher/SessionToggle.java",
-      "bytes": 1394,
-      "sha256": "0f4238c4817b3894219ddbbc5b00ae494704a4a1441f7008980646d3f845eebd"
+      "path": "THIRD-PARTY-NOTICES.md",
+      "bytes": 4365,
+      "sha256": "f5225eae310e442d80c8cc027c677c1b00985b24fca3ac08c52edfb5287de900"
     },
     {
       "path": "android-integrated/app/build.gradle",
@@ -288,14 +233,14 @@
       "sha256": "028cb49d070e4d2f6570373ee42a61dc5cfc3ef577eb36b71bf21712774ebe42"
     },
     {
-      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/StreamToolsOverlay.java",
-      "bytes": 21992,
-      "sha256": "f2ff262837655493dedb700db2dc11fb3c9ba99b7b06c396fa5676796d9f4edd"
-    },
-    {
       "path": "android-integrated/app/src/main/java/cn/niguang/launcher/StreamToolTile.java",
       "bytes": 3741,
       "sha256": "e7a2023f8b39859954942114ede91bc3a38659f4a652c87b74aaf8571e140015"
+    },
+    {
+      "path": "android-integrated/app/src/main/java/cn/niguang/launcher/StreamToolsOverlay.java",
+      "bytes": 21992,
+      "sha256": "f2ff262837655493dedb700db2dc11fb3c9ba99b7b06c396fa5676796d9f4edd"
     },
     {
       "path": "android-integrated/app/src/main/java/cn/niguang/launcher/TouchGestureEngine.java",
@@ -388,6 +333,121 @@
       "sha256": "8b33d95d7d4f7541b516c83fdd9130042f46edc105d751f3f35c51a4d69b2f58"
     },
     {
+      "path": "android/AndroidManifest.xml",
+      "bytes": 1045,
+      "sha256": "2a140bf3fdfa48e77926446f17ed419a8a2f172ea2484422cfb21c949138275a"
+    },
+    {
+      "path": "android/res/drawable-nodpi/niguang.png",
+      "bytes": 9768,
+      "sha256": "5cd31675f9f12e8bbd12787784ce04e9dff2e24e7e7030dc7d0c50b8013a501e"
+    },
+    {
+      "path": "android/res/xml/network_security_config.xml",
+      "bytes": 342,
+      "sha256": "8d292aa116a5bdd302157e1e2fd788246df4be88c3dfed4a0d3c6e6896eae637"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/DeploymentConfig.java",
+      "bytes": 2021,
+      "sha256": "d6e0d2234160c7a0448255776a5123311c46e6fa4a2f15b7d4b06ef5b1b11a34"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/LocalText.java",
+      "bytes": 8223,
+      "sha256": "795d659d8acf72911bc248816d968a44a646e89bdde20d0ccbbf2a6bed1fdb23"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MainActivity.java",
+      "bytes": 21413,
+      "sha256": "0ceaff01874cd5649df4180e1eacb828ff336fffe6d71e37a1b634618b0828b4"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileApi.java",
+      "bytes": 2591,
+      "sha256": "23bfca0b33aaa553184969174ab32aa8dae51fe9f490128ef535647269379c39"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileDeployment.java",
+      "bytes": 1261,
+      "sha256": "a941f6513de947234679d057f75cb9ae36ae7495377dfe3c9f53e22d5d2afbce"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileFeedback.java",
+      "bytes": 19739,
+      "sha256": "be01061c7f8d2ebf42e37c0a7cb265f655ef71163e5c946ff8ab27cb1988d459"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileMessages.java",
+      "bytes": 602,
+      "sha256": "e6c189f940ce9a5ab9c72e159828131e30ca480205a9db2144f2d1b9cba1900c"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileReconnectWait.java",
+      "bytes": 1008,
+      "sha256": "3608eaf68ab23397c6d0936bd4fd139f0bc70986784614a21f9e1e5c1c1b6f5f"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileRequestState.java",
+      "bytes": 635,
+      "sha256": "a811237d70b3c01371b7639b8f35658bdf8a7f778ed89de8f0e1d1159edaee5b"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileSecrets.java",
+      "bytes": 2046,
+      "sha256": "ed74a9b58f3056a85bf52c7b1450d8a08b88df4709c8d488fb020b8c48daf608"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileSessionState.java",
+      "bytes": 676,
+      "sha256": "717883a57485e917f49cef7dfa8d1c8f2d202df90b26e080f7057fea3b9c5986"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileTunnelOwnership.java",
+      "bytes": 391,
+      "sha256": "3cdf9767bc2568505879a2daa92109d00f4a6811d8ee532aa702af6e57e86999"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/MobileUi.java",
+      "bytes": 10698,
+      "sha256": "47c17ffebcf2f68c921a9a5e71a680a3f4304af83a20ef5593dd4bd036802b48"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/OpenSourceActivity.java",
+      "bytes": 1316,
+      "sha256": "a8d5e9ffd566f6395c99eab6adf933ad52141dd62776c9361a234c6842dc1b43"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RelayTrust.java",
+      "bytes": 1869,
+      "sha256": "b1d7a156174443ad95aaf87fe4b7823e50ca9ff485492d967bb762944be0222b"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RemoteControlClient.java",
+      "bytes": 6370,
+      "sha256": "9b8e3a3fc82cd75cf7b69618ef81db85faafe79b593e19f20be047750f94a0bb"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RemoteControlSheet.java",
+      "bytes": 6248,
+      "sha256": "749979b7663edf8ffcf8362c119c7b16804effda9fbd4ce65269c6cdf3b41b48"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/RemoteVolumeView.java",
+      "bytes": 13706,
+      "sha256": "193264a72e1ae4b21954ae7b7b457c22be0e3a105625d93d58476beb8556437a"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/SessionControlsView.java",
+      "bytes": 4879,
+      "sha256": "efc2a749fa1c322512824f711c491b53f3a97f457dc830021b28862d86cce28a"
+    },
+    {
+      "path": "android/src/cn/niguang/launcher/SessionToggle.java",
+      "bytes": 1394,
+      "sha256": "0f4238c4817b3894219ddbbc5b00ae494704a4a1441f7008980646d3f845eebd"
+    },
+    {
       "path": "assets/i18n/source-strings.json",
       "bytes": 19418,
       "sha256": "c9d7a2ec548413621d89a748bfcaea2a325cfc6e071ba61d055314d0cdac8ec3"
@@ -423,11 +483,6 @@
       "sha256": "24f3b7c07aabca2153ddc9e4098ea8923c6984cd4a1c4b31c9adff507ffa3b80"
     },
     {
-      "path": "CHANGELOG.md",
-      "bytes": 971,
-      "sha256": "f19abf9a4a6eb98e619ac7e8c60b66684004d79219c6c7e1fc918e7cb7f16804"
-    },
-    {
       "path": "config/agent-settings.example.json",
       "bytes": 297,
       "sha256": "f2c9ecbe02dcdbfe76de2ee9a39af641c1c1bb26ec0a7aebf8959d64ed9c80b1"
@@ -448,9 +503,9 @@
       "sha256": "6759f7261a469faf12f77d44b651a93839e14fe9b686600308787241ca8c1c94"
     },
     {
-      "path": "CONTRIBUTING.md",
-      "bytes": 958,
-      "sha256": "2e9d25b4785444fe9f49b079ecdd0c421451c78805aef8848971e0221110cc0f"
+      "path": "deployment/README.md",
+      "bytes": 992,
+      "sha256": "818cb2599556da577713e1d2c8176486d2a02e36858e6ee73d8324c670dce17b"
     },
     {
       "path": "deployment/build-android.ps1",
@@ -468,19 +523,14 @@
       "sha256": "a5c0ef6d0f8694ef17b6b4c7202c4887e64140162ed9f73a925b79f623087934"
     },
     {
-      "path": "deployment/README.md",
-      "bytes": 992,
-      "sha256": "818cb2599556da577713e1d2c8176486d2a02e36858e6ee73d8324c670dce17b"
-    },
-    {
       "path": "deployment/register-vdd.py",
       "bytes": 2893,
       "sha256": "1f254c35dfabc5091be4c371bc1ee7f410fec0c78a3e2c34da85bb196ec5b5e5"
     },
     {
       "path": "deployment/server-bootstrap.py",
-      "bytes": 5464,
-      "sha256": "1d7e4ab2ff5285d0d04bb32e4482ef857a0cbb603717ac574a31dfaf74cd51b6"
+      "bytes": 6108,
+      "sha256": "d0ce0fb38319221bbcf3fb32a531296df8aec0d3800c5d1b028c287f195481f6"
     },
     {
       "path": "deployment/systemd/niguang-mobile-vpn.service",
@@ -501,6 +551,61 @@
       "path": "docs/DEPENDENCIES.md",
       "bytes": 3232,
       "sha256": "141bf312020748c1f1bf49ad769e4c1a979fddf2211590687a0b2cbb7578c104"
+    },
+    {
+      "path": "docs/HEADER-FOOTER-RETRY-0819.md",
+      "bytes": 1607,
+      "sha256": "242e94940b6e530320e4b7caaeb96da431de47b0c50b56f3165ca204ecdaf53f"
+    },
+    {
+      "path": "docs/LICENSING.md",
+      "bytes": 2342,
+      "sha256": "b0f0f073c0b3f2c13fc31238cda878b28aa04fe9cc9be99dcf0216d63d8a5b71"
+    },
+    {
+      "path": "docs/LOCKED-REENTRY-0820.md",
+      "bytes": 2695,
+      "sha256": "2904a4f3fc316877003589ab6a9f9af3f51784536cf107af460247b5119c7044"
+    },
+    {
+      "path": "docs/PRIVACY-RELEASE-1.1.0.md",
+      "bytes": 3730,
+      "sha256": "f20554517e705a3233de03af2b746d42f439b2d4577a55ee78a344742778ba06"
+    },
+    {
+      "path": "docs/RELEASE-1.0.0.md",
+      "bytes": 1315,
+      "sha256": "b2868cb8dfad472a93625ded47e25845d697631b07395be73059e156b98a8a0d"
+    },
+    {
+      "path": "docs/RENDER-AND-EXIT-0818.md",
+      "bytes": 1729,
+      "sha256": "992c0c9a23d4f8d5a211b9e3859d0b35c67ce244d3828f8e89420a90023a7d74"
+    },
+    {
+      "path": "docs/REPOSITORY_MAP.md",
+      "bytes": 2072,
+      "sha256": "2816993e6a58fa469a22230768c53f7d3c90c834c8e3ca87308eda67006e71cb"
+    },
+    {
+      "path": "docs/SECURITY-REVIEW-1.0.0.md",
+      "bytes": 7611,
+      "sha256": "879295aed0f2529b9cc3fee132d6bb41a8662c584a505bc4cdebac4594acf353"
+    },
+    {
+      "path": "docs/SERVER-OPERATIONS.md",
+      "bytes": 2120,
+      "sha256": "9845ed206621c17a9de4e0aafe2ca2b115ddf88f5b9433f6b681066492f7e19a"
+    },
+    {
+      "path": "docs/SERVER.md",
+      "bytes": 1088,
+      "sha256": "bbb0e84e56fd734c00b7572ec052acac365d34a7c6ffa690b6af8da6846b7d04"
+    },
+    {
+      "path": "docs/UNIFIED-DESKTOP-AND-STATUS.md",
+      "bytes": 2900,
+      "sha256": "65df6804acbdf9e1a6b1b757bfd5b44e64cbd01721f78ef262d49620a86b4852"
     },
     {
       "path": "docs/en/AI_DEPLOYMENT.md",
@@ -563,24 +668,14 @@
       "sha256": "ce223ded1cf8f2e3ceaa0f919bfa4d171e7e0c74636ac6f1ca4f0458003b49e5"
     },
     {
-      "path": "docs/HEADER-FOOTER-RETRY-0819.md",
-      "bytes": 1607,
-      "sha256": "242e94940b6e530320e4b7caaeb96da431de47b0c50b56f3165ca204ecdaf53f"
-    },
-    {
       "path": "docs/history/upstream-native-before-0.8.5.json",
       "bytes": 225,
       "sha256": "07576c196b2b52b04639e7b98c1c633111134bc778ab67e7dd946726602685e4"
     },
     {
-      "path": "docs/LICENSING.md",
-      "bytes": 2342,
-      "sha256": "b0f0f073c0b3f2c13fc31238cda878b28aa04fe9cc9be99dcf0216d63d8a5b71"
-    },
-    {
-      "path": "docs/LOCKED-REENTRY-0820.md",
-      "bytes": 2695,
-      "sha256": "2904a4f3fc316877003589ab6a9f9af3f51784536cf107af460247b5119c7044"
+      "path": "docs/media/README.md",
+      "bytes": 1012,
+      "sha256": "4cf56b3fc28a51fe101f200d5a5182d8b19089d7521a36796d10248d5009f64d"
     },
     {
       "path": "docs/media/architecture.svg",
@@ -601,11 +696,6 @@
       "path": "docs/media/pairing.svg",
       "bytes": 2654,
       "sha256": "f19b1e6f315ad276cbbebb6c7614c9f002d38147736ec338d2103a230874d6d5"
-    },
-    {
-      "path": "docs/media/README.md",
-      "bytes": 1012,
-      "sha256": "4cf56b3fc28a51fe101f200d5a5182d8b19089d7521a36796d10248d5009f64d"
     },
     {
       "path": "docs/media/screen-modes.svg",
@@ -631,46 +721,6 @@
       "path": "docs/media/sidebar-tools.png",
       "bytes": 75984,
       "sha256": "f5098a6f1dae24202aa410d04e9c063a0fce119ac0d39346a73d1514e6805bb2"
-    },
-    {
-      "path": "docs/PRIVACY-RELEASE-1.1.0.md",
-      "bytes": 3730,
-      "sha256": "f20554517e705a3233de03af2b746d42f439b2d4577a55ee78a344742778ba06"
-    },
-    {
-      "path": "docs/RELEASE-1.0.0.md",
-      "bytes": 1315,
-      "sha256": "b2868cb8dfad472a93625ded47e25845d697631b07395be73059e156b98a8a0d"
-    },
-    {
-      "path": "docs/RENDER-AND-EXIT-0818.md",
-      "bytes": 1729,
-      "sha256": "992c0c9a23d4f8d5a211b9e3859d0b35c67ce244d3828f8e89420a90023a7d74"
-    },
-    {
-      "path": "docs/REPOSITORY_MAP.md",
-      "bytes": 2072,
-      "sha256": "2816993e6a58fa469a22230768c53f7d3c90c834c8e3ca87308eda67006e71cb"
-    },
-    {
-      "path": "docs/SECURITY-REVIEW-1.0.0.md",
-      "bytes": 7611,
-      "sha256": "879295aed0f2529b9cc3fee132d6bb41a8662c584a505bc4cdebac4594acf353"
-    },
-    {
-      "path": "docs/SERVER-OPERATIONS.md",
-      "bytes": 2120,
-      "sha256": "9845ed206621c17a9de4e0aafe2ca2b115ddf88f5b9433f6b681066492f7e19a"
-    },
-    {
-      "path": "docs/SERVER.md",
-      "bytes": 261,
-      "sha256": "416f9c6397aea2e15b54420e304beab23e3ea47510cac02d5a13ed46703ae5fb"
-    },
-    {
-      "path": "docs/UNIFIED-DESKTOP-AND-STATUS.md",
-      "bytes": 2900,
-      "sha256": "65df6804acbdf9e1a6b1b757bfd5b44e64cbd01721f78ef262d49620a86b4852"
     },
     {
       "path": "docs/zh-CN/ANDROID-RELEASE.md",
@@ -728,24 +778,9 @@
       "sha256": "47c2735e20fcd26ea1fad6f11ab64098d17bb383575be35692a10920c82cd627"
     },
     {
-      "path": "LICENSE",
-      "bytes": 35821,
-      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
-    },
-    {
-      "path": "MODIFICATIONS.md",
-      "bytes": 4514,
-      "sha256": "b150b684c4e259714937f1c8e32d3c15273b9c860e4c322478c19040f5f8320e"
-    },
-    {
       "path": "native/CMakeLists.txt",
       "bytes": 2106,
       "sha256": "267956659be6ff80cf46832f1ac36fa601389688ff63c17e2d8da4da9f45d4bc"
-    },
-    {
-      "path": "NOTICE",
-      "bytes": 699,
-      "sha256": "9bf897e1e541274ab6cb67ab9b9f94456ff08b5a1079f329d25d7d8a6b40536c"
     },
     {
       "path": "patches/moonlight-android-v12.1.patch",
@@ -761,21 +796,6 @@
       "path": "patches/moonlight-local-keyboard-1.1.0.patch",
       "bytes": 636,
       "sha256": "f4925705f29107f2918281259fea844964c3f472c83db4b586c27474453ca2a0"
-    },
-    {
-      "path": "PUBLISHING.md",
-      "bytes": 2847,
-      "sha256": "033ea5ada361814bfdddcbc0521e39c848daeab7807f5c0a7f572c5592a82309"
-    },
-    {
-      "path": "README.en.md",
-      "bytes": 5450,
-      "sha256": "1b82b26f164f3459b8e52ba6a58ba654ec49d68320c57fd7f379ecbf57ce7d30"
-    },
-    {
-      "path": "README.md",
-      "bytes": 6731,
-      "sha256": "3d3e65048a3766fd92e76772c4bed6b04bd5dbbaa44b23544a96b6f1e9b1ccc7"
     },
     {
       "path": "reports/android-build-inputs.json",
@@ -801,6 +821,11 @@
       "path": "reports/android-verification.json",
       "bytes": 870,
       "sha256": "0b185d3355cf84e8f703d8c9f67247a0173dd3fbbd6d46f8a5eb15b2e9a770ab"
+    },
+    {
+      "path": "reports/ci-preflight-1.1.0.json",
+      "bytes": 954,
+      "sha256": "ea774881caa8eb668cbf506c1da9efa70d322154d75d046bdd31dde4659634ef"
     },
     {
       "path": "reports/dependency-advisories.json",
@@ -864,8 +889,8 @@
     },
     {
       "path": "reports/release-1.1.0.json",
-      "bytes": 1258,
-      "sha256": "d4b335b6b49fa0bcd47e25d58e6f2e081b4f57d67b117af1d06509032dabc0de"
+      "bytes": 2373,
+      "sha256": "fabc9cdd3d54a0c8e05a42f940db4540d0d4557f6b9fa79ff3a2cffe800f2a05"
     },
     {
       "path": "reports/screenshots/pairing-en.png",
@@ -890,7 +915,7 @@
     {
       "path": "reports/source-verification.json",
       "bytes": 645,
-      "sha256": "cecc91865fd0c246b244f59ef38aa30b2bb1707a2462d2fec9fb843dbb0919bf"
+      "sha256": "616532ebf70b3b531c1f194fb0c4430ca421fdab96a627f8a051638fc48339aa"
     },
     {
       "path": "reports/ui-review/architecture.png",
@@ -1028,11 +1053,6 @@
       "sha256": "d31dfeab9476bd0fc42da6152f589fc39477f1ccd201993fb50f240250dc9624"
     },
     {
-      "path": "SECURITY.md",
-      "bytes": 1241,
-      "sha256": "6177a579d8dc48a4cdae69a8d6bc08cb8e20135e777998c41a47375b5ece5d8e"
-    },
-    {
       "path": "server/mobile_vpn.py",
       "bytes": 4363,
       "sha256": "3846fc3698ad1301025a3700f326ed1282caf297dae714d72e707ccd5c9138b6"
@@ -1058,14 +1078,14 @@
       "sha256": "9643e121d7d793855b072d06b521c7a1267612a04498ab22c8273d932962ef13"
     },
     {
-      "path": "src/AudioMixer.cs",
-      "bytes": 12135,
-      "sha256": "5a5ed10a0f59dc174382805994eee7f90fec88923018658b02f9af4bb7c4ef72"
-    },
-    {
       "path": "src/AudioMixer.Ui.cs",
       "bytes": 17894,
       "sha256": "55c3f46367c1ee7b927acf3306b3b5359a283378e0d37cf6cfb7df6a9829430a"
+    },
+    {
+      "path": "src/AudioMixer.cs",
+      "bytes": 12135,
+      "sha256": "5a5ed10a0f59dc174382805994eee7f90fec88923018658b02f9af4bb7c4ef72"
     },
     {
       "path": "src/AudioRoute.cs",
@@ -1108,11 +1128,6 @@
       "sha256": "290e920a8c8beab3f567f2540602477e2f91b2dbe632e3c9d894945efaaf2f56"
     },
     {
-      "path": "src/Launcher.cs",
-      "bytes": 11242,
-      "sha256": "91a2b394a23f51a89393d0d6b5b70c126c5f136c525f44d52a54e92fdc2db4dc"
-    },
-    {
       "path": "src/Launcher.Display.Ui.cs",
       "bytes": 7177,
       "sha256": "7ad5332b9e58ab4ad5e60155f1ac80963f6368bd9dbb2e55cea7df4f87ed220f"
@@ -1131,6 +1146,11 @@
       "path": "src/Launcher.Ui.cs",
       "bytes": 26779,
       "sha256": "574b3eb30007e368ceb1bf607192e4a7163ac8ebde5539f4069cfca9f12df3e0"
+    },
+    {
+      "path": "src/Launcher.cs",
+      "bytes": 11242,
+      "sha256": "91a2b394a23f51a89393d0d6b5b70c126c5f136c525f44d52a54e92fdc2db4dc"
     },
     {
       "path": "src/Localization.cs",
@@ -1186,16 +1206,6 @@
       "path": "src/Windows.cs",
       "bytes": 59249,
       "sha256": "3e248b508099bbc054bc15529e02432e327e3391a93dbbfd42f9fe15c0e5a7fe"
-    },
-    {
-      "path": "START_HERE.md",
-      "bytes": 2407,
-      "sha256": "7656f307b27ce071883726333eb01d41371aaddc7724d6c15dede8b2a13c22de"
-    },
-    {
-      "path": "SUPPORT.md",
-      "bytes": 935,
-      "sha256": "cb0a812441803d928594f3b60f995d21bff8c13a2ad8f06499f68f0d33700837"
     },
     {
       "path": "tests/AdaptiveDisplayTests.cs",
@@ -1363,16 +1373,6 @@
       "sha256": "e66d3cb2207e149a93ee7593ab141c85da46e5c8f0e821294adae7082b475a87"
     },
     {
-      "path": "tests/native/CMakeLists.txt",
-      "bytes": 1040,
-      "sha256": "9fd860913c1622c4c914ca7027b20ff5d452033197627613d328a31383cdba3d"
-    },
-    {
-      "path": "tests/native/crypto_audio_tests.c",
-      "bytes": 3402,
-      "sha256": "c99001739c7fc2e96ff517c324402deec871bdf6e69baf19dda0db67446f1010"
-    },
-    {
       "path": "tests/PagedCatalogReadOnlyProbe.cs",
       "bytes": 1240,
       "sha256": "e8bff25a501833a8daac3fbb38bad9e38c4acb9567b6a9a466f23d1b591925ff"
@@ -1416,41 +1416,6 @@
       "path": "tests/SunshinePairingTests.cs",
       "bytes": 3244,
       "sha256": "1938854ab400a134f0d9ed1169df4e4cdf5fe315cfab8d1e83e28df4d5b9924e"
-    },
-    {
-      "path": "tests/test_deployment.py",
-      "bytes": 2061,
-      "sha256": "ce37fdd18ddca6c1df8b2b84f7909db25cefec6648608c7f1d7dc0dc8aa823ff"
-    },
-    {
-      "path": "tests/test_documentation.py",
-      "bytes": 1135,
-      "sha256": "e0c20fddcb5087ae0560673364f51f7fb7c6d60fef5aa08cc42fe93de140e87b"
-    },
-    {
-      "path": "tests/test_mobile_vpn.py",
-      "bytes": 3601,
-      "sha256": "d791ddeea2286c8f35e6599852b31dcd48d8e6f963e5d1a89933433a1745b99b"
-    },
-    {
-      "path": "tests/test_network_security.py",
-      "bytes": 5547,
-      "sha256": "a280a155170b8673d803bc82087e8675ce0f78d4fd27983820b42bc122acc10d"
-    },
-    {
-      "path": "tests/test_relay.py",
-      "bytes": 10471,
-      "sha256": "a21f490f86627294c56dc2314f5f7deeec863162dd847799c1653261f3b0ad43"
-    },
-    {
-      "path": "tests/test_release_scanner.py",
-      "bytes": 2530,
-      "sha256": "eb205d3b14310ed664ab3a81a2e6b2dc88b7b378bea2642a993b4b5b0641c993"
-    },
-    {
-      "path": "tests/test_release_template.py",
-      "bytes": 1716,
-      "sha256": "6013543323cd95e1456fae7c3382046c5d518d45af63f547919dfec294ca76b5"
     },
     {
       "path": "tests/TestProcessCleanupTests.cs",
@@ -1513,6 +1478,51 @@
       "sha256": "52247b9cacd44edb60de8e4be38ff212bd8d0185fd05b5894628912ad62d7c39"
     },
     {
+      "path": "tests/native/CMakeLists.txt",
+      "bytes": 1040,
+      "sha256": "9fd860913c1622c4c914ca7027b20ff5d452033197627613d328a31383cdba3d"
+    },
+    {
+      "path": "tests/native/crypto_audio_tests.c",
+      "bytes": 3402,
+      "sha256": "c99001739c7fc2e96ff517c324402deec871bdf6e69baf19dda0db67446f1010"
+    },
+    {
+      "path": "tests/test_deployment.py",
+      "bytes": 5114,
+      "sha256": "a162d7eb29548f8395fa199494e413729de3a2cfd5e99eb6c5431a94b31219a4"
+    },
+    {
+      "path": "tests/test_documentation.py",
+      "bytes": 1135,
+      "sha256": "e0c20fddcb5087ae0560673364f51f7fb7c6d60fef5aa08cc42fe93de140e87b"
+    },
+    {
+      "path": "tests/test_mobile_vpn.py",
+      "bytes": 3601,
+      "sha256": "d791ddeea2286c8f35e6599852b31dcd48d8e6f963e5d1a89933433a1745b99b"
+    },
+    {
+      "path": "tests/test_network_security.py",
+      "bytes": 5547,
+      "sha256": "a280a155170b8673d803bc82087e8675ce0f78d4fd27983820b42bc122acc10d"
+    },
+    {
+      "path": "tests/test_relay.py",
+      "bytes": 10471,
+      "sha256": "a21f490f86627294c56dc2314f5f7deeec863162dd847799c1653261f3b0ad43"
+    },
+    {
+      "path": "tests/test_release_scanner.py",
+      "bytes": 2530,
+      "sha256": "eb205d3b14310ed664ab3a81a2e6b2dc88b7b378bea2642a993b4b5b0641c993"
+    },
+    {
+      "path": "tests/test_release_template.py",
+      "bytes": 1716,
+      "sha256": "6013543323cd95e1456fae7c3382046c5d518d45af63f547919dfec294ca76b5"
+    },
+    {
       "path": "third-party/android-sbom.cdx.json",
       "bytes": 25625,
       "sha256": "5335fdc3ba7c7c6f39af2046a17e399fae1cc33d19b76d182208cc68b54cf957"
@@ -1526,6 +1536,11 @@
       "path": "third-party/components.json",
       "bytes": 4213,
       "sha256": "32929b7a344889d18a07d190e73185a1712a9c46037a7454d063b90fb8f9907b"
+    },
+    {
+      "path": "third-party/corresponding-source/README.md",
+      "bytes": 1397,
+      "sha256": "8115f63c5e6c77e03333a26e3dd7029e983a15eb8895fa45e8d5e2073a4edb6f"
     },
     {
       "path": "third-party/corresponding-source/go-modules/github.com_google_btree@v1.1.2.zip",
@@ -1581,6 +1596,11 @@
       "path": "third-party/corresponding-source/go1.24.3.src.tar.gz",
       "bytes": 30789282,
       "sha256": "229c08b600b1446798109fae1f569228102c8473caba8104b6418cb5bc032878"
+    },
+    {
+      "path": "third-party/corresponding-source/maven/ShieldControllerExtensions-1.0.1-source.tar.gz",
+      "bytes": 107211,
+      "sha256": "381b72c253710d315c250634c05ae88ff7093d24b0d5e83e42554e9f1552d883"
     },
     {
       "path": "third-party/corresponding-source/maven/annotation-jvm-1.9.1-sources.jar",
@@ -1773,11 +1793,6 @@
       "sha256": "61b4d7c515a0894ffad925fd7052620c1425a86433fd35113b5fab0de890a57f"
     },
     {
-      "path": "third-party/corresponding-source/maven/ShieldControllerExtensions-1.0.1-source.tar.gz",
-      "bytes": 107211,
-      "sha256": "381b72c253710d315c250634c05ae88ff7093d24b0d5e83e42554e9f1552d883"
-    },
-    {
       "path": "third-party/corresponding-source/maven/slf4j-api-1.7.25-sources.jar",
       "bytes": 55539,
       "sha256": "c4bc93180a4f0aceec3b057a2514abe04a79f06c174bbed910a2afb227b79366"
@@ -1796,11 +1811,6 @@
       "path": "third-party/corresponding-source/opus-1.6.1.tar.gz",
       "bytes": 10472813,
       "sha256": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1"
-    },
-    {
-      "path": "third-party/corresponding-source/README.md",
-      "bytes": 1397,
-      "sha256": "8115f63c5e6c77e03333a26e3dd7029e983a15eb8895fa45e8d5e2073a4edb6f"
     },
     {
       "path": "third-party/corresponding-source/wireguard-android-09b75c2-source.tar.gz",
@@ -1828,117 +1838,17 @@
       "sha256": "911e761e2dff58ca921b7315cb171362a9b444b5032f219497b873dded048a90"
     },
     {
-      "path": "third-party/licenses/android/annotation-jvm/artifact/META-INF/androidx/annotation/annotation/LICENSE.txt",
-      "bytes": 10175,
-      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+      "path": "third-party/licenses/android-release/ShieldControllerExtensions/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
-      "path": "third-party/licenses/android/annotation-jvm/source/META-INF/androidx/annotation/annotation/LICENSE.txt",
-      "bytes": 10175,
-      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+      "path": "third-party/licenses/android-release/ShieldControllerExtensions/distributed-artifact-notices/LICENSE",
+      "bytes": 1071,
+      "sha256": "3ba5ba6226b8d435ddf8f45b8c1375d9671bd62aefb9a79acf6ab44cb82bf49b"
     },
     {
-      "path": "third-party/licenses/android/bcpkix-jdk18on/artifact/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android/bcpkix-jdk18on/source/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk15on/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
-      "bytes": 2729,
-      "sha256": "f394b60bdd70d20e9620a53ab2cf59451eb67a98048766016515dd843e304d22"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk15on/artifact/org/bouncycastle/LICENSE.class",
-      "bytes": 2001,
-      "sha256": "f7834cf377f698bed6dcfc8913192cc37314526701922473bc8c886e2c4cc883"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk15on/source/org/bouncycastle/asn1/x509/NoticeReference.java",
-      "bytes": 4442,
-      "sha256": "c4449731cf232e2dcca0fc566eb7003893171ba167ea19c715bcdaa957c9cb3f"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk15on/source/org/bouncycastle/LICENSE.java",
-      "bytes": 3236,
-      "sha256": "098d480cb73096b4e78fe352acedc4b27b9ec98a54273a76ea9327da5860b486"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk18on/artifact/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk18on/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
-      "bytes": 3002,
-      "sha256": "335cb0b403617764e30b008e59e45b646115a23088608886eeb6b696bbaea410"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk18on/artifact/org/bouncycastle/LICENSE.class",
-      "bytes": 2001,
-      "sha256": "f9e6b01128a66b9887432db0397034793bcb1667770990c27fd4fd04ffc0c12a"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk18on/source/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk18on/source/org/bouncycastle/asn1/x509/NoticeReference.java",
-      "bytes": 4352,
-      "sha256": "9bee6bea78ca0f96ff4b2c7ca16db170d8adcfc9bcc84103307b9ad7df0a329f"
-    },
-    {
-      "path": "third-party/licenses/android/bcprov-jdk18on/source/org/bouncycastle/LICENSE.java",
-      "bytes": 3270,
-      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
-    },
-    {
-      "path": "third-party/licenses/android/bcutil-jdk18on/artifact/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android/bcutil-jdk18on/source/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android/collection-jvm/artifact/META-INF/androidx/collection/collection/LICENSE.txt",
-      "bytes": 10175,
-      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
-    },
-    {
-      "path": "third-party/licenses/android/collection-jvm/source/META-INF/androidx/collection/collection/LICENSE.txt",
-      "bytes": 10175,
-      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
-    },
-    {
-      "path": "third-party/licenses/android/jcodec/artifact/org/jcodec/codecs/mpeg12/bitstream/CopyrightExtension.class",
-      "bytes": 1604,
-      "sha256": "8d19b6bf7da72e0de2d7e3ea149d30ff3ccdabb1c6f178a21747bae7bed11fb5"
-    },
-    {
-      "path": "third-party/licenses/android/jcodec/source/org/jcodec/codecs/mpeg12/bitstream/CopyrightExtension.java",
-      "bytes": 1775,
-      "sha256": "9aae5a7294751baadfe2dca0b578a0dd4647b302128e1c612c8d33d11e5e1c11"
-    },
-    {
-      "path": "third-party/licenses/android/okhttp/artifact/okhttp3/internal/publicsuffix/NOTICE",
-      "bytes": 218,
-      "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
-    },
-    {
-      "path": "third-party/licenses/android/okhttp/source/okhttp3/internal/publicsuffix/NOTICE",
-      "bytes": 218,
-      "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
-    },
-    {
-      "path": "third-party/licenses/android/ShieldControllerExtensions/LICENSE",
+      "path": "third-party/licenses/android-release/ShieldControllerExtensions/upstream/ShieldControllerExtensions-1.0.1/LICENSE",
       "bytes": 1071,
       "sha256": "3ba5ba6226b8d435ddf8f45b8c1375d9671bd62aefb9a79acf6ab44cb82bf49b"
     },
@@ -1946,6 +1856,16 @@
       "path": "third-party/licenses/android-release/android-cpufeatures/NOTICE",
       "bytes": 577,
       "sha256": "c870d52f42a8f93023b99a85fe68d02637d6b04e5f35bbcd7f98759adb4e4d49"
+    },
+    {
+      "path": "third-party/licenses/android-release/annotation-jvm/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party/licenses/android-release/annotation-jvm/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 8772,
+      "sha256": "f2636c5b0b12aba145578965002a0ec9b41938996912ed875ec321dfd56fae7a"
     },
     {
       "path": "third-party/licenses/android-release/annotation-jvm/distributed-artifact-notices/artifact/META-INF/androidx/annotation/annotation/LICENSE.txt",
@@ -1958,19 +1878,9 @@
       "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
     },
     {
-      "path": "third-party/licenses/android-release/annotation-jvm/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
       "path": "third-party/licenses/android-release/annotation-jvm/upstream/META-INF/androidx/annotation/annotation/LICENSE.txt",
       "bytes": 10175,
       "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
-    },
-    {
-      "path": "third-party/licenses/android-release/annotation-jvm/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 8772,
-      "sha256": "f2636c5b0b12aba145578965002a0ec9b41938996912ed875ec321dfd56fae7a"
     },
     {
       "path": "third-party/licenses/android-release/annotations/LICENSE-APACHE-2.0.txt",
@@ -1988,6 +1898,11 @@
       "sha256": "537e0e2946266c2b5049c12b1934543c301e6b45f283dce17ad64aad4ae2ccfc"
     },
     {
+      "path": "third-party/licenses/android-release/bcpkix-jdk18on/UPSTREAM-LICENSE.html",
+      "bytes": 1259,
+      "sha256": "afaf5bd0b0d869dc86b71711e1b775b204948634c9710a35a9a70d1613a2ab14"
+    },
+    {
       "path": "third-party/licenses/android-release/bcpkix-jdk18on/distributed-artifact-notices/artifact/META-INF/LICENSE.md",
       "bytes": 1171,
       "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
@@ -2003,41 +1918,6 @@
       "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
     },
     {
-      "path": "third-party/licenses/android-release/bcpkix-jdk18on/UPSTREAM-LICENSE.html",
-      "bytes": 1259,
-      "sha256": "afaf5bd0b0d869dc86b71711e1b775b204948634c9710a35a9a70d1613a2ab14"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
-      "bytes": 2729,
-      "sha256": "f394b60bdd70d20e9620a53ab2cf59451eb67a98048766016515dd843e304d22"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/artifact/org/bouncycastle/LICENSE.class",
-      "bytes": 2001,
-      "sha256": "f7834cf377f698bed6dcfc8913192cc37314526701922473bc8c886e2c4cc883"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/source/org/bouncycastle/asn1/x509/NoticeReference.java",
-      "bytes": 4442,
-      "sha256": "c4449731cf232e2dcca0fc566eb7003893171ba167ea19c715bcdaa957c9cb3f"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/source/org/bouncycastle/LICENSE.java",
-      "bytes": 3236,
-      "sha256": "098d480cb73096b4e78fe352acedc4b27b9ec98a54273a76ea9327da5860b486"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk15on/upstream/org/bouncycastle/asn1/x509/NoticeReference.java",
-      "bytes": 4442,
-      "sha256": "c4449731cf232e2dcca0fc566eb7003893171ba167ea19c715bcdaa957c9cb3f"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk15on/upstream/org/bouncycastle/LICENSE.java",
-      "bytes": 3236,
-      "sha256": "098d480cb73096b4e78fe352acedc4b27b9ec98a54273a76ea9327da5860b486"
-    },
-    {
       "path": "third-party/licenses/android-release/bcprov-jdk15on/UPSTREAM-COPYRIGHT-HEADERS.txt",
       "bytes": 1387,
       "sha256": "72370356c881bc685996acf36fcf700623b89cacdb8e058ee14ddc3709370fc2"
@@ -2048,49 +1928,34 @@
       "sha256": "537e0e2946266c2b5049c12b1934543c301e6b45f283dce17ad64aad4ae2ccfc"
     },
     {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/artifact/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
-      "bytes": 3002,
-      "sha256": "335cb0b403617764e30b008e59e45b646115a23088608886eeb6b696bbaea410"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/artifact/org/bouncycastle/LICENSE.class",
+      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/artifact/org/bouncycastle/LICENSE.class",
       "bytes": 2001,
-      "sha256": "f9e6b01128a66b9887432db0397034793bcb1667770990c27fd4fd04ffc0c12a"
+      "sha256": "f7834cf377f698bed6dcfc8913192cc37314526701922473bc8c886e2c4cc883"
     },
     {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/source/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
+      "bytes": 2729,
+      "sha256": "f394b60bdd70d20e9620a53ab2cf59451eb67a98048766016515dd843e304d22"
     },
     {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/source/org/bouncycastle/asn1/x509/NoticeReference.java",
-      "bytes": 4352,
-      "sha256": "9bee6bea78ca0f96ff4b2c7ca16db170d8adcfc9bcc84103307b9ad7df0a329f"
+      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/source/org/bouncycastle/LICENSE.java",
+      "bytes": 3236,
+      "sha256": "098d480cb73096b4e78fe352acedc4b27b9ec98a54273a76ea9327da5860b486"
     },
     {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/source/org/bouncycastle/LICENSE.java",
-      "bytes": 3270,
-      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
+      "path": "third-party/licenses/android-release/bcprov-jdk15on/distributed-artifact-notices/source/org/bouncycastle/asn1/x509/NoticeReference.java",
+      "bytes": 4442,
+      "sha256": "c4449731cf232e2dcca0fc566eb7003893171ba167ea19c715bcdaa957c9cb3f"
     },
     {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/upstream/META-INF/LICENSE.md",
-      "bytes": 1171,
-      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+      "path": "third-party/licenses/android-release/bcprov-jdk15on/upstream/org/bouncycastle/LICENSE.java",
+      "bytes": 3236,
+      "sha256": "098d480cb73096b4e78fe352acedc4b27b9ec98a54273a76ea9327da5860b486"
     },
     {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/upstream/org/bouncycastle/asn1/x509/NoticeReference.java",
-      "bytes": 4352,
-      "sha256": "9bee6bea78ca0f96ff4b2c7ca16db170d8adcfc9bcc84103307b9ad7df0a329f"
-    },
-    {
-      "path": "third-party/licenses/android-release/bcprov-jdk18on/upstream/org/bouncycastle/LICENSE.java",
-      "bytes": 3270,
-      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
+      "path": "third-party/licenses/android-release/bcprov-jdk15on/upstream/org/bouncycastle/asn1/x509/NoticeReference.java",
+      "bytes": 4442,
+      "sha256": "c4449731cf232e2dcca0fc566eb7003893171ba167ea19c715bcdaa957c9cb3f"
     },
     {
       "path": "third-party/licenses/android-release/bcprov-jdk18on/UPSTREAM-COPYRIGHT-HEADERS.txt",
@@ -2103,9 +1968,59 @@
       "sha256": "afaf5bd0b0d869dc86b71711e1b775b204948634c9710a35a9a70d1613a2ab14"
     },
     {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/artifact/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/artifact/org/bouncycastle/LICENSE.class",
+      "bytes": 2001,
+      "sha256": "f9e6b01128a66b9887432db0397034793bcb1667770990c27fd4fd04ffc0c12a"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
+      "bytes": 3002,
+      "sha256": "335cb0b403617764e30b008e59e45b646115a23088608886eeb6b696bbaea410"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/source/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/source/org/bouncycastle/LICENSE.java",
+      "bytes": 3270,
+      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/distributed-artifact-notices/source/org/bouncycastle/asn1/x509/NoticeReference.java",
+      "bytes": 4352,
+      "sha256": "9bee6bea78ca0f96ff4b2c7ca16db170d8adcfc9bcc84103307b9ad7df0a329f"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/upstream/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/upstream/org/bouncycastle/LICENSE.java",
+      "bytes": 3270,
+      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcprov-jdk18on/upstream/org/bouncycastle/asn1/x509/NoticeReference.java",
+      "bytes": 4352,
+      "sha256": "9bee6bea78ca0f96ff4b2c7ca16db170d8adcfc9bcc84103307b9ad7df0a329f"
+    },
+    {
       "path": "third-party/licenses/android-release/bcutil-jdk15on/UPSTREAM-LICENSE.html",
       "bytes": 1175,
       "sha256": "537e0e2946266c2b5049c12b1934543c301e6b45f283dce17ad64aad4ae2ccfc"
+    },
+    {
+      "path": "third-party/licenses/android-release/bcutil-jdk18on/UPSTREAM-LICENSE.html",
+      "bytes": 1259,
+      "sha256": "afaf5bd0b0d869dc86b71711e1b775b204948634c9710a35a9a70d1613a2ab14"
     },
     {
       "path": "third-party/licenses/android-release/bcutil-jdk18on/distributed-artifact-notices/artifact/META-INF/LICENSE.md",
@@ -2123,9 +2038,14 @@
       "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
     },
     {
-      "path": "third-party/licenses/android-release/bcutil-jdk18on/UPSTREAM-LICENSE.html",
-      "bytes": 1259,
-      "sha256": "afaf5bd0b0d869dc86b71711e1b775b204948634c9710a35a9a70d1613a2ab14"
+      "path": "third-party/licenses/android-release/collection-jvm/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party/licenses/android-release/collection-jvm/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 4728,
+      "sha256": "7b128608af2baee30521dd98ac20b217240776552ad35722c5088545a11bb1b4"
     },
     {
       "path": "third-party/licenses/android-release/collection-jvm/distributed-artifact-notices/artifact/META-INF/androidx/collection/collection/LICENSE.txt",
@@ -2138,19 +2058,9 @@
       "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
     },
     {
-      "path": "third-party/licenses/android-release/collection-jvm/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
       "path": "third-party/licenses/android-release/collection-jvm/upstream/META-INF/androidx/collection/collection/LICENSE.txt",
       "bytes": 10175,
       "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
-    },
-    {
-      "path": "third-party/licenses/android-release/collection-jvm/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 4728,
-      "sha256": "7b128608af2baee30521dd98ac20b217240776552ad35722c5088545a11bb1b4"
     },
     {
       "path": "third-party/licenses/android-release/enet/LICENSE.txt",
@@ -2223,17 +2133,12 @@
       "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
     },
     {
-      "path": "third-party/licenses/android-release/go-golang.zx2c4.com_wintun/upstream/golang.zx2c4.com/wintun@v0.0.0-20230126152724-0fa3db229ce2/LICENSE",
-      "bytes": 1023,
-      "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
-    },
-    {
       "path": "third-party/licenses/android-release/go-golang.zx2c4.com_wintun/UPSTREAM-COPYRIGHT-HEADERS.txt",
       "bytes": 175,
       "sha256": "a886d3b77cb187901382ff9d3b10ea81b7d947f047fcd9c3d9b8a1175167411c"
     },
     {
-      "path": "third-party/licenses/android-release/go-golang.zx2c4.com_wireguard/upstream/golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb/LICENSE",
+      "path": "third-party/licenses/android-release/go-golang.zx2c4.com_wintun/upstream/golang.zx2c4.com/wintun@v0.0.0-20230126152724-0fa3db229ce2/LICENSE",
       "bytes": 1023,
       "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
     },
@@ -2241,6 +2146,11 @@
       "path": "third-party/licenses/android-release/go-golang.zx2c4.com_wireguard/UPSTREAM-COPYRIGHT-HEADERS.txt",
       "bytes": 1103,
       "sha256": "d2527410dc8e6b4e771358bba7616d05d1ccfc38edc7bf98d804023f828c948c"
+    },
+    {
+      "path": "third-party/licenses/android-release/go-golang.zx2c4.com_wireguard/upstream/golang.zx2c4.com/wireguard@v0.0.0-20250521234502-f333402bd9cb/LICENSE",
+      "bytes": 1023,
+      "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
     },
     {
       "path": "third-party/licenses/android-release/go-gvisor.dev_gvisor/upstream/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c/AUTHORS",
@@ -2251,6 +2161,11 @@
       "path": "third-party/licenses/android-release/go-gvisor.dev_gvisor/upstream/gvisor.dev/gvisor@v0.0.0-20250503011706-39ed1f5ac29c/LICENSE",
       "bytes": 12519,
       "sha256": "5af94223052169198cfa2195455b7d87209d9aa0fff4705822f328b4b272facb"
+    },
+    {
+      "path": "third-party/licenses/android-release/go-runtime-source/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 11456,
+      "sha256": "8bfe361b6a729971aae3da9699fe0b6139dab2f1f1ed703d039c52b0680994dd"
     },
     {
       "path": "third-party/licenses/android-release/go-runtime-source/upstream/go/LICENSE",
@@ -2428,9 +2343,9 @@
       "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
     },
     {
-      "path": "third-party/licenses/android-release/go-runtime-source/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 11456,
-      "sha256": "8bfe361b6a729971aae3da9699fe0b6139dab2f1f1ed703d039c52b0680994dd"
+      "path": "third-party/licenses/android-release/jcodec/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 805,
+      "sha256": "ba1451b4225d9808c157f34672e9537880706c821cfc4ee40e28e768b2e92695"
     },
     {
       "path": "third-party/licenses/android-release/jcodec/distributed-artifact-notices/artifact/org/jcodec/codecs/mpeg12/bitstream/CopyrightExtension.class",
@@ -2448,11 +2363,6 @@
       "sha256": "9aae5a7294751baadfe2dca0b578a0dd4647b302128e1c612c8d33d11e5e1c11"
     },
     {
-      "path": "third-party/licenses/android-release/jcodec/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 805,
-      "sha256": "ba1451b4225d9808c157f34672e9537880706c821cfc4ee40e28e768b2e92695"
-    },
-    {
       "path": "third-party/licenses/android-release/jmdns/LICENSE-APACHE-2.0.txt",
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
@@ -2468,9 +2378,24 @@
       "sha256": "43ee94e33a43374b7a9a5a63ed690578b37090ba2d1614487d0c0c445ad23187"
     },
     {
+      "path": "third-party/licenses/android-release/kotlin-stdlib-jdk7/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party/licenses/android-release/kotlin-stdlib-jdk8/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
       "path": "third-party/licenses/android-release/kotlin-stdlib/LICENSE-APACHE-2.0.txt",
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party/licenses/android-release/kotlin-stdlib/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 3862,
+      "sha256": "96409ca4b1e328401dc74a009b5094416284aa36ce51da6fd45f2f283740a756"
     },
     {
       "path": "third-party/licenses/android-release/kotlin-stdlib/project-license/LICENSE.txt",
@@ -2483,24 +2408,9 @@
       "sha256": "ea7099352103ade6a6918bc7efb00f8bcd43db0e76b2da2e83237c0bc0ff1b19"
     },
     {
-      "path": "third-party/licenses/android-release/kotlin-stdlib/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 3862,
-      "sha256": "96409ca4b1e328401dc74a009b5094416284aa36ce51da6fd45f2f283740a756"
-    },
-    {
-      "path": "third-party/licenses/android-release/kotlin-stdlib-jdk7/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
-      "path": "third-party/licenses/android-release/kotlin-stdlib-jdk8/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
-      "path": "third-party/licenses/android-release/mbedtls/upstream/mbedtls-3.6.8/framework/LICENSE",
-      "bytes": 29861,
-      "sha256": "11402351e38392230bb8934ba1095c0c0049a296c0f8821f76e4672dff54b490"
+      "path": "third-party/licenses/android-release/mbedtls/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 47945,
+      "sha256": "1c4807cd625c39a17c1e0f40dbd47496d1ac17df559ed9ca631460e66eb81af9"
     },
     {
       "path": "third-party/licenses/android-release/mbedtls/upstream/mbedtls-3.6.8/LICENSE",
@@ -2508,9 +2418,9 @@
       "sha256": "9b405ef4c89342f5eae1dd828882f931747f71001cfba7d114801039b52ad09b"
     },
     {
-      "path": "third-party/licenses/android-release/mbedtls/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 47945,
-      "sha256": "1c4807cd625c39a17c1e0f40dbd47496d1ac17df559ed9ca631460e66eb81af9"
+      "path": "third-party/licenses/android-release/mbedtls/upstream/mbedtls-3.6.8/framework/LICENSE",
+      "bytes": 29861,
+      "sha256": "11402351e38392230bb8934ba1095c0c0049a296c0f8821f76e4672dff54b490"
     },
     {
       "path": "third-party/licenses/android-release/moonlight-android/LICENSE.txt",
@@ -2543,6 +2453,16 @@
       "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
     },
     {
+      "path": "third-party/licenses/android-release/okhttp/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party/licenses/android-release/okhttp/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 10050,
+      "sha256": "29d99b6d732eb7539fe6b616ce62b52b13821379a5cb321018b57366140fd096"
+    },
+    {
       "path": "third-party/licenses/android-release/okhttp/distributed-artifact-notices/artifact/okhttp3/internal/publicsuffix/NOTICE",
       "bytes": 218,
       "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
@@ -2553,29 +2473,9 @@
       "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
     },
     {
-      "path": "third-party/licenses/android-release/okhttp/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
       "path": "third-party/licenses/android-release/okhttp/upstream/okhttp3/internal/publicsuffix/NOTICE",
       "bytes": 218,
       "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
-    },
-    {
-      "path": "third-party/licenses/android-release/okhttp/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 10050,
-      "sha256": "29d99b6d732eb7539fe6b616ce62b52b13821379a5cb321018b57366140fd096"
-    },
-    {
-      "path": "third-party/licenses/android-release/okio/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
-      "path": "third-party/licenses/android-release/okio/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 5255,
-      "sha256": "8575d6564b17e472dc567d228d2b281205b85d92b350a5e34eafcb5edb344ea6"
     },
     {
       "path": "third-party/licenses/android-release/okio-jvm/LICENSE-APACHE-2.0.txt",
@@ -2588,6 +2488,21 @@
       "sha256": "ba180a1ee75d8e66311cb9ad5c2e2b6436a3090647e124740a70f35793fba524"
     },
     {
+      "path": "third-party/licenses/android-release/okio/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "third-party/licenses/android-release/okio/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 5255,
+      "sha256": "8575d6564b17e472dc567d228d2b281205b85d92b350a5e34eafcb5edb344ea6"
+    },
+    {
+      "path": "third-party/licenses/android-release/opus/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 44295,
+      "sha256": "43c6e2371831c905a6360b6c96f122623cc16243dbc1afe48309065a5090adb5"
+    },
+    {
       "path": "third-party/licenses/android-release/opus/upstream/opus-1.6.1/AUTHORS",
       "bytes": 239,
       "sha256": "f9fd849e652219ce98e008303370b352d37663d0ffb27b8dc514ad93c9c7438b"
@@ -2596,26 +2511,6 @@
       "path": "third-party/licenses/android-release/opus/upstream/opus-1.6.1/COPYING",
       "bytes": 1945,
       "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551"
-    },
-    {
-      "path": "third-party/licenses/android-release/opus/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 44295,
-      "sha256": "43c6e2371831c905a6360b6c96f122623cc16243dbc1afe48309065a5090adb5"
-    },
-    {
-      "path": "third-party/licenses/android-release/ShieldControllerExtensions/distributed-artifact-notices/LICENSE",
-      "bytes": 1071,
-      "sha256": "3ba5ba6226b8d435ddf8f45b8c1375d9671bd62aefb9a79acf6ab44cb82bf49b"
-    },
-    {
-      "path": "third-party/licenses/android-release/ShieldControllerExtensions/LICENSE-APACHE-2.0.txt",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
-    {
-      "path": "third-party/licenses/android-release/ShieldControllerExtensions/upstream/ShieldControllerExtensions-1.0.1/LICENSE",
-      "bytes": 1071,
-      "sha256": "3ba5ba6226b8d435ddf8f45b8c1375d9671bd62aefb9a79acf6ab44cb82bf49b"
     },
     {
       "path": "third-party/licenses/android-release/slf4j-api/LICENSE.txt",
@@ -2633,14 +2528,19 @@
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
+      "path": "third-party/licenses/android-release/wireguard-android/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 2044,
+      "sha256": "a8513c5fdb32b83fb2181f2b13c6336e728741c474aada08b7363cc042c3ecef"
+    },
+    {
       "path": "third-party/licenses/android-release/wireguard-android/upstream/wireguard-android-09b75c2bd37f749e2a8c85876394854113c74be7/COPYING",
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
-      "path": "third-party/licenses/android-release/wireguard-android/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 2044,
-      "sha256": "a8513c5fdb32b83fb2181f2b13c6336e728741c474aada08b7363cc042c3ecef"
+      "path": "third-party/licenses/android-release/wireguard-go-vendor/UPSTREAM-COPYRIGHT-HEADERS.txt",
+      "bytes": 1168,
+      "sha256": "98c33f4f7cabf65dce62da11a29bab0a6b3ce779a7dfc25abeedb456e78d4762"
     },
     {
       "path": "third-party/licenses/android-release/wireguard-go-vendor/upstream/vendor/golang.org/x/crypto/LICENSE",
@@ -2683,9 +2583,119 @@
       "sha256": "91276db973f25602d1aa43491f59cbc84cb88e6f151e1d0cc82a755563ce0195"
     },
     {
-      "path": "third-party/licenses/android-release/wireguard-go-vendor/UPSTREAM-COPYRIGHT-HEADERS.txt",
-      "bytes": 1168,
-      "sha256": "98c33f4f7cabf65dce62da11a29bab0a6b3ce779a7dfc25abeedb456e78d4762"
+      "path": "third-party/licenses/android/ShieldControllerExtensions/LICENSE",
+      "bytes": 1071,
+      "sha256": "3ba5ba6226b8d435ddf8f45b8c1375d9671bd62aefb9a79acf6ab44cb82bf49b"
+    },
+    {
+      "path": "third-party/licenses/android/annotation-jvm/artifact/META-INF/androidx/annotation/annotation/LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    {
+      "path": "third-party/licenses/android/annotation-jvm/source/META-INF/androidx/annotation/annotation/LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    {
+      "path": "third-party/licenses/android/bcpkix-jdk18on/artifact/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android/bcpkix-jdk18on/source/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk15on/artifact/org/bouncycastle/LICENSE.class",
+      "bytes": 2001,
+      "sha256": "f7834cf377f698bed6dcfc8913192cc37314526701922473bc8c886e2c4cc883"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk15on/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
+      "bytes": 2729,
+      "sha256": "f394b60bdd70d20e9620a53ab2cf59451eb67a98048766016515dd843e304d22"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk15on/source/org/bouncycastle/LICENSE.java",
+      "bytes": 3236,
+      "sha256": "098d480cb73096b4e78fe352acedc4b27b9ec98a54273a76ea9327da5860b486"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk15on/source/org/bouncycastle/asn1/x509/NoticeReference.java",
+      "bytes": 4442,
+      "sha256": "c4449731cf232e2dcca0fc566eb7003893171ba167ea19c715bcdaa957c9cb3f"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk18on/artifact/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk18on/artifact/org/bouncycastle/LICENSE.class",
+      "bytes": 2001,
+      "sha256": "f9e6b01128a66b9887432db0397034793bcb1667770990c27fd4fd04ffc0c12a"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk18on/artifact/org/bouncycastle/asn1/x509/NoticeReference.class",
+      "bytes": 3002,
+      "sha256": "335cb0b403617764e30b008e59e45b646115a23088608886eeb6b696bbaea410"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk18on/source/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk18on/source/org/bouncycastle/LICENSE.java",
+      "bytes": 3270,
+      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
+    },
+    {
+      "path": "third-party/licenses/android/bcprov-jdk18on/source/org/bouncycastle/asn1/x509/NoticeReference.java",
+      "bytes": 4352,
+      "sha256": "9bee6bea78ca0f96ff4b2c7ca16db170d8adcfc9bcc84103307b9ad7df0a329f"
+    },
+    {
+      "path": "third-party/licenses/android/bcutil-jdk18on/artifact/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android/bcutil-jdk18on/source/META-INF/LICENSE.md",
+      "bytes": 1171,
+      "sha256": "0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd"
+    },
+    {
+      "path": "third-party/licenses/android/collection-jvm/artifact/META-INF/androidx/collection/collection/LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    {
+      "path": "third-party/licenses/android/collection-jvm/source/META-INF/androidx/collection/collection/LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0"
+    },
+    {
+      "path": "third-party/licenses/android/jcodec/artifact/org/jcodec/codecs/mpeg12/bitstream/CopyrightExtension.class",
+      "bytes": 1604,
+      "sha256": "8d19b6bf7da72e0de2d7e3ea149d30ff3ccdabb1c6f178a21747bae7bed11fb5"
+    },
+    {
+      "path": "third-party/licenses/android/jcodec/source/org/jcodec/codecs/mpeg12/bitstream/CopyrightExtension.java",
+      "bytes": 1775,
+      "sha256": "9aae5a7294751baadfe2dca0b578a0dd4647b302128e1c612c8d33d11e5e1c11"
+    },
+    {
+      "path": "third-party/licenses/android/okhttp/artifact/okhttp3/internal/publicsuffix/NOTICE",
+      "bytes": 218,
+      "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
+    },
+    {
+      "path": "third-party/licenses/android/okhttp/source/okhttp3/internal/publicsuffix/NOTICE",
+      "bytes": 218,
+      "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
     },
     {
       "path": "third-party/licenses/foundation-sunshine-d1bf615/LICENSE",
@@ -2818,54 +2828,9 @@
       "sha256": "275bb99f4a69f7e50c5f72adcea529076fd69a498ad59d8a7b1db99c00194979"
     },
     {
-      "path": "third-party/sources/foundation-sunshine-d1bf615-source-only.tar.gz",
-      "bytes": 30314611,
-      "sha256": "3d8557238531c02092db9e1ba95741a100734e36a855e63d323d2f1355553d50"
-    },
-    {
-      "path": "third-party/sources/openssl-1.1.1q-source-only.tar.gz",
-      "bytes": 9552644,
-      "sha256": "8238af27c1d8f31f55204a816370db402a7a26a6f2bbd20db2fca02a4ae66d6e"
-    },
-    {
-      "path": "third-party/sources/opus-1.3-source-only.tar.gz",
-      "bytes": 806400,
-      "sha256": "661164c546cef6198dc545defcc1edc61d6fd51b39e29d6967ac910dbfca87d6"
-    },
-    {
       "path": "third-party/sources/README.md",
       "bytes": 913,
       "sha256": "8c0d850bb4a62f28898ce3853e11e0d8deabe8fa4634121003b3d105b50e55da"
-    },
-    {
-      "path": "third-party/sources/sunshine-v2026.914.233613-source-only.tar.gz",
-      "bytes": 32019640,
-      "sha256": "25428fddd17f01373d3287e4a93d15fd867c14f5cc68be2ff4060d866cd379a1"
-    },
-    {
-      "path": "third-party/sources/virtual-display-driver-25.7.23-source-only.tar.gz",
-      "bytes": 153586,
-      "sha256": "383fd1e23d03b7d5d260ea205ab26f56051ce6347d18028c0617adbef49416c5"
-    },
-    {
-      "path": "third-party/sources/voidlink-e916dac-source-only.tar.gz",
-      "bytes": 29118960,
-      "sha256": "36ee3c55f22974a73d0d552f8434276a2724610f73f1d20648d01f665f9b5bf9"
-    },
-    {
-      "path": "third-party/sources/wireguard-android-1.0.20260102-source-only.tar.gz",
-      "bytes": 377245,
-      "sha256": "f6bff9b8999d62b68128674414ee8cb42c15bf6c8a784f21e2cb31281afd24c3"
-    },
-    {
-      "path": "third-party/sources/wireguard-windows-v1.1.1-source-only.tar.gz",
-      "bytes": 688253,
-      "sha256": "8b3b30c18ba5b4fc252ce4c0b7644ee732c03057028bcc4df139f13eeb91dc09"
-    },
-    {
-      "path": "THIRD-PARTY-NOTICES.md",
-      "bytes": 4365,
-      "sha256": "f5225eae310e442d80c8cc027c677c1b00985b24fca3ac08c52edfb5287de900"
     },
     {
       "path": "tools/build-native.py",
@@ -2953,6 +2918,31 @@
       "sha256": "d512767313682f5af8d5d62c4fb278af0c697b6a7e5080682a1370dcc9fa66a3"
     },
     {
+      "path": "vendor/moonlight-android/LICENSE.txt",
+      "bytes": 35821,
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
+    },
+    {
+      "path": "vendor/moonlight-android/LuaScripts/NALParser.lua",
+      "bytes": 1557,
+      "sha256": "a136fdb20dbca13f4fe4757100ee05aa3e6cd242bd9a505e21d62ae228428ac2"
+    },
+    {
+      "path": "vendor/moonlight-android/LuaScripts/NVStreamVideoPacket.lua",
+      "bytes": 2497,
+      "sha256": "88a57075833678fa991a12f1bf1b12cdb621b66f41fa33894c3846373824b922"
+    },
+    {
+      "path": "vendor/moonlight-android/LuaScripts/gridctl.lua",
+      "bytes": 3002,
+      "sha256": "bf203152a318ef7f466ac2c8e846093223c2a8889918db3d76bc1985a47df6ae"
+    },
+    {
+      "path": "vendor/moonlight-android/README.md",
+      "bytes": 2115,
+      "sha256": "c303e9619e53caaec8d89dc0c0db4847acfd87062042fa7fc413daafde65fb3e"
+    },
+    {
       "path": "vendor/moonlight-android/app/build.gradle",
       "bytes": 5340,
       "sha256": "62f24833ce44894bab2cec83af31eae6be66e67be4f4adbada628eaad50bb134"
@@ -2983,6 +2973,41 @@
       "sha256": "60c1bbb5a0f9625e271d25c28799124dd8ed9e8db0972addca9365ffea8d3355"
     },
     {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/Game.java",
+      "bytes": 124231,
+      "sha256": "12b87ab054be877e99886a2e4583da98a111434627428f20e0c0af7aa926f20f"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/HelpActivity.java",
+      "bytes": 4165,
+      "sha256": "f3e6b69c96ccb2d1cee7486d77d07e00d860bcdc1b2ce5624d8630c35ff0bc0d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/LimeLog.java",
+      "bytes": 642,
+      "sha256": "a54f144f3915f4e460b2b202f20c379808be98adba893074fd7ab92c6dfeabc1"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/PcView.java",
+      "bytes": 32298,
+      "sha256": "4d59b521ac5c768801bc887e9fad9e668b765d1d0479e002a40b517fd45ca020"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/PosterContentProvider.java",
+      "bytes": 3618,
+      "sha256": "527c571caa97b55d439a4b274ccccc632e38fe4513a76c0210e72c617a57e744"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ShortcutTrampoline.java",
+      "bytes": 15120,
+      "sha256": "ca790060dc1d35dde8b1df4ccf5fc91260051ee8af7136cb5286399236d2d86c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/PlatformBinding.java",
+      "bytes": 467,
+      "sha256": "25d09f985bbfebe6cf008e1a5278aac2f5aa8569a1f0b37988b878a7a24fb5f0"
+    },
+    {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/audio/AndroidAudioRenderer.java",
       "bytes": 10064,
       "sha256": "4a554435a1d9f540b947bc18761c3ec1d1e9dc5f162db704a78b9659310e3e45"
@@ -2991,6 +3016,16 @@
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/crypto/AndroidCryptoProvider.java",
       "bytes": 9252,
       "sha256": "369e60e275c0f7be1d270bc08435ee1840042a192763e71402c15a168cc50db6"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/ControllerHandler.java",
+      "bytes": 148797,
+      "sha256": "819e71d41dd3a6745446a63c04cf81d54941443cd22326c0a4210f8c509776e4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/KeyboardTranslator.java",
+      "bytes": 13374,
+      "sha256": "ef09b07d5365b9d83a55260817e36051240b81efb3ea1beadadf538f9ec65ce7"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/AndroidNativePointerCaptureProvider.java",
@@ -3021,11 +3056,6 @@
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/capture/ShieldCaptureProvider.java",
       "bytes": 3201,
       "sha256": "07390a201639b89d42d7df5e32a1ce6829d068b7eac708fdff02eb1fcee6b949"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/ControllerHandler.java",
-      "bytes": 148797,
-      "sha256": "819e71d41dd3a6745446a63c04cf81d54941443cd22326c0a4210f8c509776e4"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/driver/AbstractController.java",
@@ -3071,11 +3101,6 @@
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/evdev/EvdevListener.java",
       "bytes": 449,
       "sha256": "56eef708ef6272d5e0947aa7cc9265ac2eaf9fc7506c36ab8f8aab26cecbc105"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/KeyboardTranslator.java",
-      "bytes": 13374,
-      "sha256": "ef09b07d5365b9d83a55260817e36051240b81efb3ea1beadadf538f9ec65ce7"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/input/touch/AbsoluteTouchContext.java",
@@ -3143,11 +3168,6 @@
       "sha256": "a371d529351607f3b70315bc083f948620deb971ef4df1d55d9ce29fa42d2d4c"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/PlatformBinding.java",
-      "bytes": 467,
-      "sha256": "25d09f985bbfebe6cf008e1a5278aac2f5aa8569a1f0b37988b878a7a24fb5f0"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/binding/video/CrashListener.java",
       "bytes": 113,
       "sha256": "b2143efe5b0f44710fffaf2a5bfae99f82578eb64ff9882136527a8795e1a01b"
@@ -3213,14 +3233,19 @@
       "sha256": "d3d2d4eb80db28df124ab46a2e06b77a4421c9c45974c6d423715bdab095797b"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/Game.java",
-      "bytes": 124231,
-      "sha256": "12b87ab054be877e99886a2e4583da98a111434627428f20e0c0af7aa926f20f"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/AppGridAdapter.java",
       "bytes": 6228,
       "sha256": "c811ef0c7536b6592327b74e288e343a94a11a53de7c83e1bf52b20d7224d0c5"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/GenericGridAdapter.java",
+      "bytes": 2185,
+      "sha256": "a95ff9855c98c908bbc5fb8e0399bb3a3f384eb0a2e778f8dffe5431cbbc404c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/PcGridAdapter.java",
+      "bytes": 3313,
+      "sha256": "ccd970e7ad9a4eaa5c85f4409ffd9780bd76368505e76bc3fc1e888dd4c47bab"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/assets/CachedAppAssetLoader.java",
@@ -3248,29 +3273,24 @@
       "sha256": "892b8ac8f12c8a54850efa30054e30844e1027d12838eb1fc620eb4a0dd32c21"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/GenericGridAdapter.java",
-      "bytes": 2185,
-      "sha256": "a95ff9855c98c908bbc5fb8e0399bb3a3f384eb0a2e778f8dffe5431cbbc404c"
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/ConnectionContext.java",
+      "bytes": 1023,
+      "sha256": "bae4c2c066722af2b66cf9f9339340af96d182c0e51a45b4e8601d8c2e781396"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/grid/PcGridAdapter.java",
-      "bytes": 3313,
-      "sha256": "ccd970e7ad9a4eaa5c85f4409ffd9780bd76368505e76bc3fc1e888dd4c47bab"
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/NvConnection.java",
+      "bytes": 26787,
+      "sha256": "c773363c47a65181f1c2df7e334e8cec9d089ba27bcda989fe1e22ecf2c94d50"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/HelpActivity.java",
-      "bytes": 4165,
-      "sha256": "f3e6b69c96ccb2d1cee7486d77d07e00d860bcdc1b2ce5624d8630c35ff0bc0d"
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/NvConnectionListener.java",
+      "bytes": 870,
+      "sha256": "3e803097544d1e964821b597a3a21496777853a654ebfd5ac68a41874b7a4e01"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/LimeLog.java",
-      "bytes": 642,
-      "sha256": "a54f144f3915f4e460b2b202f20c379808be98adba893074fd7ab92c6dfeabc1"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/audio/AudioRenderer.java",
-      "bytes": 354,
-      "sha256": "25ae6a9fe84e12dca2cc7abadc6b3e85d10e86c6109e6f6bde4564d15a978c16"
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/StreamConfiguration.java",
+      "bytes": 6709,
+      "sha256": "71ba02d0cab99d4e03a411a5db52297c1f7ae2d8b147f87ec72a1543f1e814d4"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/ByteBufferDescriptor.java",
@@ -3278,14 +3298,14 @@
       "sha256": "b84abbf547d35f1bd3f3a3ce157fdfd9d4b26647e2b2600066a3c2eead8d631d"
     },
     {
+      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/audio/AudioRenderer.java",
+      "bytes": 354,
+      "sha256": "25ae6a9fe84e12dca2cc7abadc6b3e85d10e86c6109e6f6bde4564d15a978c16"
+    },
+    {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/av/video/VideoDecoderRenderer.java",
       "bytes": 897,
       "sha256": "60e85f94c7b19bf9089db930640fdcd347cc07a93b553f1e8d77017d64b9c421"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/ConnectionContext.java",
-      "bytes": 1023,
-      "sha256": "bae4c2c066722af2b66cf9f9339340af96d182c0e51a45b4e8601d8c2e781396"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/http/ComputerDetails.java",
@@ -3363,34 +3383,9 @@
       "sha256": "604609bb3f9b034f47c523839958e5b38b7abde1f8a669e7b3b666b3d4c1bc4e"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/NvConnection.java",
-      "bytes": 26787,
-      "sha256": "c773363c47a65181f1c2df7e334e8cec9d089ba27bcda989fe1e22ecf2c94d50"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/NvConnectionListener.java",
-      "bytes": 870,
-      "sha256": "3e803097544d1e964821b597a3a21496777853a654ebfd5ac68a41874b7a4e01"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/StreamConfiguration.java",
-      "bytes": 6709,
-      "sha256": "71ba02d0cab99d4e03a411a5db52297c1f7ae2d8b147f87ec72a1543f1e814d4"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/nvstream/wol/WakeOnLanSender.java",
       "bytes": 5713,
       "sha256": "2d75ec8f5f842b9856c5e0001e9639334e930601218115820a933460674f2037"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/PcView.java",
-      "bytes": 32298,
-      "sha256": "4d59b521ac5c768801bc887e9fad9e668b765d1d0479e002a40b517fd45ca020"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/PosterContentProvider.java",
-      "bytes": 3618,
-      "sha256": "527c571caa97b55d439a4b274ccccc632e38fe4513a76c0210e72c617a57e744"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/AddComputerManually.java",
@@ -3436,11 +3431,6 @@
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/preferences/WebLauncherPreference.java",
       "bytes": 1397,
       "sha256": "7529fb52467a5c6eea2d8a77ad4df9632edf74ee0ebfee33d6138d91b3f64a4a"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ShortcutTrampoline.java",
-      "bytes": 15120,
-      "sha256": "ca790060dc1d35dde8b1df4ccf5fc91260051ee8af7136cb5286399236d2d86c"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/java/com/limelight/ui/AdapterFragment.java",
@@ -3613,6 +3603,21 @@
       "sha256": "f23a441f2391e756064f3c1c7b35801c9a7edacb1956e381ba4f7a0a4d254903"
     },
     {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/CMakeLists.txt",
+      "bytes": 2934,
+      "sha256": "07c71b61d1fe4cf7df92016011c9354fd9503b0ccc645e7515488feb988f3b67"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/LICENSE.txt",
+      "bytes": 35815,
+      "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/README.md",
+      "bytes": 1081,
+      "sha256": "9d0482ffc3fdc3eb816ece1084d064595c6955af1b228790af7dc5a50af0d86e"
+    },
+    {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/appveyor.yml",
       "bytes": 1518,
       "sha256": "7f195a5f4fec5743318116f4c43384cc79e82fce36a041d5ec38dacb3ec72936"
@@ -3623,14 +3628,9 @@
       "sha256": "ed404c54281f33c9b961f96236e0c7bb7f3ecdd71f82e42dd43ca688cbf30706"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/CMakeLists.txt",
-      "bytes": 2934,
-      "sha256": "07c71b61d1fe4cf7df92016011c9354fd9503b0ccc645e7515488feb988f3b67"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/callbacks.c",
-      "bytes": 1024,
-      "sha256": "005540118eff46ffef5aff373ef773a497902d867759bf364e79e39875919415"
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/CMakeLists.txt",
+      "bytes": 3297,
+      "sha256": "cb09750b55d42c9f8c49ce20875383edb740923853c473fdd553f9ff74e28e6e"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/ChangeLog",
@@ -3638,9 +3638,34 @@
       "sha256": "800111af296ef603065d04ef3c3cab89245b3c59a78a7307687596dd45f67ef0"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/CMakeLists.txt",
-      "bytes": 3297,
-      "sha256": "cb09750b55d42c9f8c49ce20875383edb740923853c473fdd553f9ff74e28e6e"
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/Doxyfile",
+      "bytes": 102699,
+      "sha256": "0768794db684b91844fee981f2e806108fa0c6856946720484da35171292c772"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/DoxygenLayout.xml",
+      "bytes": 6413,
+      "sha256": "fb7447783f1da07446be8a2e19e733edecd806c7f701b09d41fe51c91affed2c"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/LICENSE",
+      "bytes": 1067,
+      "sha256": "3c326d1182a09bdd48101b7eab2bf2312c76286e756b46cd24844359d7dfecf3"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/Makefile.am",
+      "bytes": 686,
+      "sha256": "bc86c8076f7adaafd4070d0b2f8032c2c454bc3ee518974da330f34b8e4f3594"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/README",
+      "bytes": 326,
+      "sha256": "d7ce9d73f240c611ba778ede713ccb3a0998b15fb3c21089dcf2258ba98f43a4"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/callbacks.c",
+      "bytes": 1024,
+      "sha256": "005540118eff46ffef5aff373ef773a497902d867759bf364e79e39875919415"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/compress.c",
@@ -3653,14 +3678,14 @@
       "sha256": "a3b2dd0fdd8133dc41d3cd4e4dd7eb6554707a7ade46e82bfd45ad037f5d8ba0"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/design.dox",
-      "bytes": 6130,
-      "sha256": "6af8d4d1e8c323ac490fe06a574405cda41d87cd5add9eacd2ff1f524ee71e9b"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/FAQ.dox",
       "bytes": 935,
       "sha256": "ce2f94728cf59740b4e1a863bd8db0cc307470b72ea020292934af2dbebc626f"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/design.dox",
+      "bytes": 6130,
+      "sha256": "6af8d4d1e8c323ac490fe06a574405cda41d87cd5add9eacd2ff1f524ee71e9b"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/install.dox",
@@ -3681,16 +3706,6 @@
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/docs/tutorial.dox",
       "bytes": 13220,
       "sha256": "dff8a7c6049301f91dfcb8c6b531761cb915fcb58b354224f54d693efbad9d05"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/Doxyfile",
-      "bytes": 102699,
-      "sha256": "0768794db684b91844fee981f2e806108fa0c6856946720484da35171292c772"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/DoxygenLayout.xml",
-      "bytes": 6413,
-      "sha256": "fb7447783f1da07446be8a2e19e733edecd806c7f701b09d41fe51c91affed2c"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/enet.dsp",
@@ -3758,11 +3773,6 @@
       "sha256": "2d35f6045a9cd66dc14de39b7b3703ed185dda210de7cf77273960d99f751152"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/LICENSE",
-      "bytes": 1067,
-      "sha256": "3c326d1182a09bdd48101b7eab2bf2312c76286e756b46cd24844359d7dfecf3"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/list.c",
       "bytes": 1654,
       "sha256": "361b6b42e2870c835a0a37b5b4e649c82436b0e2189ef285bfd75373c5a0471f"
@@ -3771,11 +3781,6 @@
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/m4/.keep",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/Makefile.am",
-      "bytes": 686,
-      "sha256": "bc86c8076f7adaafd4070d0b2f8032c2c454bc3ee518974da330f34b8e4f3594"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/packet.c",
@@ -3798,11 +3803,6 @@
       "sha256": "77d0354b6fdcc480427766abba14782a06d2fee720594f52f159257b00f3a8b6"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/README",
-      "bytes": 326,
-      "sha256": "d7ce9d73f240c611ba778ede713ccb3a0998b15fb3c21089dcf2258ba98f43a4"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/enet/unix.c",
       "bytes": 23352,
       "sha256": "cc957d3cd1b502112e27a0c14581041a04ed13820d4160f5edec969a85091ad3"
@@ -3813,11 +3813,6 @@
       "sha256": "1f4174f140f2231e03c92f70c89ec6901630ac5ad7f04bfea09c9858f8dea1fc"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/LICENSE.txt",
-      "bytes": 35815,
-      "sha256": "53927bd0b739d38c87a0a82236fd9b070c2dfff11c0c119be50372005d5047ad"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/.clang-format",
       "bytes": 175,
       "sha256": "8ddd0b9fce4c7abc5611e6db1a0a1699c9e9b72592a8417aa4fddf7fd97b4427"
@@ -3826,6 +3821,21 @@
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/.gitignore",
       "bytes": 154,
       "sha256": "20181d12dbcac92b1c3810ae7742d9bc265c677820e1e79103bd3af3f0bf0758"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/LICENSE",
+      "bytes": 1093,
+      "sha256": "22372a6da1d4fbf640798a70c1014ff47b9669e2cd97a98bca5fc6d38fc67a82"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/Makefile",
+      "bytes": 2571,
+      "sha256": "f1514f8040c809a98755820a145b8547f0b7c3214ae914b824b4bbf59328083d"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/README.md",
+      "bytes": 1501,
+      "sha256": "b6d5cc7500aed37a3fb680773393d30d4dd4095cb4fb0bccac29a3e18afbbcff"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/deps/obl/gf2_8_affine_mat.h",
@@ -3881,21 +3891,6 @@
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/graph.png",
       "bytes": 24705,
       "sha256": "b69b4f5219202b795ec05862f7f7f868a378fed7ac640e6c314ed79e7e67b869"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/LICENSE",
-      "bytes": 1093,
-      "sha256": "22372a6da1d4fbf640798a70c1014ff47b9669e2cd97a98bca5fc6d38fc67a82"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/Makefile",
-      "bytes": 2571,
-      "sha256": "f1514f8040c809a98755820a145b8547f0b7c3214ae914b824b4bbf59328083d"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/README.md",
-      "bytes": 1501,
-      "sha256": "b6d5cc7500aed37a3fb680773393d30d4dd4095cb4fb0bccac29a3e18afbbcff"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/rs.c",
@@ -3991,11 +3986,6 @@
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/nanors/t/Util.pm",
       "bytes": 984,
       "sha256": "3117d24c52884a7f859722713ee7502df434242b73fb421de77df20d1871e596"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/README.md",
-      "bytes": 1081,
-      "sha256": "9d0482ffc3fdc3eb816ece1084d064595c6955af1b228790af7dc5a50af0d86e"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/jni/moonlight-core/moonlight-common-c/reedsolomon/rs.c",
@@ -4763,6 +4753,21 @@
       "sha256": "13be8029ab55f995444683c325d7bf733f303c53cf79d1a563ad0c2c6d23f0d5"
     },
     {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/atv_banner.png",
+      "bytes": 14277,
+      "sha256": "beb6a2294b10ee38a0acba4ce0938d3043513b60cf687253efbf7458d893fcac"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/no_app_image.png",
+      "bytes": 1622,
+      "sha256": "96ceaed30d385cf81c0ba0efd4aa619638dc7af516dad4a9ed306be6966b856b"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/ouya_icon.png",
+      "bytes": 38470,
+      "sha256": "ff499ff5ea58f5283bad7b9b2f6438e868d9bb4bc4a370813ec5020774f63740"
+    },
+    {
       "path": "vendor/moonlight-android/app/src/main/res/drawable/app_icon.png",
       "bytes": 5870,
       "sha256": "b8064a3ee1ddcbcae0d4959f02a9b9fcf368bd97c09c0e0ccef07c39f4219acf"
@@ -4818,19 +4823,9 @@
       "sha256": "bd412574863d986cb490d8479766a1b465d815bff3b7c05f9f8389cfb93343f0"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/atv_banner.png",
-      "bytes": 14277,
-      "sha256": "beb6a2294b10ee38a0acba4ce0938d3043513b60cf687253efbf7458d893fcac"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/no_app_image.png",
-      "bytes": 1622,
-      "sha256": "96ceaed30d385cf81c0ba0efd4aa619638dc7af516dad4a9ed306be6966b856b"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/drawable-xhdpi/ouya_icon.png",
-      "bytes": 38470,
-      "sha256": "ff499ff5ea58f5283bad7b9b2f6438e868d9bb4bc4a370813ec5020774f63740"
+      "path": "vendor/moonlight-android/app/src/main/res/layout-land/activity_pc_view.xml",
+      "bytes": 3418,
+      "sha256": "885540d3ab65b17baf75222b4f839c482fc97d835304dbd9e15c815d3c621b7f"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/res/layout/activity_add_computer_manually.xml",
@@ -4891,11 +4886,6 @@
       "path": "vendor/moonlight-android/app/src/main/res/layout/pc_grid_view.xml",
       "bytes": 526,
       "sha256": "953188cf73a4ac16d874dabdc4504741e994527149c23096731fa942e63d1b05"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/layout-land/activity_pc_view.xml",
-      "bytes": 3418,
-      "sha256": "885540d3ab65b17baf75222b4f839c482fc97d835304dbd9e15c815d3c621b7f"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
@@ -5008,36 +4998,6 @@
       "sha256": "88fc29a3bd82a5aaafcd17bcad027fbfb410cb95287ff3aae156216e86742eab"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/res/values/arrays.xml",
-      "bytes": 4523,
-      "sha256": "09d4f3edf3f432c74ec0bbd306f7f26f0e6ece9657871ab5157baf0a56dda4d2"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/values/dimens.xml",
-      "bytes": 329,
-      "sha256": "1f3bef5b01b1dd2480673977b223480b0c96c136c23d97a73b77d35d5a918fc8"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/values/ic_launcher_background.xml",
-      "bytes": 121,
-      "sha256": "012a3be9f0297fd8e92fe2c695265a83810ce9adc273e43ef90191730d0c7974"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/values/ic_pc_scut_background.xml",
-      "bytes": 120,
-      "sha256": "b1af1c680ea839707d2d03798b0d0dc930dc81480becfd26618bf2b3e95ce533"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/values/strings.xml",
-      "bytes": 24908,
-      "sha256": "cb62a2f64251cc17cd62299ea1ac5a2897c33891e397b49678cf16b54d63a544"
-    },
-    {
-      "path": "vendor/moonlight-android/app/src/main/res/values/styles.xml",
-      "bytes": 1405,
-      "sha256": "846604a03c9a716c1bdb58bea5469f190f09c892bb079d123c1d012ade9a8b04"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/res/values-bg/strings.xml",
       "bytes": 17372,
       "sha256": "bd55caf8c7b76c0b47b727236d632d38c3aba01a6b2bd97254e221149ed975df"
@@ -5123,14 +5083,14 @@
       "sha256": "cff40847cc17c997920f6d2c36f24581d66b6160270b95792f08ab61cd37a11a"
     },
     {
-      "path": "vendor/moonlight-android/app/src/main/res/values-pt/strings.xml",
-      "bytes": 23704,
-      "sha256": "711fd956c7fc3aa260041002c71ceb4ff0b246d7b428a6422feba64be54645c9"
-    },
-    {
       "path": "vendor/moonlight-android/app/src/main/res/values-pt-rBR/strings.xml",
       "bytes": 23846,
       "sha256": "c2de7b6aadde71a11ef1667fd4242f7c042ab30e8a02b8d452d25e510ab981a2"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values-pt/strings.xml",
+      "bytes": 23704,
+      "sha256": "711fd956c7fc3aa260041002c71ceb4ff0b246d7b428a6422feba64be54645c9"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/res/values-ro/strings.xml",
@@ -5191,6 +5151,36 @@
       "path": "vendor/moonlight-android/app/src/main/res/values-zh-rTW/strings.xml",
       "bytes": 23321,
       "sha256": "ca738843fdec1223db0440ffe05473f8319224d70b549cc4be7ac2cff73e0e09"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/arrays.xml",
+      "bytes": 4523,
+      "sha256": "09d4f3edf3f432c74ec0bbd306f7f26f0e6ece9657871ab5157baf0a56dda4d2"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/dimens.xml",
+      "bytes": 329,
+      "sha256": "1f3bef5b01b1dd2480673977b223480b0c96c136c23d97a73b77d35d5a918fc8"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/ic_launcher_background.xml",
+      "bytes": 121,
+      "sha256": "012a3be9f0297fd8e92fe2c695265a83810ce9adc273e43ef90191730d0c7974"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/ic_pc_scut_background.xml",
+      "bytes": 120,
+      "sha256": "b1af1c680ea839707d2d03798b0d0dc930dc81480becfd26618bf2b3e95ce533"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/strings.xml",
+      "bytes": 24908,
+      "sha256": "cb62a2f64251cc17cd62299ea1ac5a2897c33891e397b49678cf16b54d63a544"
+    },
+    {
+      "path": "vendor/moonlight-android/app/src/main/res/values/styles.xml",
+      "bytes": 1405,
+      "sha256": "846604a03c9a716c1bdb58bea5469f190f09c892bb079d123c1d012ade9a8b04"
     },
     {
       "path": "vendor/moonlight-android/app/src/main/res/xml/backup_rules.xml",
@@ -5268,6 +5258,11 @@
       "sha256": "feefb4746bc813d237c084e491bf9d6692d7118b507c14be5f5a0fd43493104e"
     },
     {
+      "path": "vendor/moonlight-android/gradle.properties",
+      "bytes": 900,
+      "sha256": "871ac6b7924990d97446c34150a684575b13ce87098d591a8813cf35cb6b3318"
+    },
+    {
       "path": "vendor/moonlight-android/gradle/wrapper/gradle-wrapper.jar",
       "bytes": 59821,
       "sha256": "575098db54a998ff1c6770b352c3b16766c09848bee7555dab09afc34e8cf590"
@@ -5278,11 +5273,6 @@
       "sha256": "76b172b6d51509c4bfa8bc7558214229d8c4be9360b76199125588709f4ab73c"
     },
     {
-      "path": "vendor/moonlight-android/gradle.properties",
-      "bytes": 900,
-      "sha256": "871ac6b7924990d97446c34150a684575b13ce87098d591a8813cf35cb6b3318"
-    },
-    {
       "path": "vendor/moonlight-android/gradlew",
       "bytes": 8304,
       "sha256": "a65c5770afb02757235d404e2b19d7a29da69593a6c2e843f7139de6940751ee"
@@ -5291,31 +5281,6 @@
       "path": "vendor/moonlight-android/gradlew.bat",
       "bytes": 2763,
       "sha256": "af835f98787e9269af5a046edcb821a592fed372139df7b947b471a63cfc236b"
-    },
-    {
-      "path": "vendor/moonlight-android/LICENSE.txt",
-      "bytes": 35821,
-      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
-    },
-    {
-      "path": "vendor/moonlight-android/LuaScripts/gridctl.lua",
-      "bytes": 3002,
-      "sha256": "bf203152a318ef7f466ac2c8e846093223c2a8889918db3d76bc1985a47df6ae"
-    },
-    {
-      "path": "vendor/moonlight-android/LuaScripts/NALParser.lua",
-      "bytes": 1557,
-      "sha256": "a136fdb20dbca13f4fe4757100ee05aa3e6cd242bd9a505e21d62ae228428ac2"
-    },
-    {
-      "path": "vendor/moonlight-android/LuaScripts/NVStreamVideoPacket.lua",
-      "bytes": 2497,
-      "sha256": "88a57075833678fa991a12f1bf1b12cdb621b66f41fa33894c3846373824b922"
-    },
-    {
-      "path": "vendor/moonlight-android/README.md",
-      "bytes": 2115,
-      "sha256": "c303e9619e53caaec8d89dc0c0db4847acfd87062042fa7fc413daafde65fb3e"
     },
     {
       "path": "vendor/moonlight-android/settings.gradle",
@@ -5333,14 +5298,14 @@
       "sha256": "f0e38d23cdd449f06f0fefb65a4467dc62dcc907d3455d8549fc1d2f2d8d8239"
     },
     {
-      "path": "vendor/wireguard-android/.idea/codeStyles/codeStyleConfig.xml",
-      "bytes": 142,
-      "sha256": "ee546e9441ecbbb5fdd87776dc403e44f3dccb93ebb43828906ed1f47ebb32ed"
-    },
-    {
       "path": "vendor/wireguard-android/.idea/codeStyles/Project.xml",
       "bytes": 14168,
       "sha256": "a8a4bad2ed523056735c8bf5eeeed42f0cdf9ee95884fd20029f9a9ece592148"
+    },
+    {
+      "path": "vendor/wireguard-android/.idea/codeStyles/codeStyleConfig.xml",
+      "bytes": 142,
+      "sha256": "ee546e9441ecbbb5fdd87776dc403e44f3dccb93ebb43828906ed1f47ebb32ed"
     },
     {
       "path": "vendor/wireguard-android/.idea/copyright/Default.xml",
@@ -5363,14 +5328,24 @@
       "sha256": "9a0f5f5c06336bf2325cbf9c13c3d12d9a20c9357a92469ed521c9d68d845599"
     },
     {
+      "path": "vendor/wireguard-android/COPYING",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "vendor/wireguard-android/README.md",
+      "bytes": 1556,
+      "sha256": "0fc46fb159a6b41d4ffab277fb905b780dc32b8f706694670a189364bc8e9ef5"
+    },
+    {
       "path": "vendor/wireguard-android/build.gradle.kts",
       "bytes": 380,
       "sha256": "1dad854b952a697bb51d71656475f66185937074075a827db50e0123bbe25291"
     },
     {
-      "path": "vendor/wireguard-android/COPYING",
-      "bytes": 11358,
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      "path": "vendor/wireguard-android/gradle.properties",
+      "bytes": 1945,
+      "sha256": "5856c449c9e512409592fa11373a48dcf4bcad305ae5eca6d8226fc0eb94b0b9"
     },
     {
       "path": "vendor/wireguard-android/gradle/libs.versions.toml",
@@ -5388,19 +5363,9 @@
       "sha256": "182807858dbaf4ea85f9a9c885f6793076691ddac02ff50dd99d692454cd8ea7"
     },
     {
-      "path": "vendor/wireguard-android/gradle.properties",
-      "bytes": 1945,
-      "sha256": "5856c449c9e512409592fa11373a48dcf4bcad305ae5eca6d8226fc0eb94b0b9"
-    },
-    {
       "path": "vendor/wireguard-android/gradlew",
       "bytes": 8618,
       "sha256": "fb68debc1b1acf8ec55dc0d5e5495e1dedd0bd6b61f304bee61613eeb2bd9b92"
-    },
-    {
-      "path": "vendor/wireguard-android/README.md",
-      "bytes": 1556,
-      "sha256": "0fc46fb159a6b41d4ffab277fb905b780dc32b8f706694670a189364bc8e9ef5"
     },
     {
       "path": "vendor/wireguard-android/settings.gradle.kts",
@@ -5608,6 +5573,11 @@
       "sha256": "fe54d1fd9b0ea946a38c56b98ec8ad8dff0ce784bc926b25433e44d2703f6f0f"
     },
     {
+      "path": "vendor/wireguard-android/tunnel/tools/libwg-go/Makefile",
+      "bytes": 2135,
+      "sha256": "4b85a3bc286c00c5a360020d750dde3d0b6c3b21a0824eb50a60cc54b4f1db6d"
+    },
+    {
       "path": "vendor/wireguard-android/tunnel/tools/libwg-go/api-android.go",
       "bytes": 4647,
       "sha256": "42cd27f8f4744aaed4d77bb8c1ac6a679501925576050edfec9245a1b6c902c0"
@@ -5631,11 +5601,6 @@
       "path": "vendor/wireguard-android/tunnel/tools/libwg-go/jni.c",
       "bytes": 2185,
       "sha256": "f8758d642c1d2cd1dd1abe45f54b95481006c8b797347dd6e0f35703320b246b"
-    },
-    {
-      "path": "vendor/wireguard-android/tunnel/tools/libwg-go/Makefile",
-      "bytes": 2135,
-      "sha256": "4b85a3bc286c00c5a360020d750dde3d0b6c3b21a0824eb50a60cc54b4f1db6d"
     },
     {
       "path": "vendor/wireguard-android/tunnel/tools/ndk-compat/compat.c",
@@ -5678,6 +5643,21 @@
       "sha256": "38e3f40be4d60d1490c65fc0ed5357e111c2db78589fec378b86056d7502ac1c"
     },
     {
+      "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/Application.kt",
+      "bytes": 6339,
+      "sha256": "105df36d5cdaabe5a7aa7bea648b08c895b6d37e641a3224b9ee132b7c111e09"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/BootShutdownReceiver.kt",
+      "bytes": 1214,
+      "sha256": "c1364f52a0c1d1c812ad17550d7a0d013deaac14caafb85557af60b991bf83ae"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/QuickTileService.kt",
+      "bytes": 8088,
+      "sha256": "3e267c3b537ae384e5c25a3df3548c2d7a9ef80e4f31418eb2e2fec5f782aebc"
+    },
+    {
       "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/activity/BaseActivity.kt",
       "bytes": 3479,
       "sha256": "05ddad7a9e4fb69b8d8057dd896479031630b71213b86655870c3a46b479b27f"
@@ -5711,16 +5691,6 @@
       "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/activity/TvMainActivity.kt",
       "bytes": 18386,
       "sha256": "ada40df6f4c9216eec719bcab8f0a2045f8ccd510f81431c1473c5aaa23d6a31"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/Application.kt",
-      "bytes": 6339,
-      "sha256": "105df36d5cdaabe5a7aa7bea648b08c895b6d37e641a3224b9ee132b7c111e09"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/BootShutdownReceiver.kt",
-      "bytes": 1214,
-      "sha256": "c1364f52a0c1d1c812ad17550d7a0d013deaac14caafb85557af60b991bf83ae"
     },
     {
       "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/configStore/ConfigStore.kt",
@@ -5851,11 +5821,6 @@
       "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/preference/ZipExporterPreference.kt",
       "bytes": 4658,
       "sha256": "10609428f795ee1bb8145f379852d9883170fe593d35ceeed9a17381c36895b6"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/QuickTileService.kt",
-      "bytes": 8088,
-      "sha256": "3e267c3b537ae384e5c25a3df3548c2d7a9ef80e4f31418eb2e2fec5f782aebc"
     },
     {
       "path": "vendor/wireguard-android/ui/src/main/java/com/wireguard/android/updater/Ed25519.java",
@@ -6058,6 +6023,11 @@
       "sha256": "bc421b6fa3708903800a94bc93d9f78db2ccceb1d9610e6aab1fb8cea0df4b20"
     },
     {
+      "path": "vendor/wireguard-android/ui/src/main/res/layout-sw600dp/main_activity.xml",
+      "bytes": 1490,
+      "sha256": "d24b53a70d0262e978285bf97826f14d9dd204270aa2a8bcd21e6ef270120ed7"
+    },
+    {
       "path": "vendor/wireguard-android/ui/src/main/res/layout/add_tunnels_bottom_sheet.xml",
       "bytes": 4062,
       "sha256": "92f4d7f0d159de5cb3f84f88b599868b0aa6e851935d6a8644f04a86f27c6a44"
@@ -6141,11 +6111,6 @@
       "path": "vendor/wireguard-android/ui/src/main/res/layout/tv_tunnel_list_item.xml",
       "bytes": 3323,
       "sha256": "9b7e75677a48b2ceae8d8f5580042cc153c895a490bd72eebd4b63c994996411"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/layout-sw600dp/main_activity.xml",
-      "bytes": 1490,
-      "sha256": "d24b53a70d0262e978285bf97826f14d9dd204270aa2a8bcd21e6ef270120ed7"
     },
     {
       "path": "vendor/wireguard-android/ui/src/main/res/menu/config_editor.xml",
@@ -6243,56 +6208,6 @@
       "sha256": "251a404fe405f2bf3dcc0c86c3dc4218d4959f759e6c8861a02c2dc1dcb745af"
     },
     {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/attrs.xml",
-      "bytes": 485,
-      "sha256": "3282dccba083631e602c53a239eefa4eb6a69a494fa70f950b23a494633b2f6a"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/bools.xml",
-      "bytes": 273,
-      "sha256": "ffc122b66185eb969a63632cb288ee04791d26f94c3c5f888501ae114155ae2d"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/colors.xml",
-      "bytes": 3904,
-      "sha256": "f242c3c4e83a9edf129699cf1712fe934127988fbc5c93a983d0382fe5559f05"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/dimens.xml",
-      "bytes": 493,
-      "sha256": "469df7a1c5afcdfd0cfba7c5dea98543e5ac614b6c95dae6a5b2877f289e3c10"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/ic_launcher_background.xml",
-      "bytes": 234,
-      "sha256": "20a90d832be57d470397b37d7bc3a9dd4803559d1d931b31e1ee0782dbff4eb0"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/ids.xml",
-      "bytes": 228,
-      "sha256": "4706d8ac568169af751ccc99a140b09014da8f552b497874a88a2ac14c6dce69"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/logviewer_colors.xml",
-      "bytes": 378,
-      "sha256": "c25c04c4680f0475e1fca0e521c3bb65a2a77bd632c505407d5cb4a34588b457"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/strings.xml",
-      "bytes": 18320,
-      "sha256": "ea8a7b2fed8d9ed5716c6a4ae5f222864bd88376492d76233e6333937e60cdaa"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/styles.xml",
-      "bytes": 2366,
-      "sha256": "81b3d001e83c16fa15c1683760c7c62dc69c09b65fc14854e1490bf59de62da3"
-    },
-    {
-      "path": "vendor/wireguard-android/ui/src/main/res/values/themes.xml",
-      "bytes": 2391,
-      "sha256": "3eaf0cada9b22d9e488c8363d39d525e2d662e78009c29aa47c9e22ac5e0eec5"
-    },
-    {
       "path": "vendor/wireguard-android/ui/src/main/res/values-ar-rSA/strings.xml",
       "bytes": 25994,
       "sha256": "c5a7973232381cca79590a8b6e262fdf1c78c636579656ab34848ed4ee7a01be"
@@ -6348,14 +6263,14 @@
       "sha256": "48de78b296d9bfe611cc203780adb4e5350ea086ef204eef59efe4a6609a912c"
     },
     {
-      "path": "vendor/wireguard-android/ui/src/main/res/values-hi/strings.xml",
-      "bytes": 18596,
-      "sha256": "74e064b4cd4418f0b84196717b50adba371718157dd7975e06ce9627d298b379"
-    },
-    {
       "path": "vendor/wireguard-android/ui/src/main/res/values-hi-rIN/strings.xml",
       "bytes": 22588,
       "sha256": "7ecca55167af73546b40d4718733c5a7dd7bb11b521705d68458fe9f648bc57a"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values-hi/strings.xml",
+      "bytes": 18596,
+      "sha256": "74e064b4cd4418f0b84196717b50adba371718157dd7975e06ce9627d298b379"
     },
     {
       "path": "vendor/wireguard-android/ui/src/main/res/values-hu-rHU/strings.xml",
@@ -6486,6 +6401,56 @@
       "path": "vendor/wireguard-android/ui/src/main/res/values-zh-rTW/strings.xml",
       "bytes": 17175,
       "sha256": "fb4d0f071109ff257e7913ebd9b7865b562ca5eb649389f82fa93f9412e56e80"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/attrs.xml",
+      "bytes": 485,
+      "sha256": "3282dccba083631e602c53a239eefa4eb6a69a494fa70f950b23a494633b2f6a"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/bools.xml",
+      "bytes": 273,
+      "sha256": "ffc122b66185eb969a63632cb288ee04791d26f94c3c5f888501ae114155ae2d"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/colors.xml",
+      "bytes": 3904,
+      "sha256": "f242c3c4e83a9edf129699cf1712fe934127988fbc5c93a983d0382fe5559f05"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/dimens.xml",
+      "bytes": 493,
+      "sha256": "469df7a1c5afcdfd0cfba7c5dea98543e5ac614b6c95dae6a5b2877f289e3c10"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/ic_launcher_background.xml",
+      "bytes": 234,
+      "sha256": "20a90d832be57d470397b37d7bc3a9dd4803559d1d931b31e1ee0782dbff4eb0"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/ids.xml",
+      "bytes": 228,
+      "sha256": "4706d8ac568169af751ccc99a140b09014da8f552b497874a88a2ac14c6dce69"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/logviewer_colors.xml",
+      "bytes": 378,
+      "sha256": "c25c04c4680f0475e1fca0e521c3bb65a2a77bd632c505407d5cb4a34588b457"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/strings.xml",
+      "bytes": 18320,
+      "sha256": "ea8a7b2fed8d9ed5716c6a4ae5f222864bd88376492d76233e6333937e60cdaa"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/styles.xml",
+      "bytes": 2366,
+      "sha256": "81b3d001e83c16fa15c1683760c7c62dc69c09b65fc14854e1490bf59de62da3"
+    },
+    {
+      "path": "vendor/wireguard-android/ui/src/main/res/values/themes.xml",
+      "bytes": 2391,
+      "sha256": "3eaf0cada9b22d9e488c8363d39d525e2d662e78009c29aa47c9e22ac5e0eec5"
     },
     {
       "path": "vendor/wireguard-android/ui/src/main/res/xml/app_restrictions.xml",

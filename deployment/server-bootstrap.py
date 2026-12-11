@@ -10,15 +10,25 @@ def run(*args,**kwargs):return subprocess.run(args,check=True,**kwargs)
 def private(path,text,owner=None):
     path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text,encoding='utf8');path.chmod(0o600)
     if owner:os.chown(path,owner.pw_uid,owner.pw_gid)
+def deployment_inventory(paths):
+    existing=[];unchecked=[]
+    for path in paths:
+        try:path.lstat()  # A dangling symlink also blocks a fresh installation.
+        except FileNotFoundError:continue
+        except OSError:unchecked.append(str(path))
+        else:existing.append(str(path))
+    return existing,unchecked
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--public-ip',required=True);parser.add_argument('--apply',action='store_true');parser.add_argument('--check',action='store_true');args=parser.parse_args()
     host=str(ipaddress.IPv4Address(args.public_ip))
-    existing=[str(p) for p in [Path('/etc/wireguard/wg-remote.conf'),Path('/var/lib/niguang/config.json'),Path('/root/niguang-bootstrap-private')] if p.exists()]
+    existing,unchecked=deployment_inventory([Path('/etc/wireguard/wg-remote.conf'),Path('/var/lib/niguang/config.json'),Path('/root/niguang-bootstrap-private')])
     if existing:raise SystemExit('Refusing to overwrite existing deployment: '+', '.join(existing))
     if not (PROJECT/'server/relay.py').is_file():raise SystemExit('Run from the complete project tree')
     if not args.apply:
-        print(json.dumps({'check':'ok','target':host,'ports':{'udp':51820,'tcp':18443},'privateOutput':'/root/niguang-bootstrap-private','action':'No changes. Pass --apply to install.'}));return
+        print(json.dumps({'check':'incomplete' if unchecked else 'ok','target':host,'ports':{'udp':51820,'tcp':18443},'privateOutput':'/root/niguang-bootstrap-private','uncheckedPaths':unchecked,'action':'No changes. Some deployment paths could not be inspected; rerun --check with sudo/root before reviewing --apply.' if unchecked else 'No changes. Pass --apply to install.'}));return
     if not hasattr(os,'geteuid') or os.geteuid()!=0:raise SystemExit('Run with sudo/root on Linux')
+    if unchecked:raise SystemExit('Refusing to install: cannot inspect deployment paths: '+', '.join(unchecked))
     import pwd
     os.umask(0o077)
     run('apt-get','update');run('apt-get','install','-y','python3','wireguard-tools','openssl','qrencode')
